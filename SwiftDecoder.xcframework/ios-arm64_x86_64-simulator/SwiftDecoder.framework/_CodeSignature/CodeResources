@@ -4,9 +4,17 @@
 <dict>
 	<key>files</key>
 	<dict>
+		<key>Alert.png</key>
+		<data>
+		eX/EkaMaraHE81T8p2lEiAEhwzs=
+		</data>
+		<key>Error.png</key>
+		<data>
+		sRf87/2ZMojFppuEe3IdwYZCazU=
+		</data>
 		<key>HSMCameraPreview.nib</key>
 		<data>
-		8MgdAycav0L0STlNsKWNJhyZ2/8=
+		29WHfIwGuNlapd+NkWpF9R5CauY=
 		</data>
 		<key>HSM_Back.png</key>
 		<data>
@@ -18,7 +26,7 @@
 		</data>
 		<key>Headers/APIVersion.h</key>
 		<data>
-		fCJo01n3bVCaYQWGnLduuk90LLE=
+		UXZhQTF5A45hGN1CgA1mzshQORg=
 		</data>
 		<key>Headers/ARBasePlugin.h</key>
 		<data>
@@ -26,7 +34,7 @@
 		</data>
 		<key>Headers/AROverlayView.h</key>
 		<data>
-		1kvvDzdU+mOXOhbGUx6GDRBBpkI=
+		z3FqYO8kWz3tiu1g0y0r6sjmVM8=
 		</data>
 		<key>Headers/ARPluginTouchListener.h</key>
 		<data>
@@ -50,7 +58,7 @@
 		</data>
 		<key>Headers/BarcodeARBasePlugin.h</key>
 		<data>
-		XiNhXwOSHH5cGaneqr6Eg70CPnQ=
+		s6n8i9y1XRs+k4vQh1QzxHVPdZ8=
 		</data>
 		<key>Headers/BarcodeBounds.h</key>
 		<data>
@@ -58,15 +66,15 @@
 		</data>
 		<key>Headers/BatchScanPlugin.h</key>
 		<data>
-		Mn1WO+7+TCoyWqaXhHOVAsersIc=
+		gWSLNk1d0qP2sw7KjnI52kiC0ZY=
 		</data>
 		<key>Headers/BatchScanPluginResultListener.h</key>
 		<data>
-		yb8Rl6E3r3o4Ezxb1Rj+NALfQqY=
+		qMd1jRwxD/UDZVWeryPzzg9hRQA=
 		</data>
 		<key>Headers/BatchScanView.h</key>
 		<data>
-		ipVKtMuCBM4+CpAA+V6LFllqvYM=
+		Gl0GpxLIdGCyb8GB9A/xfdAaMAA=
 		</data>
 		<key>Headers/BoardingPassData.h</key>
 		<data>
@@ -82,7 +90,7 @@
 		</data>
 		<key>Headers/CameraManager.h</key>
 		<data>
-		DKRCTrOlUoKIUO+VR9Go4gplRyY=
+		mAa6cHpLDaBEpepS4A68c84tjnM=
 		</data>
 		<key>Headers/CameraManagerEventListener.h</key>
 		<data>
@@ -90,7 +98,7 @@
 		</data>
 		<key>Headers/DLAgeVerificationPlugin.h</key>
 		<data>
-		8TSEy4DkPcBeILplo9DeREGUpoU=
+		0N0DAsE1WXogbJOhs9ZBc606rV8=
 		</data>
 		<key>Headers/DLResultListener.h</key>
 		<data>
@@ -102,7 +110,7 @@
 		</data>
 		<key>Headers/DecodeManager.h</key>
 		<data>
-		hfvE9bFhytlNqOwOaTAcNDr9skk=
+		KXY0vKUI1gCawf9QApqP77wfsVg=
 		</data>
 		<key>Headers/DecodeResult.h</key>
 		<data>
@@ -150,7 +158,11 @@
 		</data>
 		<key>Headers/FindView.h</key>
 		<data>
-		aCpTKAzZwpkM7Rp3pPb1gIAGThQ=
+		Lw4ZO1Zlj08huJsF2C3GJKoeFOo=
+		</data>
+		<key>Headers/FlashMode.h</key>
+		<data>
+		LSguGgNl9UdWC1p+bWFFCAHy3WY=
 		</data>
 		<key>Headers/FreezeFrameListener.h</key>
 		<data>
@@ -162,23 +174,23 @@
 		</data>
 		<key>Headers/HSMDecodeComponent.h</key>
 		<data>
-		UH9Bg/9nyw5Ik/1IbexKLhRru44=
+		LbZYAcqWctDT7q+USxcLnpBL/aw=
 		</data>
 		<key>Headers/HSMDecodeResult.h</key>
 		<data>
-		w0lJRwZgUrzBdZ3/6i3fmFiaf20=
+		/kmFP9AKkWIf9Z3SrosHzsQbvhU=
 		</data>
 		<key>Headers/HSMDecodeResultArray.h</key>
 		<data>
-		aBU75g0r2Z4B21KAPWnbdD/pfLo=
+		b9c+wxYGJrgrJJQBKT/2M/taK1k=
 		</data>
 		<key>Headers/HSMDecoder.h</key>
 		<data>
-		IHbKNBrKY1iBB2ciczxs72ijSok=
+		9h8PYL8+vVeyPNkZZzSWKqvqYWQ=
 		</data>
 		<key>Headers/LicenseData.h</key>
 		<data>
-		McG9gYj9h1DAFWgOK3Fk6Aa/Bnw=
+		kDFTftgsNAjKVybq1bJ87v2Tuf4=
 		</data>
 		<key>Headers/LicenseParser.h</key>
 		<data>
@@ -191,6 +203,18 @@
 		<key>Headers/MRZParser.h</key>
 		<data>
 		Sh+frIT1ZVSu+4gNEiSHXkFStHM=
+		</data>
+		<key>Headers/MasterListScanPlugin.h</key>
+		<data>
+		sGLJCzBq4rIIDWZX16HlkdlDxTc=
+		</data>
+		<key>Headers/MasterListScanResultListener.h</key>
+		<data>
+		SmmNwl04h4njHJc0A8xcMX5hHUY=
+		</data>
+		<key>Headers/MasterListScanView.h</key>
+		<data>
+		7Fy7HrVqrT3Rro12JvIUeEQ8tg0=
 		</data>
 		<key>Headers/MotorVehicleData.h</key>
 		<data>
@@ -207,6 +231,10 @@
 		<key>Headers/OverlayARFrame.h</key>
 		<data>
 		8RKH+haGJCXlUlVtyAYBxRVd03I=
+		</data>
+		<key>Headers/PinchZoomListener.h</key>
+		<data>
+		iE40b6lu3tXe2VOs6I3/ZVutDpg=
 		</data>
 		<key>Headers/PluginHelper.h</key>
 		<data>
@@ -232,13 +260,21 @@
 		<data>
 		V/LqLCvlGKhns16Dkc3vMKxRaRo=
 		</data>
+		<key>Headers/PreviewCountPlugin.h</key>
+		<data>
+		WA9AhVILfZSAAsaXwGg9EfK+ha8=
+		</data>
+		<key>Headers/PreviewCountResultListener.h</key>
+		<data>
+		7TIRJd6bf5ZLanWjc5jpT/9Qa0I=
+		</data>
 		<key>Headers/PreviewSelectPlugin.h</key>
 		<data>
-		sg1HUP5Cw4eKrwn1Tw9e7b7BR6M=
+		5dvsIYtrwcq+m5ejhlMqH76eV04=
 		</data>
 		<key>Headers/PreviewSelectView.h</key>
 		<data>
-		g0v/CyIvxwHjzV8ebaqwdoKcTFY=
+		U0st8G/PtNA4VhAtY9Qx6MZIAhA=
 		</data>
 		<key>Headers/SearchAndFindLayoutDataSource.h</key>
 		<data>
@@ -246,7 +282,7 @@
 		</data>
 		<key>Headers/SearchFindListener.h</key>
 		<data>
-		egvKIslrXZ1qh5JVYrrwoe5p5eo=
+		XMNJ5Z4g9EA6x67zBOCsCd/gccA=
 		</data>
 		<key>Headers/SearchLayoutDataSource.h</key>
 		<data>
@@ -278,15 +314,15 @@
 		</data>
 		<key>Headers/SwiftDecoder.h</key>
 		<data>
-		Nm7XESwP382w4BO2EmXhORwcdB8=
+		sm/veUS6IQ1NaWpvlG+L5cPzLWc=
 		</data>
 		<key>Headers/SwiftFindPlugin.h</key>
 		<data>
-		bNkp5f8gV9NJH5C7SWdQaNeEq8E=
+		pnECcqNP5IKdH5aziPwTuw0yIQQ=
 		</data>
 		<key>Headers/SwiftPlugin.h</key>
 		<data>
-		c9zsgZ1C6rGP5RPg60L9Vv2QqI8=
+		Thu5BJVTncgT56Da1Vj4/UtjHpQ=
 		</data>
 		<key>Headers/SwiftSettings.h</key>
 		<data>
@@ -306,7 +342,7 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		f8e/zsHymc9LU+BeXYxeMrO4VPM=
+		mA7euU/ylsZsnnpKfkqDh0eXxBs=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -315,6 +351,10 @@
 		<key>PrivacyInfo.xcprivacy</key>
 		<data>
 		XpWGxZJKYZy/pch7+W2uihULqaM=
+		</data>
+		<key>Success.png</key>
+		<data>
+		GIC/8oWfYd36wEKTyMPYpXi33T0=
 		</data>
 		<key>check-wrong.png</key>
 		<data>
@@ -328,18 +368,40 @@
 		<data>
 		9CTN3lc8R3hNBjBQSGRN/rJVfcY=
 		</data>
+		<key>imageMotorVehicleParser.png</key>
+		<data>
+		Xo62H/k1/+9ah0/UPSEfNIJAlhw=
+		</data>
+		<key>qrcode_for_unittesting.png</key>
+		<data>
+		q0WPf+hymUbfKHpNdZsQrHkfhVU=
+		</data>
 		<key>undecoded.png</key>
 		<data>
-		SFWJQah9iHjZgBdkVC+wQXOqxP8=
+		xfY1kfTsmSFwlLFboGFODpmiBBo=
 		</data>
 	</dict>
 	<key>files2</key>
 	<dict>
+		<key>Alert.png</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			tA3N4qh64aSjtJRksgAFKzpecluChm4OOZBnV6yaTks=
+			</data>
+		</dict>
+		<key>Error.png</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			yH+pTgtDvp4/E9Rb+KGPT5X2ASpac+xeb38innLPGzw=
+			</data>
+		</dict>
 		<key>HSMCameraPreview.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			vXSM6SWPy2GHFtWh9a0MiBGkP4JWwi7kfLBzSyFs2QM=
+			pNjj62p2kp9M0g+n5dYXW9j9ZvJl2s30C0XsmH8GdLw=
 			</data>
 		</dict>
 		<key>HSM_Back.png</key>
@@ -360,7 +422,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			zdbTdeItftXIJwsTQYRWHcAntKCq3LxMapzNmdZ/RfQ=
+			Z3V7RADoqSHj+QHnBBhi9jQTXETzf79kWhSypw1VrlI=
 			</data>
 		</dict>
 		<key>Headers/ARBasePlugin.h</key>
@@ -374,7 +436,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			105S3RPPfi7PLZPbIq/N82lIuYdgE3BR0z9M3psVguQ=
+			8MIlJTl+oOsoGpTdRnc2qjQ9a2TlqxEu7qDrvAd/TmA=
 			</data>
 		</dict>
 		<key>Headers/ARPluginTouchListener.h</key>
@@ -416,7 +478,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			cqNVvnrfnc5KYKuOOU+XVBZsbK//gsG/cUsGN0ykw5w=
+			QF4Vik4wZA/bi3/GysoeIWDySrIWlz7wMOGp1SQDFJE=
 			</data>
 		</dict>
 		<key>Headers/BarcodeBounds.h</key>
@@ -430,21 +492,21 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			LnoUmEXLgRwMM+HGPknWkXHt70pFVC/peawa4FygWNs=
+			Y0F/+D6J2qvWdwj5YVz7c9WpLh58wm17lq555izNFi4=
 			</data>
 		</dict>
 		<key>Headers/BatchScanPluginResultListener.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			YgUqkw1QiVqjLDP1o77v6luSp1PaBN35PN1uvjMOpH8=
+			s/CWJXcIHTaXiGeqVG9Xs6lDCr+1vu1aHzuaDzBnYN8=
 			</data>
 		</dict>
 		<key>Headers/BatchScanView.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			YpgF2LOK2rRriFyBuEe3Ga15Eh+J1rECy48loBb4dZM=
+			H3zznPONwJKC1mU8mIDxd8DYoF2o33cwpTfclWg6Qhg=
 			</data>
 		</dict>
 		<key>Headers/BoardingPassData.h</key>
@@ -472,7 +534,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			QNmoD2hqdvzLOkdPOACHHxmOYAwlkOLUkjFjSE4UsF4=
+			QHWnyYOqDIE5qdw6Xx6wNdc9FTFVyTOVwGU+pY437ek=
 			</data>
 		</dict>
 		<key>Headers/CameraManagerEventListener.h</key>
@@ -486,7 +548,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			DXbLCkuLwzJOiEQeAVxe/4/ZyF4LawDN6HeKsSikBL8=
+			KzW+JrJ1wi/hu+0jJwjFtTCw1EUSBSpAjsQNNyFqEpw=
 			</data>
 		</dict>
 		<key>Headers/DLResultListener.h</key>
@@ -507,7 +569,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			8X5wBh40Ih3qL7uc2tAqgE0R1XYh6tzXvJSal1rCDQA=
+			0KNgSzDBOpar4kgYvALyRff7jMWTfu5ywOIz0Vnuw3U=
 			</data>
 		</dict>
 		<key>Headers/DecodeResult.h</key>
@@ -591,7 +653,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			G7Zw24jP/9ud3s8Ccj4pJrK2ggr+BnIQNio2b95qdv0=
+			KwDsrcR+AAaZ0gZB3wZe82ADHtjUnA6cgIXzPTX7V58=
+			</data>
+		</dict>
+		<key>Headers/FlashMode.h</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			Us3YXw9xftPJlefa66kFX0Faz30taE6qP1gvUGRr/Wg=
 			</data>
 		</dict>
 		<key>Headers/FreezeFrameListener.h</key>
@@ -612,35 +681,35 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			jf9G/1NPP/z2eZe5+l2of2b5tmTOBJwgAdo5VBWjBNg=
+			u8wQV4D1FZ1Ixwfwa6hqHNeRZscowviEICUN6X6W7w0=
 			</data>
 		</dict>
 		<key>Headers/HSMDecodeResult.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			JmyiZG4dRRcva9KAl867NjP5eeTrBUmcAPhRS4MzZ9M=
+			oH2tkRDMELQDu32NisSeuUDRzRiQv1TKML8irqvL834=
 			</data>
 		</dict>
 		<key>Headers/HSMDecodeResultArray.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			bsyexQI4ax/V77ljLBortRbGaWFykfVRXBMjLB9UNM4=
+			R/DPyY0U8ev9/eXkZEbH5lXVjH5Y2x0ic1tNJ8Vf+DA=
 			</data>
 		</dict>
 		<key>Headers/HSMDecoder.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Kxx+gToWDgfbumy1twJwv3IUR1kgdBOGnpvLS9xNA7o=
+			DOEjpwGTUUhlQ93/PUTERIMiB5jo1vfyS9TFwz8mMUo=
 			</data>
 		</dict>
 		<key>Headers/LicenseData.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			MnXZORFDUh31rUBKAN8wX4dsnFM2OkySLEMBKnDL6pg=
+			6eswtqs8jXE4anFUFuunftNj4TueSjJnQ8VWIJiLZxo=
 			</data>
 		</dict>
 		<key>Headers/LicenseParser.h</key>
@@ -662,6 +731,27 @@
 			<key>hash2</key>
 			<data>
 			AYxaBUgQAIlqWSXVrlbMR4nrofrHOiFjjJBuhzHhvjk=
+			</data>
+		</dict>
+		<key>Headers/MasterListScanPlugin.h</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			IWB/MHi4zAEFGfvRLB98I3GaTuDI0SeBksHz1x/8iuc=
+			</data>
+		</dict>
+		<key>Headers/MasterListScanResultListener.h</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			Rh/Wzmy8xwXpEfekOMMVb59dYwqkcvrj78N7wc8SrMs=
+			</data>
+		</dict>
+		<key>Headers/MasterListScanView.h</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			CcIMlKe7bZJmlX/90PBdKvrFKrGD97yQWM3Acj7XVus=
 			</data>
 		</dict>
 		<key>Headers/MotorVehicleData.h</key>
@@ -690,6 +780,13 @@
 			<key>hash2</key>
 			<data>
 			cuEuqniiESP1r604BNH6fLBcC0YDc1EtiwHhfentT/c=
+			</data>
+		</dict>
+		<key>Headers/PinchZoomListener.h</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			n6KI65hUPmSXpjU9rNZJqhT5TXC5NOIJOVTFFuZxjHs=
 			</data>
 		</dict>
 		<key>Headers/PluginHelper.h</key>
@@ -734,18 +831,32 @@
 			LeXMK5Mq+BSQXJGnGYZmR12XTtkuVFEPge6hOTZAZGY=
 			</data>
 		</dict>
+		<key>Headers/PreviewCountPlugin.h</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			sDzeggZx5Rzcb7QFHAxJ4WfBXNN+m/jwgRLfMBqyKn0=
+			</data>
+		</dict>
+		<key>Headers/PreviewCountResultListener.h</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			dBiG+WNbPsgNs9oAn9mc6hhUn/w7yg3S3bPfVfYdjlM=
+			</data>
+		</dict>
 		<key>Headers/PreviewSelectPlugin.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			tnu4Ul6oXlWNSDb2c5OnfrvMDlF68o00ZRbldT39/T8=
+			raUtDcv6i124lxaZ1X+50igL3+xlgDL2ne+TC5mZ36Q=
 			</data>
 		</dict>
 		<key>Headers/PreviewSelectView.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			GRH9GDgDJ6wILxguAO7bSviIBBFUCLqrhTXYjSY+cDQ=
+			5pBBSxcBo1FP7sePLcHpSnjar7m2YHXYF+lNZWMsDbo=
 			</data>
 		</dict>
 		<key>Headers/SearchAndFindLayoutDataSource.h</key>
@@ -759,7 +870,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			UEIq1sIWBR9vcQSvnV3qlWCdt0GOITm9oOaH5Kil0Iw=
+			irMz81f0dJn8ScRYfVhjTpZ11wXj73n88xxbQN2hUh8=
 			</data>
 		</dict>
 		<key>Headers/SearchLayoutDataSource.h</key>
@@ -815,21 +926,21 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			mSrldzkZuFw5GBpuE7KYS6nlb3ixh7GzU1MKIBxbDk0=
+			dFF4sX2LlAusFQb76ID5G9BFYUEtqUvXz0cK3q/i8N0=
 			</data>
 		</dict>
 		<key>Headers/SwiftFindPlugin.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			saLE/wj+0mHliXHcKZCF61j3nJXf7nmH/yCpgkivvTE=
+			Y8FaD0aY4hfLYcSm5x0+wZuSmIbAFpeMxyX0tD2y0HA=
 			</data>
 		</dict>
 		<key>Headers/SwiftPlugin.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			U7ItylPkilpZiRhZu9WGZLkE3OKnmP1NZ7NsnqQxg6o=
+			mzKuZLAjBLMsGVAeXQzcqjK9SD1g52QDoorPq0Ns60A=
 			</data>
 		</dict>
 		<key>Headers/SwiftSettings.h</key>
@@ -874,6 +985,13 @@
 			XbzgVoBp9AS5ywUOk4ZX8tCt4xBVEQSaS6FuXWNW5wk=
 			</data>
 		</dict>
+		<key>Success.png</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			OdCvV5lgXPAbfnjU3UG5orThatbY3QpN3PG04I/3vkY=
+			</data>
+		</dict>
 		<key>check-wrong.png</key>
 		<dict>
 			<key>hash2</key>
@@ -895,11 +1013,25 @@
 			g38g9RragF2vs4mL3L/Hv55+DdpsrZYCWFObdajLJrM=
 			</data>
 		</dict>
+		<key>imageMotorVehicleParser.png</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			0soYve6LB4fmVjf1D7y43+8ecfqZcJafGEtKy2zqBb8=
+			</data>
+		</dict>
+		<key>qrcode_for_unittesting.png</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			jRAAvG8JVOjsTiHxI43jFjxN0JsS/jNk3oWKSVV9ep8=
+			</data>
+		</dict>
 		<key>undecoded.png</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			bsUMs02WzJJ+KcAnGIHroizRxBB8bS2ceAm2JjUq4x0=
+			ZVW8+7WZQcVqpJD8ycXeLlQKgOc0eSNe2a+QC2BLwyU=
 			</data>
 		</dict>
 	</dict>
