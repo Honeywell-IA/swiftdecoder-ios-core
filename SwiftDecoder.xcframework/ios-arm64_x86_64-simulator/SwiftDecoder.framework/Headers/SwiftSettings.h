@@ -73,7 +73,10 @@
 #define DEC_AGC_EXPOSURE_QUALITY                     0x40002001
 #define DEC_AGC_NEXT_GAIN                            0x40002002
 #define DEC_AGC_SAMPLING_OPTIONS                     0x40002003
+
+#ifndef DEC_AUS_POST_INTERPRET_MODE
 #define DEC_AUS_POST_INTERPRET_MODE                  0x40010818
+#endif
 
 #define DEC_AZTEC_SYMBOL_SIZE                        0x40011202
 #define DEC_BLACK_LEVEL                              0x40005013
@@ -105,14 +108,21 @@
 #define DEC_I25_BOUNDARY_CHECK                       0x40010508
 #define DEC_IATA25_IMPROVE_BOUNDS                    0x40011505
 
+#ifndef DEC_IMAGE_MIRRORED
 #define DEC_IMAGE_MIRRORED                           0x40004003
+#endif
+
 #define DEC_ISSUE_IDENTICAL_SPACING                  0x40005019
 #define DEC_ISSUE_IDENTICAL_SYMBOLS                  0x40005004
 #define DEC_LINEAR_DAMAGE_IMPROVEMENTS               0x40005025
 #define DEC_LOW_ASPECT_RATIO                         0x40005005
 
 #define DEC_LOW_CONTRAST_IMPROVEMENTS                0x40005006
+
+#ifndef DEC_M25_CHECK_DIGIT_MODE
 #define DEC_M25_CHECK_DIGIT_MODE                     0x40011902
+#endif
+
 #define DEC_PHARMACODE_COLOR_BARS                    0x40011708
 #define DEC_PHARMACODE_MAX_BAR_COUNT                 0x40011703
 #define DEC_PHARMACODE_MIN_VALUE                     0x40011704
@@ -140,11 +150,18 @@
 #define DEC_POSTAL_UNDECODABLE_WIDTH                 0x40010807
 #define DEC_ROYAL_MAIL_FORMAT_CHECK_MIN_LENGTH       0x40010815
 #define DEC_AUS_POST_BAR_OUTPUT_ENABLED              0x40010817
+
+#ifndef DEC_AUS_POST_ZERO_FCC
 #define DEC_AUS_POST_ZERO_FCC                        0x40010813
+#endif
+
 #define DEC_POSTAL_KIX_BOTH_DIR                      0x40010821
 #define DEC_ROYAL_MAIL_CHECKSUM                      0x40010822
 
+#ifndef DEC_CAN_POST_BAR_OUTPUT
 #define DEC_CAN_POST_BAR_OUTPUT                      0x40010819
+#endif
+
 #define DEC_DATAMATRIX_MIN_MODULE_COUNT              0x40010405
 #define DEC_DATAMATRIX_MAX_MODULE_COUNT              0x40010403
 #define DEC_DATAMATRIX_MIN_MODULE_SIZE               0x40010406
@@ -167,16 +184,30 @@
 #define DEC_HK25_IMPROVE_BOUNDS                      0x40012603
 
 #define DEC_MAXICODE_SYMBOL_SIZE                     0x40010602
+
+#ifndef DEC_KOREA_POST_REVERSE
 #define DEC_KOREA_POST_REVERSE                       0x40013503
+#endif
+
 #define DEC_PDF417_ENHANCED_DAMAGE_HANDLING          0x40010710
 #define DEC_MICROPDF_IMPROVE_BOUNDS                  0x40010704
 #define DEC_OCR_BUSY_BACKGROUND                      0x40012308
 
+#ifndef DEC_MSI_CHECK_DIGIT_MODE
 #define DEC_MSI_CHECK_DIGIT_MODE                     0x40011602
+#endif
+
 #define DEC_MSI_IMPROVE_BOUNDS                       0x40011603
+
+#ifndef DEC_TELEPEN_OLD_STYLE
 #define DEC_TELEPEN_OLD_STYLE                        0x40012102
+#endif
+
 #define DEC_TELEPEN_IMPROVE_BOUNDS                   0x40012103
+
+#ifndef DEC_CODE11_CHECK_DIGIT_MODE
 #define DEC_CODE11_CHECK_DIGIT_MODE                  0x40011802
+#endif
 
 #define DEC_CODE11_IMPROVE_BOUNDS                    0x40011803
 #define DEC_NEC25_CHECK_DIGIT_MODE                   0x40012202

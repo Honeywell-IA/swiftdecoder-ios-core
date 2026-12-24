@@ -1,1038 +1,513 @@
-Copyright 2024
+Copyright 2026
 
-IOS SDM SDK
+[SDW - IOS SDM SDK : 6.9_2026.Q4.R2]
 
+Phase: DEVELOPMENT
+Distribution: EXTERNAL
+
+Notices Report Content
+ * License Data
+ * License Text
+ * Origin Copyright Text
 
 Components: 
 
-BoringSSL 0.0.33 : (SSLeay License - standalone AND OpenSSL License)
-Bzip2 1.0.8 : Bzip2 License
-curl 8.7.1 : MIT License
-firebase-ios-sdk 10.0.0 : Apache License 2.0
-FlatBuffers 2.0.4 : Apache License 2.0
-giflib  A library for processing GIFs 5.2.2 : MIT License
-google-re2 1.1.20240501 : BSD 3-clause "New" or "Revised" License
-google/google-toolbox-for-mac 2.3.2 : Apache License 2.0
-GoogleDataTransport 9.4.1 : Apache License 2.0
-GoogleUtilities 7.13.0 : Apache License 2.0
-gtm-session-fetcher 3.3.2 : Apache License 2.0
-ICU for C/C++ (ICU4C) 73.2 : ICU License
-leptonica 1.83.0 : BSD 2-clause "Simplified" License
-libjpeg-turbo 2.1.5 : (zlib License OR Independent JPEG Group License OR BSD 3-clause "New" or "Revised" License)
-libpng 1.6.37 : PNG Reference Library version 2
-libpng v1.6.38 : PNG Reference Library version 2
-libTIFF 4.5.1 : libtiff License
-libwebp 1.3.2 : BSD 3-clause "New" or "Revised" License
-libzip 1.9.0 : BSD 3-clause "New" or "Revised" License
-nanopb 2.30910.0 : zlib License
-Open Computer Vision Library (OpenCV) 4.5.5 : Apache License 2.0
-OpenSSL 3.2.1 : Apache License 2.0
-PromisesObjC 2.4.0 : Apache License 2.0
-Protobuf 3.26.0 : BSD 3-clause "New" or "Revised" License
-SwiftOCR 1.0 : Apache License 2.0
-zlib 2.8.9 : zlib License
-zstd 1.5.4 : (BSD 3-clause "New" or "Revised" License OR GNU General Public License v2.0 or later)
-
+BoringSSL 0.0.33: https://boringssl.googlesource.com/boringssl : (SSLeay License - standalone AND OpenSSL License)
+Bzip2 1.0.8: http://www.bzip.org/ : Bzip2 License
+CameraManager 5.1.3: https://github.com/imaginary-cloud/CameraManager : MIT License
+curl rc-8_23_0-2: https://curl.se/ : curl License
+firebase 10.11.0: https://www.firebase.com/ : Apache License 2.0
+firebase-ios-sdk 13.0.0: https://github.com/firebase/firebase-ios-sdk : Apache License 2.0
+FlatBuffers v22.11.22: http://google.github.io/flatbuffers/ : Apache License 2.0
+giflib  A library for processing GIFs 6.1.3: https://sourceforge.net/projects/giflib : MIT License
+google-re2 20251105: https://github.com/google/re2 : BSD 3-clause "New" or "Revised" License
+google/google-toolbox-for-mac v2.3.1: https://github.com/google/google-toolbox-for-mac : Apache License 2.0
+google/promises 2.4.1: https://github.com/google/promises : Apache License 2.0
+GoogleDataTransport 10.1.1: https://developers.google.com/ : Apache License 2.0
+GoogleUtilities 8.1.4: https://developers.google.com/ios : Apache License 2.0
+gtm-session-fetcher 5.3.1: https://github.com/google/gtm-session-fetcher : Apache License 2.0
+ICU for C/C++ (ICU4C) 78.3: https://github.com/unicode-org/icu/ : ICU License
+Keychain 0.3.1: https://github.com/pkrll/Keychain : MIT License
+leptonica v1.74.3: http://code.google.com/p/leptonica : BSD 2-clause "Simplified" License
+libjpeg-turbo 2.1.5: http://libjpeg-turbo.virtualgl.org/ : (zlib License OR Independent JPEG Group License OR BSD 3-clause "New" or "Revised" License)
+libpng v1.6.38: http://www.libpng.org/pub/png/libpng.html : PNG Reference Library version 2
+libTIFF 4.6.0: http://www.simplesystems.org/libtiff/ : libtiff License
+libwebp v0.7.3: https://developers.google.com/speed/webp/ : Apache License 2.0
+libzip 1.3.0: http://www.nih.at/libzip/ : BSD 3-clause "New" or "Revised" License
+minizip 1.1: http://www.winimage.com/zLibDll/minizip.html : zlib License
+nanopb 0.4.9.2: https://github.com/nanopb/nanopb : zlib License
+OpenSSL 3.6.2: https://www.openssl.org : Apache License 2.0
+OpenSSL 3.6.5: https://www.openssl.org : Apache License 2.0
+Protobuf 3.17.0: https://github.com/protocolbuffers/protobuf : BSD 3-clause "New" or "Revised" License
+Reachability 3.7.7: https://github.com/tonymillion/Reachability : BSD 2-clause "Simplified" License
+SwiftOCR 1.0: https://github.com/garnele007/SwiftOCR : Apache License 2.0
+zlib 1.3.1: http://www.zlib.net/ : zlib License
+zstd 1.5.5: https://facebook.github.io/zstd/ : (BSD 3-clause "New" or "Revised" License OR GNU General Public License v2.0 only)
 
 Copyright Text: 
 
-Bzip2 1.0.8 unknown:undefined
-	Copyright (C) 1996-2019 by Julian Seward.\n"
-	copyright (C) 1996-2019 Julian R Seward.  Allrights reserved.
-	Copyright (C) 1996-2019 Julian Seward <jseward@acm.org>
-OpenSSL 3.2.1 github:openssl/openssl:openssl-3.2.1
-	Copyright 1999-2018 The OpenSSL Project Authors. All Rights Reserved
-	Copyright 2014-2017 The OpenSSL Project Authors. All Rights Reserved
-	Copyright 2019-2023 The OpenSSL Project Authors. All Rights Reserved
-	Copyright 2008-2022 The OpenSSL Project Authors. All Rights Reserved
-	Copyright 2023 IBM Corp.
-	Copyright (c) 2015, CloudFlare, Inc.
-	(C)     C#else
-	Copyright Siemens AG 2015-2022
-	Copyright 2013-2022 The OpenSSL Project Authors. All Rights Reserved
-	Copyright 2007-2022 The OpenSSL Project Authors. All Rights Reserved
-	Copyright 2002-2016 The OpenSSL Project Authors. All Rights Reserved
-	Copyright 2001-2021 The OpenSSL Project Authors. All Rights Reserved
-	Copyright 1999-2023 The OpenSSL Project Authors. All Rights Reserved
-	Copyright 2018-2023 The OpenSSL Project Authors. All Rights Reserved
-	Copyright 2021 The OpenSSL Project Authors. All Rights Reserved
-	copyright purposes.It does not necessarily list everyone who has contributed code,since in some cases, their employer may be the copyright holder.To see the full list of contributors, see the revis
-	Copyright 2009-2022 The OpenSSL Project Authors. All Rights Reserved
-	Copyright 20xx-20yy The OpenSSL Project Authors. All Rights Reserved
-	Copyright 2000-2021 The OpenSSL Project Authors. All Rights Reserved
-	Copyright (c) 2004, EdelKey Project. All Rights Reserved
-	Copyright 2020-2022 The OpenSSL Project Authors. All Rights Reserved
-	Copyright 2004-2016 The OpenSSL Project Authors. All Rights Reserved
-	Copyright (C) 2017 National Security Research Institute. All Rights Reserved
-	Copyright (c) 2020, Intel Corporation. All Rights Reserved
-	Copyright 2015-2017 The OpenSSL Project Authors. All Rights Reserved
-	Copyright 2022-2023 The OpenSSL Project Authors. All Rights Reserved
-	Copyright 2011-2022 The OpenSSL Project Authors. All Rights Reserved
-	Copyright (C) 2006, Network Resonance, Inc. Copyright (C) 2011, RTFM, Inc. */
-	Copyright 2006-2017 The OpenSSL Project Authors. All Rights Reserved
-	Copyright 1995-2023 The OpenSSL Project Authors. All Rights Reserved
-	Copyright 2005-2021 The OpenSSL Project Authors. All Rights Reserved
-	Copyright 1995-2022 The OpenSSL Project Authors. All Rights Reserved
-	Copyright 2012-2016 The OpenSSL Project Authors. All Rights Reserved
-	Copyright 2006 NTT (Nippon Telegraph and Telephone Corporation) . * ALL RIGHTS RESERVED
-	copyright (c) 2013 by Mark Jason Dominus <mjd@cpan.org>.
-	Copyright 2000-2016 The OpenSSL Project Authors. All Rights Reserved
-	Copyright (c) 2021, Intel Corporation. All Rights Reserved
-	Copyright 2010-2022 The OpenSSL Project Authors. All Rights Reserved
-	Copyright 2015-2016 Cryptography Research, Inc.
-	Copyright (c) 2022, Hongren (Zenithal) Zheng <i@zenithal.me># All rights reserved
-	Copyright 2015-2023 The OpenSSL Project Authors. All Rights Reserved
-	Copyright 2021-2022 The OpenSSL Project Authors. All Rights Reserved
-	Copyright 2016-2018 The OpenSSL Project Authors. All Rights Reserved
-	Copyright=========
-	Copyright (c) 2019, Oracle and/or its affiliates.  All rights reserved
-	Copyright (c) 2004, Richard Levitte <richard@levitte.org> * All rights reserved
-	Copyright (c) 2007 KISA(Korea Information Security Agency). All rights reserved
-	Copyright 2005-2016 The OpenSSL Project Authors. All Rights Reserved
+BoringSSL 0.0.33 null: https://boringssl.googlesource.com/boringssl
+	No Copyrights found
+Bzip2 1.0.8 unknown: http://www.bzip.org/
+	Copyright (C) 1996-2019 by Julian Seward. "
+	copyright (C) 1996-2019 Julian R Seward. All rights reserved
+	Copyright (C) 1996-2019 Julian Seward <jseward@acm.org> Please read the WARNING, DISCLAIMER and PATENTS sections in the README file.
+	Copyright (C) 1996-2019 Julian Seward <jseward@acm.org> Please read the WARNING, DISCLAIMER and PATENTS sections in this file.
+CameraManager 5.1.3 null: https://github.com/imaginary-cloud/CameraManager
+	No Copyrights found
+curl rc-8_23_0-2 null: https://curl.se/
+	No Copyrights found
+curl rc-8_23_0-2 github:curl/curl:rc-8_23_0-2: https://curl.se/
+	No Copyrights found
+firebase 10.11.0 null: https://www.firebase.com/
+	No Copyrights found
+firebase-ios-sdk 13.0.0 null: https://github.com/firebase/firebase-ios-sdk
+	No Copyrights found
+FlatBuffers v22.11.22 null: http://google.github.io/flatbuffers/
+	No Copyrights found
+giflib  A library for processing GIFs 6.1.3 null: https://sourceforge.net/projects/giflib
+	No Copyrights found
+google-re2 20251105 null: https://github.com/google/re2
+	No Copyrights found
+google/google-toolbox-for-mac v2.3.1 null: https://github.com/google/google-toolbox-for-mac
+	No Copyrights found
+google/promises 2.4.1 null: https://github.com/google/promises
+	No Copyrights found
+GoogleDataTransport 10.1.1 null: https://developers.google.com/
+	No Copyrights found
+GoogleUtilities 8.1.4 null: https://developers.google.com/ios
+	No Copyrights found
+gtm-session-fetcher 5.3.1 null: https://github.com/google/gtm-session-fetcher
+	No Copyrights found
+ICU for C/C++ (ICU4C) 78.3 null: https://github.com/unicode-org/icu/
+	No Copyrights found
+Keychain 0.3.1 null: https://github.com/pkrll/Keychain
+	No Copyrights found
+leptonica v1.74.3 null: http://code.google.com/p/leptonica
+	No Copyrights found
+libjpeg-turbo 2.1.5 github:libjpeg-turbo/libjpeg-turbo:2.1.5: http://libjpeg-turbo.virtualgl.org/
+	Copyright (C) 1988-1989 by Jef Poskanzer. Permission to use, copy, modify, and distribute this software and its documentation for any purpose and without fee is hereby granted, provided that the above copy
+	Copyright (C) 1991-1995 Thomas G. Lane. For conditions of distribution and use, see the accompanying README.ijg file. This file contains the master control structure for the JPEG decompressor.
+	Copyright (C) 1991-1996 Thomas G. Lane. For conditions of distribution and use, see the accompanying README.ijg file.
+	Copyright (C) 1991-1996 Thomas G. Lane. Modified 2009 by Guido Vollbeding. libjpeg-turbo Modifications:
+	Copyright (C) 1991-1996 Thomas G. Lane. Modified 2017 by Guido Vollbeding. libjpeg-turbo Modifications:
+	Copyright (C) 1991-1997 Thomas G. Lane. Modifications:
+	Copyright (C) 1991-1997 Thomas G. Lane. Modified 1997-2009 by Guido Vollbeding. libjpeg-turbo Modifications:
+	Copyright (C) 1991-1997 Thomas G. Lane. Modified 2009 by Bill Allombert, Guido Vollbeding. libjpeg-turbo Modifications:
+	Copyright (C) 1991-1997 Thomas G. Lane. Modified 2011 by Guido Vollbeding. libjpeg-turbo Modifications:
+	Copyright (C) 1991-1997 Thomas G. Lane. Modified 2013-2019 by Guido Vollbeding. libjpeg-turbo Modifications:
+	Copyright (C) 1991-1997 Thomas G. Lane. Modified 2015-2019 by Guido Vollbeding. libjpeg-turbo Modifications:
+	Copyright (C) 1991-1997 Thomas G. Lane. Modified 2019 by Guido Vollbeding. libjpeg-turbo Modifications:
+	Copyright (C) 1991-1998 Thomas G. Lane. libjpeg-turbo Modifications:
+	Copyright (C) 1991-1998 Thomas G. Lane. Modification developed 2002-2018 by Guido Vollbeding. libjpeg-turbo Modifications:
+	Copyright (C) 1991-1998 Thomas G. Lane. Modified 2002-2009 by Guido Vollbeding. libjpeg-turbo Modifications:
+	Copyright (C) 1991-1998 Thomas G. Lane. Modified 2003-2008 by Guido Vollbeding. libjpeg-turbo Modifications:
+	Copyright (C) 1991-1998 Thomas G. Lane. Modified 2003-2010 by Guido Vollbeding. libjpeg-turbo Modifications:
+	Copyright (C) 1991-1998 Thomas G. Lane. Modified 2003-2011 by Guido Vollbeding. libjpeg-turbo Modifications:
+	copyright (C) 1991-2020 Thomas G. Lane, Guido Vollbeding. All Rights Reserved
+	Copyright (C) 1992-1997 Thomas G. Lane. It was modified by The libjpeg-turbo Project to include only code and information relevant to libjpeg-turbo. For conditions of distribution and use, see the ac
+	Copyright (C) 1994-1996 Thomas G. Lane. Modified 2002-2010 by Guido Vollbeding. libjpeg-turbo Modifications:
+	Copyright (C) 1994-1996 Thomas G. Lane. Modified 2009-2011 by Guido Vollbeding. libjpeg-turbo Modifications:
+	Copyright (C) 1994-1996 Thomas G. Lane. Modified 2009-2012 by Guido Vollbeding. libjpeg-turbo Modifications:
+	Copyright (C) 1994-1996 Thomas G. Lane. This file is part of the Independent JPEG Group's software. For conditions of distribution and use, see the accompanying README.ijg file. This file contains a 
+	Copyright (C) 1994-1996 Thomas G. Lane. This file is part of the Independent JPEG Group's software. For conditions of distribution and use, see the accompanying README.ijg file. This file contains ap
+	Copyright (C) 1994-1996 Thomas G. Lane. This file is part of the Independent JPEG Group's software. For conditions of distribution and use, see the accompanying README.ijg file. This file implements 
+	Copyright (C) 1994-1997 Thomas G. Lane. It was modified by The libjpeg-turbo Project to include only code relevant to libjpeg-turbo. For conditions of distribution and use, see the accompanying READM
+	Copyright (C) 1994-1997 Thomas G. Lane. Modified 2009-2017 by Guido Vollbeding. libjpeg-turbo Modifications:
+	Copyright (C) 1994-1998 Thomas G. Lane. Modified 2010 by Guido Vollbeding. libjpeg-turbo Modifications:
+	Copyright (C) 1995-1998 Thomas G. Lane. Modified 2000-2009 by Guido Vollbeding. libjpeg-turbo Modifications:
+	Copyright (C) 1995-2019 Thomas G. Lane, Guido Vollbeding. libjpeg-turbo Modifications:
+	Copyright (c) 1996-1997 by Agner Fog. temp3 = temp >> (CHAR_BIT sizeof(int) - 1); temp ^= temp3; temp -= temp3; temp is abs value of input For a negative input, want temp2 = bitwise complement of abs
+	Copyright (c) 1996-1997 by Agner Fog. This code assumes we are on a two's complement machine. nbits = temp >> (CHAR_BIT sizeof(int) - 1); temp += nbits; nbits ^= temp;
+	Copyright (C) 1997-1998 Thomas G. Lane, Todd Newman.
+	Copyright (C) 1997-2020 by Dimitri van Heesch
+	Copyright (C) 1999-2006 MIYASAKA Masaru.
+	Copyright (C) 1999-2006 MIYASAKA Masaru. ; ; This software is provided 'as-is', without any express or implied ; warranty. In no event will the authors be held liable for any damages ; arising from t
+	Copyright (C) 1999-2006 MIYASAKA Masaru. ; For conditions of distribution and use, see copyright notice in jsimdext.inc
+	Copyright (C) 1999-2006 MIYASAKA Masaru. ; For conditions of distribution and use, see copyright notice in jsimdext.inc ; ; This file should be assembled with NASM (Netwide Assembler), ; can not be a
+	Copyright (C) 1999-2006 MIYASAKA Masaru. ; For conditions of distribution and use, see copyright notice in jsimdext.inc ; Each IDCT routine is responsible for range-limiting its results and ; convert
+	Copyright (C) 1999-2006 MIYASAKA Masaru. For conditions of distribution and use, see copyright notice in jsimdext.inc
+	Copyright (C) 1999-2006 MIYASAKA Masaru. For conditions of distribution and use, see copyright notice in jsimdext.inc This file contains stubs for when there is no SIMD support available.
+	Copyright (C) 1999-2006 MIYASAKA Masaru. For conditions of distribution and use, see copyright notice in jsimdext.inc This file contains the interface between the "normal" portions of the library and
+	Copyright (C) 1999-2006 MIYASAKA Masaru. This software is provided 'as-is', without any express or implied warranty. In no event will the authors be held liable for any damages arising from the use o
+	Copyright (c) 2007 Ariel Flesler - aflesler
+	Copyright (C) 2009, 2011, 2014-2015, 2018, 2020 D. R. Commander. For conditions of distribution and use, see the accompanying README.ijg file. This file contains additional configuration options that
+	Copyright (C) 2009, 2011, 2014-2015, 2023 D. R. Commander. For conditions of distribution and use, see the accompanying README.ijg file. This file contains output colorspace conversion routines.
+	Copyright (C) 2009, 2011-2012, 2016, 2018, 2020 D. R. Commander. ; ; Based on the x86 SIMD extension for IJG JPEG library
+	Copyright (C) 2009, 2014-2015, 2020 D. R. Commander. For conditions of distribution and use, see the accompanying README.ijg file. This file contains 2-pass color quantization (color mapping) routine
+	Copyright (C) 2009, 2015 D. R. Commander. For conditions of distribution and use, see the accompanying README.ijg file. This file contains 1-pass color quantization (color mapping) routines. These ro
+	Copyright (C) 2009-2011, 2018 D. R. Commander. For conditions of distribution and use, see the accompanying README.ijg file. This file contains optional default-setting code for the JPEG compressor. 
+	Copyright (C) 2009-2012, 2015, 2022 D. R. Commander. For conditions of distribution and use, see the accompanying README.ijg file. This file contains input colorspace conversion routines.
+	Copyright (C) 2009-2022 D. R. Commander.
+	Copyright (C) 2010 D. R. Commander. For conditions of distribution and use, see the accompanying README.ijg file. This file contains routines to write JPEG datastream markers.
+	Copyright (C) 2010, 2013-2014, 2017, 2019-2022 D. R. Commander. For conditions of distribution and use, see the accompanying README.ijg file. This file contains a command-line user interface for the 
+	Copyright (C) 2010, 2014, 2017, 2019-2022 D. R. Commander. For conditions of distribution and use, see the accompanying README.ijg file. This file contains a command-line user interface for JPEG tran
+	Copyright (C) 2010, 2016 D. R. Commander. For conditions of distribution and use, see the accompanying README.ijg file. This file contains the main buffer controller for decompression. The main buffe
+	Copyright (C) 2010, 2016, 2018 D. R. Commander. For conditions of distribution and use, see the accompanying README.ijg file. This file contains master control logic for the JPEG compressor. These ro
+	Copyright (C) 2010, 2017, 2021-2022 D. R. Commander. For conditions of distribution and use, see the accompanying README.ijg file. This file contains image transformation routines and other utility c
+	Copyright (C) 2010, 2018, 2022 D. R. Commander. For conditions of distribution and use, see the accompanying README.ijg file. This file contains routines to process some of cjpeg's more complicated c
+	Copyright (C) 2010, 2020 D. R. Commander. For conditions of distribution and use, see the accompanying README.ijg file. JPEG compatibility macros These declarations are considered internal to the JPE
+	Copyright (C) 2011 Nokia Corporation and/or its subsidiary(-ies).
+	Copyright (C) 2011, 2013, 2016, 2019, 2022 D. R. Commander. For conditions of distribution and use, see the accompanying README.ijg file. This file contains decompression data source routines for the case of rea
+	Copyright (C) 2011, 2014, 2016, 2019, 2022 D. R. Commander. For conditions of distribution and use, see the accompanying README.ijg file. This file contains compression data destination routines for 
+	Copyright (C) 2011, 2014-2015 D. R. Commander. For conditions of distribution and use, see the accompanying README.ijg file. This file contains the forward-DCT management logic. This code selects a p
+	Copyright (C) 2011, 2014-2015, 2018, 2019-2020, 2022 D. R. Commander. All Rights Reserved
+	Copyright (C) 2011, 2014-2015, 2018, 2020, 2023 D. R. Commander. For conditions of distribution and use, see the accompanying README.ijg file. This file contains code for merged upsampling/color conversion.
+	Copyright (C) 2012, 2015, 2022 D. R. Commander. For conditions of distribution and use, see the accompanying README.ijg file. This file contains routines to decode JPEG datastream markers. Most of th
+	Copyright (C) 2013 Linaro Limited. For conditions of distribution and use, see the accompanying README.ijg file. This file contains code for merged upsampling/color conversion.
+	Copyright (C) 2013 Linaro Limited. For conditions of distribution and use, see the accompanying README.ijg file. This file contains output colorspace conversion routines.
+	Copyright (C) 2013 MIPS Technologies, Inc., California. For conditions of distribution and use, see the accompanying README.ijg file. This file contains the inverse-DCT management logic. This code se
+	Copyright (C) 2013, 2016, 2022 D. R. Commander. For conditions of distribution and use, see the accompanying README.ijg file. This file contains compression data destination routines for the case of 
+	Copyright (C) 2013, 2022 D. R. Commander. For conditions of distribution and use, see the accompanying README.ijg file. This file contains routines to set the default Huffman tables, if they are not 
+	Copyright (C) 2013-2014 Linaro Limited.
+	Copyright (C) 2013-2014 MIPS Technologies, Inc., California.
+	Copyright (C) 2014 D. R. Commander. For conditions of distribution and use, see the accompanying README.ijg file. This file contains a floating-point implementation of the inverse DCT (Discrete Cosin
+	Copyright (C) 2014 Jay Foad. All Rights Reserved
+	Copyright (C) 2014 MIPS Technologies, Inc., California. For conditions of distribution and use, see the accompanying README.ijg file. This file contains input colorspace conversion routines.
+	Copyright (C) 2014, 2017, 2021-2022 D. R. Commander. For conditions of distribution and use, see the accompanying README.ijg file. This file defines the error and message codes for the JPEG library. 
+	Copyright (C) 2014, 2022 D. R. Commander. For conditions of distribution and use, see the accompanying README.ijg file. This file contains a very simple stand-alone application that inserts user-supp
+	Copyright (C) 2014-2015, 2017, 2019, 2022 D. R. Commander. For conditions of distribution and use, see the accompanying README.ijg file. This file contains routines to write output images in Microsof
+	Copyright (C) 2015 D. R. Commander. For conditions of distribution and use, see the accompanying README.ijg file. This file contains a fast, not so accurate integer implementation of the forward DCT 
+	Copyright (C) 2015 D. R. Commander. For conditions of distribution and use, see the accompanying README.ijg file. This file contains a fast, not so accurate integer implementation of the inverse DCT 
+	Copyright (C) 2015 D. R. Commander. For conditions of distribution and use, see the accompanying README.ijg file. This file contains inverse-DCT routines that produce reduced-size output:
+	Copyright (C) 2015 D. R. Commander. For conditions of distribution and use, see the accompanying README.ijg file. This include file contains common declarations for the forward and inverse DCT module
+	Copyright (C) 2015 Google, Inc.
+	Copyright (C) 2015 Google, Inc. For conditions of distribution and use, see the accompanying README.ijg file. This file contains a command-line user interface for the JPEG decompressor. It should wor
+	Copyright (C) 2015 Google, Inc. For conditions of distribution and use, see the accompanying README.ijg file. This file contains application interface code for the decompression half of the JPEG libr
+	Copyright (C) 2015 Google, Inc. For conditions of distribution and use, see the accompanying README.ijg file. This file contains input control logic for the JPEG decompressor. These routines are conc
+	Copyright (C) 2015 Google, Inc. For conditions of distribution and use, see the accompanying README.ijg file. This file contains master control logic for the JPEG decompressor. These routines are con
+	Copyright (C) 2015 Google, Inc. For conditions of distribution and use, see the accompanying README.ijg file. This file defines the application interface for the JPEG library. Most applications using
+	Copyright (C) 2015 Intel Corporation.
+	Copyright (C) 2015 Intel Corporation. ; ; Based on the x86 SIMD extension for IJG JPEG library
+	Copyright (C) 2015, 2017, 2022 D. R. Commander. For conditions of distribution and use, see the accompanying README.ijg file. This file contains routines to write output images in GIF format.
+	Copyright (C) 2015, 2017-2018, 2021, 2022 D. R. Commander. For conditions of distribution and use, see the accompanying README.ijg file. This file contains routines to read input images in Microsoft "
+	Copyright (C) 2015, 2018 D. R. Commander. For conditions of distribution and use, see the accompanying README.ijg file. This file contains probability estimation tables for common use in arithmetic e
+	Copyright (C) 2015, 2018, 2021-2022 D. R. Commander. For conditions of distribution and use, see the accompanying README.ijg file. This file contains portable arithmetic entropy encoding routines for
+	Copyright (C) 2015, 2019 D. R. Commander. For conditions of distribution and use, see the accompanying README.ijg file. This file contains downsampling routines.
+	Copyright (C) 2015, 2020 D. R. Commander. For conditions of distribution and use, see the accompanying README.ijg file. This file contains a slower but more accurate integer implementation of the for
+	Copyright (C) 2015, 2020 D. R. Commander. For conditions of distribution and use, see the accompanying README.ijg file. This file contains a slower but more accurate integer implementation of the inv
+	Copyright (C) 2015, 2020 Google, Inc. For conditions of distribution and use, see the accompanying README.ijg file. This file contains the coefficient buffer controller for decompression. This contro
+	Copyright (C) 2015-2016, 2018, 2019-2022 D. R. Commander. For conditions of distribution and use, see the accompanying README.ijg file. This file contains Huffman entropy decoding routines for progressive 
+	Copyright (C) 2015-2016, 2018, 2022 Matthieu Darbois.
+	Copyright (C) 2015-2016, 2018, 2022 Matthieu Darbois. Based on the x86 SIMD extension for IJG JPEG library,
+	Copyright (C) 2015-2017, 2020, 2021-2023 D. R. Commander. For conditions of distribution and use, see the accompanying README.ijg file. This file contains routines to read input images in PPM/PGM format. T
+	Copyright (C) 2015-2020, 2022 D. R. Commander. For conditions of distribution and use, see the accompanying README.ijg file. This file contains portable arithmetic entropy encoding routines for JPEG 
+	Copyright (C) 2016 D. R. Commander. ; ; Based on ; x86 SIMD extension for IJG JPEG library
+	Copyright (C) 2016 Matthieu Darbois. ; ; Based on the x86 SIMD extension for IJG JPEG library
+	Copyright (C) 2016, 2018 Matthieu Darbois ; ; Based on the x86 SIMD extension for IJG JPEG library
+	Copyright (C) 2016, 2021-2022 D. R. Commander. For conditions of distribution and use, see the accompanying README.ijg file. This file contains the JPEG system-independent memory management routines.
+	Copyright (C) 2016, 2022 D. R. Commander. For conditions of distribution and use, see the accompanying README.ijg file. This file contains application interface code for the decompression half of the
+	Copyright (C) 2016-2018 Loongson Technology Corporation Limited, BeiJing.
+	Copyright (C) 2016-2018 Loongson Technology Corporation Limited, BeiJing. All Rights Reserved
+	Copyright (C) 2016-2018 Loongson Technology Corporation Limited, BeiJing. Based on the x86 SIMD extension for IJG JPEG library,
+	Copyright (C) 2017 D. R. Commander. For conditions of distribution and use, see the accompanying README.ijg file. This file provides code to read International Color Consortium (ICC) device profiles 
+	Copyright (C) 2017 D. R. Commander. For conditions of distribution and use, see the accompanying README.ijg file. This file provides code to write International Color Consortium (ICC) device profiles
+	Copyright (C) 2017, 2019, 2021 D. R. Commander. For conditions of distribution and use, see the accompanying README.ijg file. This file contains common declarations for the sample applications cjpeg 
+	Copyright (C) 2017, 2019, 2022 D. R. Commander. For conditions of distribution and use, see the accompanying README.ijg file. This file contains routines to write output images in Targa format.
+	Copyright (C) 2017, 2019-2020, 2022 D. R. Commander. For conditions of distribution and use, see the accompanying README.ijg file. This file contains routines to write output images in PPM/PGM format
+	Copyright (C) 2017, 2021 D. R. Commander. For conditions of distribution and use, see the accompanying README.ijg file. This file contains declarations for image transformation routines and other uti
+	Copyright (C) 2017-2018 D. R. Commander. For conditions of distribution and use, see the accompanying README.ijg file. This file contains convenience functions for performing quick & dirty CMYK<->RGB
+	Copyright (C) 2017-2018 D. R. Commander. For conditions of distribution and use, see the accompanying README.ijg file. This file provides a really simple implementation of the system- dependent porti
+	Copyright (C) 2018 Matthias R
+	Copyright (C) 2018 Matthias R ; ; Based on the x86 SIMD extension for IJG JPEG library
+	Copyright (C) 2018 Matthias R ; ; Based on the x86 SIMD extension for IJG JPEG library - version 1.02
+	Copyright (C) 2018 Matthias R For conditions of distribution and use, see the accompanying README.ijg file. This file contains declarations for Huffman entropy decoding routines that are shared betwe
+	Copyright (C) 2018 Matthias R For conditions of distribution and use, see the accompanying README.ijg file. This file contains Huffman entropy decoding routines.
+	Copyright (c) 2018 Steven Benner (http://stevenbenner.com/).
+	Copyright (C) 2018, 2021-2022 D. R. Commander. For conditions of distribution and use, see the accompanying README.ijg file. This file contains routines to read input images in Targa format.
+	Copyright (C) 2018, 2022 Matthieu Darbois. All Rights Reserved
+	Copyright (C) 2019 Google LLC.
+	Copyright (C) 2019, 2022 D. R. Commander. For conditions of distribution and use, see the accompanying README.ijg file. This file contains common support routines used by the IJG application programs
+	Copyright (C) 2019-2020 Arm Limited. For conditions of distribution and use, see the accompanying README.ijg file. This file contains upsampling routines.
+	Copyright (C) 2020 Arm Limited.
+	Copyright (C) 2020 Arm Limited. Based on the x86 SIMD extension for IJG JPEG library,
+	Copyright (C) 2020 Arm Limited. For conditions of distribution and use, see the accompanying README.ijg file. This file contains Huffman entropy encoding routines.
+	Copyright (C) 2020 D. R. Commander. For conditions of distribution and use, see the accompanying README.ijg file.
+	Copyright (C) 2020 D. R. Commander. For conditions of distribution and use, see the accompanying README.ijg file. This file contains initialization logic for the JPEG compressor. This routine is in c
+	Copyright (C) 2020 D. R. Commander. For conditions of distribution and use, see the accompanying README.ijg file. This file contains library routines for transcoding decompression, that is, reading r
+	Copyright (C) 2020 Google, Inc. For conditions of distribution and use, see the accompanying README.ijg file.
+	Copyright (C) 2020, 2022 D. R. Commander. For conditions of distribution and use, see the accompanying README.ijg file. This file contains library routines for transcoding compression, that is, writi
+	Copyright (C) 2020-2021 Arm Limited. All Rights Reserved
+	Copyright (C) 2020-2021 Arm Limited. For conditions of distribution and use, see the accompanying README.ijg file.
+	Copyright (C) 2021 Alex Richardson. For conditions of distribution and use, see the accompanying README.ijg file. This file contains Huffman entropy encoding routines for progressive JPEG.
+	Copyright (C) 2021 Alex Richardson. For conditions of distribution and use, see the accompanying README.ijg file. This file provides common declarations for the various JPEG modules. These declaratio
+	Copyright (C) 2021 D. R. Commander. For conditions of distribution and use, see the accompanying README.ijg file. This file defines the error and message codes for the cjpeg/djpeg applications. These
+	Copyright (C) 2021-2022 D. R. Commander. For conditions of distribution and use, see the accompanying README.ijg file. This file contains routines to read input images in GIF format.
+	Copyright (C) 2022 D. R. Commander. For conditions of distribution and use, see the accompanying README.ijg file. This file contains a very simple stand-alone application that displays the text in CO
+	Copyright (C) 2022 D. R. Commander. For conditions of distribution and use, see the accompanying README.ijg file. This file contains application interface code for the compression half of the JPEG li
+	Copyright (C) 2022 D. R. Commander. For conditions of distribution and use, see the accompanying README.ijg file. This file contains declarations for Huffman entropy encoding routines that are shared
+	Copyright (C) 2022 D. R. Commander. For conditions of distribution and use, see the accompanying README.ijg file. This file contains simple error-reporting and trace-message routines. These are suita
+	Copyright (C) 2022 D. R. Commander. For conditions of distribution and use, see the accompanying README.ijg file. This file contains tables and miscellaneous utility routines needed for both compress
+	Copyright (C) 2022 D. R. Commander. For conditions of distribution and use, see the accompanying README.ijg file. This file contains the compression preprocessing controller. This controller manages 
+	Copyright (C) 2022 D. R. Commander. For conditions of distribution and use, see the accompanying README.ijg file. This file exists to provide a single place to fix any problems with including the wro
+	Copyright (C)2009-2023 D. R. Commander. All Rights Reserved
+	Copyright (C)2015 Viktor Szathm
+	Copyright (C)2015 Viktor Szathm Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met: - Redistributions of sour
+	Copyright (C)2021 Alex Richardson. All Rights Reserved
+	Copyright 1990 David Koblas. | Permission to use, copy, modify, and distribute this software | | and its documentation for any purpose and without fee is hereby | | granted, provided that the above c
+	Copyright 2009 Pierre Ossman <ossman@cendio.se> for Cendio AB Based on the x86 SIMD extension for IJG JPEG library,
+	Copyright 2009, 2012 Pierre Ossman <ossman@cendio.se> for Cendio AB
+	Copyright 2011 Alex Neundorf
+	Copyright 2011 Eric NOULARD
+	Copyright 2011 Nikita Krupen Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met: Redistributions of source co
+	Copyright 2011, 2013-2015 Kitware, Inc.
+	Copyright 2013 Dimitri John Ledkov
+	Copyright 2014 Daniele E. Domenichelli
+	Copyright 2014 Rolf Eike Beer
+	Copyright 2015 Alex Turbov
+	Copyright 2016 Dmitry Marakasov
+	Copyright 2016 Roger Leigh
+	Copyright 2016, 2019 D. R. Commander
+	Copyright 2018 Matthias R
+	copyright ACM and IEEE, and it may not be used for commercial purposes. A somewhat less technical, more leisurely introduction to JPEG can be found in "The Data Compression Book" by Mark Nelson and Je
+	copyright header in that file, then you can
+	copyright is claimed. This code is in the public domain; do with it what you wish. Equivalent code is available from RSA Data Security, Inc. This code has been tested against that, and is equivalent, 
+	Copyright jQuery Foundation and other contributors; Licensed MIT
+	copyright or license notices
+	copyright or license text in that file.
+	Copyright Vasil Dinkov, Vadikom Web Ltd. http://vadikom.com; Licensed MIT
+	COPYRIGHT); fprintf(stderr, "Emulating The Independent JPEG Group JVERSION); printed_version = TRUE; } cinfo->err->trace_level++;
+libpng v1.6.38 github:glennrp/libpng:v1.6.38: http://www.libpng.org/pub/png/libpng.html
+	(C) AC_LINK_IFELSE( AC_LANG_POP]) if test yes != "$lt_cv_cc_needs_belf"; then this is probably gcc 2.8.0, egcs 1.0 or newer; no need for -belf CFLAGS=$SAVE_CFLAGS fi ;; -solaris) Find out what ABI is 
+	(C) Source file extension for C test sources. ac_ext=c Object file extension for compiled C test sources. objext=o _LT_TAGVAR(objext, $1)=$objext
+	(c) Willem van Schaik, 2000",IDC_STATIC,48,52,90,8 LTEXT "to demonstrate the use of libpng in Visual C", IDC_STATIC,25,38,136,8 END
+	Copyright (C) 1989, 1991, 1996-2019, 2021, 2022 Free Software Foundation, Inc.
+	Copyright (C) 1994 X Consortium
+	Copyright (c) 1995-1996 Guy Eric Schalnat, Group 42, Inc.
+	Copyright (c) 1995-1996 Guy Eric Schalnat, Group 42, Inc. The software is supplied "as is", without warranty of any kind, express or implied, including, without limitation, the warranties of merchanta
+	Copyright (c) 1995-1996 Guy Eric Schalnat, Group 42, Inc." PNG_STRING_NEWLINE; endif }
+	Copyright (c) 1995-2022 The PNG Reference Library Authors.
+	Copyright (c) 1996-1997 Andreas Dilger
+	Copyright (c) 1996-1997 Andreas Dilger" PNG_STRING_NEWLINE
+	Copyright (c) 1996-1997 Andreas Dilger, are derived from libpng-0.88,
+	Copyright (c) 1996-1997 Andreas Dilger.
+	Copyright (C) 1996-2001, 2003, 2004-2019, 2021, 2022 Free Software Foundation, Inc. Written by Gordon Matzigkeit, 1996 This file is free software; the Free Software Foundation gives unlimited permission to c
+	Copyright (C) 1996-2021 Free Software Foundation, Inc. This file is free software; the Free Software Foundation gives unlimited permission to copy and/or distribute it, with or without modifications, 
+	Copyright (c) 1998-2000 Glenn Randers-Pehrson, are derived from
+	Copyright (c) 1998-2002, 2004, 2006-2018 Glenn Randers-Pehrson" PNG_STRING_NEWLINE
+	Copyright (c) 1998-2015, 2017 Greg Roelofs. All rights reserved
+	Copyright (c) 1998-2018 Glenn Randers-Pehrson
+	copyright (C) 1999-2019 by Willem van Schaik <willem at schaik dot com>
+	Copyright (c) 2000-2002, 2004, 2006-2018 Glenn Randers-Pehrson, are
+	Copyright (c) 2000-2002, 2004, 2006-2018 Glenn Randers-Pehrson.
+	Copyright (c) 2000-2008 Adam M. Costello and Cosmin Truta. This software may be modified only if its author and version information is updated accurately, and may be redistributed only if accompanied 
+	Copyright (C) 2004, 2011-2019, 2021, 2022 Free Software Foundation, Inc. Written by Scott James Remnant, 2004 This file is free software; the Free Software Foundation gives unlimited permission to copy
+	Copyright (C) 2004-2005, 2007, 2008-2009, 2011, 2012-2019, 2021, 2022 Free Software Foundation, Inc. Written by Gary V. Vaughan, 2004 This file is free software; the Free Software Foundation gives unlimited permis
+	Copyright (C) 2004-2005, 2007, 2009, 2011-2019, 2021, 2022 Free Software Foundation, Inc. Written by Scott James Remnant, 2004. This file is free software; the Free Software Foundation gives unlimited 
+	Copyright (C) 2004-2019, 2021 Bootstrap Authors
+	Copyright (C) 2011 Free Software Foundation, Inc. This config.lt script is free software; the Free Software Foundation gives unlimited permision to copy, distribute and modify it." while test 0 != $[]
+	Copyright (c) 2011-2017 John Cunningham Bowler
+	Copyright (c) 2013 John Cunningham Bowler Last changed in libpng 1.6.0 [February 14, 2013]
+	Copyright (c) 2015 John Cunningham Bowler Last changed in libpng 1.6.20 [December 3, 2015]
+	Copyright (c) 2016 John Cunningham Bowler Last changed in libpng 1.6.24 [August 4, 2016]
+	Copyright (c) 2017-2018 Arm Holdings. All rights reserved
+	Copyright (c) 2018-2022 Cosmin Truta
+	Copyright (c) 2018-2022 Cosmin Truta" PNG_STRING_NEWLINE
+	Copyright (c) 2018-2022 Cosmin Truta.
+	Copyright (c) Willem van Schaik, 1999, 2011-2012 Two images (ftbbn0g01.png and ftbbn0g02.png) are by Glenn Randers-Pehrson, 2012 Permission to use, copy, modify, and distribute these images for any p
+	Copyright (C) year name of author
+	Copyright / 4. Immediately followed by any lines between the previous matches, except lines preceding the intervening completely blank line. For example, see the header comments of this file. func_ver
+	Copyright 1998-2007, 2015, 2017-2018 Glenn Randers-Pehrson
+	Copyright 2000, 2017 Willem van Schaik.
+	Copyright 2015 The Chromium Authors. All rights reserved
+	Copyright 2016 Google Inc.
+	copyright = p; wpng_info.have_text |= TEXT_COPY; if ((result = wpng_isvalid_latin1((uch )p, len)) >= 0) { fprintf(stderr, " " PROGNAME " warning: character code" " %u is %sdiscouraged by the PNG speci
+	copyright of the authors, see the COPYRIGHT define above. The
+	COPYRIGHT return PNG_STRING_COPYRIGHT else return PNG_STRING_NEWLINE "libpng version 1.6.38" PNG_STRING_NEWLINE
+	copyright' symbol 0xA9U (©) in ISO-Latin-1 encoding and 0xC20xA9 (Â©) in UTF-8.
+	copyright(NULL)); Also, the PNG logo (in PNG format, of course) is supplied in the files "pngbar.png" and "pngbar.jpg (88x31) and "pngnow.png" (98x31).
+	copyright(NULL)); Show the version of libpng used in building the library fprintf(STDERR, " library (%lu):%s", (unsigned long)png_access_version_number(), png_get_header_version(NULL)); Show the versi
+	copyright(png_const_structrp png_ptr) { PNG_UNUSED(png_ptr) Silence compiler warning about unused png_ptr
+	COPYRIGHT: Written by John Cunningham Bowler, 2011, 2013-2015. To the extent possible under law, the author has waived all copyright and related or neighboring rights to this work. This work is published from:
+	COPYRIGHT: Written by John Cunningham Bowler, 2011, 2017. To the extent possible under law, the author has waived all copyright and related or neighboring rights to this work. This work is published f
+	COPYRIGHT: Written by John Cunningham Bowler, 2015. Revised by Glenn Randers-Pehrson, 2017, to add buffer-size check. To the extent possible under law, the authors have waived all copyright and relate
+	copyright; ++num_text; } if (mainprog_ptr->have_text & TEXT_EMAIL) { text[num_text].compression = PNG_TEXT_COMPRESSION_NONE; text[num_text].key = "E-mail"; text[num_text].text = mainprog_ptr->email; +
+	copyright; char char url; int filter; command-line-filter flag, not PNG row filter! int pnmtype; int sample_depth; int interlaced; int have_bg; int have_time; int have_text; jmp_buf jmpbuf; uch bg_red
+libTIFF 4.6.0 gitlab:libtiff/libtiff:v4.6.0: http://www.simplesystems.org/libtiff/
+	(c) Richard Nolde 2006-2010 Permission to use, copy, modify, distribute, and sell this software and its documentation for any purpose is hereby granted without fee, provided that (i) the above copyrig
+	Copyright (c( 1996 USAF Phillips Laboratory Permission to use, copy, modify, distribute, and sell this software and its documentation for any purpose is hereby granted without fee, provided that (i) t
+	Copyright (c) 1985-1987, 1993, 1994 The Regents of the University of California. All rights reserved
+	Copyright (c) 1988-1997 Sam Leffler
+	Copyright (c) 1988-1997 Sam Leffler ");
+	Copyright (c) 1990 by Sun Microsystems, Inc. Author: Patrick J. Naughton naughton@wind.sun.com
+	Copyright (C) 1990, 1995 Frank D. Cringle. include "libport.h" include "tif_config.h"
+	Copyright (C) 1990, 1995 Frank D. Cringle. include "tif_fax3.h" define G3CODES include "t4.h" include <stdio.h>
+	Copyright (C) 1990, 1995 Frank D. Cringle. include "tiff.h"
+	Copyright (c) 1991-1997 Silicon Graphics, " "Inc ");
+	Copyright (c) 1991-1997 Silicon Graphics, Inc.
+	Copyright (c) 1991-1997 Silicon Graphics, Inc. Permission to use, copy, modify, distribute, and sell this software and its documentation for any purpose is hereby granted without fee, provided that (i
+	Copyright (c) 1991-1997 Silicon Graphics, Inc. Revised: 2/18/01 BAR -- added syntax for extracting single images from multi-image TIFF files.
+	Copyright (c) 1996 BancTec AB Permission to use, copy, modify, distribute, and sell this software for any purpose is hereby granted without fee, provided that (i) the above copyright notices and this 
+	Copyright (c) 1996 Mike Johnson
+	Copyright (c) 1996 Pixar Permission to use, copy, modify, distribute, and sell this software and its documentation for any purpose is hereby granted without fee, provided that (i) the above copyright 
+	Copyright (c) 1997 Greg Ward Larson
+	Copyright (c) 1997 Silicon Graphics, Inc. Permission to use, copy, modify, distribute, and sell this software and its documentation for any purpose is hereby granted without fee, provided that (i) the
+	Copyright (c) 1999-2000 Frank Warmerdam
+	Copyright (c) 2000 Frank Warmerdam Permission to use, copy, modify, distribute, and sell this software and its documentation for any purpose is hereby granted without fee, provided that (i) the above
+	Copyright (c) 2002-2004, 2008, 2010 Andrey Kiselev <dron@ak4719.spb.edu> Permission to use, copy, modify, distribute, and sell this software and its documentation for any purpose is hereby granted without fee, provid
+	Copyright (c) 2003 Ross Finlayson Permission to use, copy, modify, distribute, and sell this software and its documentation for any purpose is hereby granted without fee, provided that (i) the above c
+	Copyright (C) 2004 Andrey Kiselev <dron@ak4719.spb.edu> dnl dnl Permission to use, copy, modify, distribute, and sell this software and dnl its documentation for any purpose is hereby granted without
+	Copyright (c) 2004 Andrey Kiselev" {TIFFTAG_FAXSUBADDRESS, "Fax subaddress"}, DGN tags {TIFFTAG_UNIQUECAMERAMODEL, "No camera"}, {TIFFTAG_CAMERASERIALNUMBER, "1234567890"}}; define NTAGS (sizeof(asci
+	Copyright (c) 2007, 2012 Frank Warmerdam <warmerdam@pobox.com> Permission to use, copy, modify, distribute, and sell this software and its documentation for any purpose is hereby granted without fee, provi
+	Copyright (c) 2007-2010 Richard " "Nolde "); exit(EXIT_SUCCESS); break; case 'w': tile width outtiled = TRUE; deftilewidth = atoi(optarg); break; case 'z': regions of an image specified as x1,y1,x2,y2
+	Copyright (c) 2008 Steven G. Johnson <stevenj@alum.mit.edu>
+	Copyright (c) 2008-2009 Even Rouault <even dot rouault at spatialys.com>
+	Copyright (c) 2009 Frank Warmerdam Permission to use, copy, modify, distribute, and sell this software and its documentation for any purpose is hereby granted without fee, provided that (i) the above 
+	Copyright (c) 2017 Planet Labs Author: <even.rouault at spatialys.com> Permission to use, copy, modify, distribute, and sell this software and its documentation for any purpose is hereby granted with
+	Copyright (c) 2018 Even Rouault Author: <even.rouault at spatialys.com> Permission to use, copy, modify, distribute, and sell this software and its documentation for any purpose is hereby granted wit
+	Copyright (c) 2018 Mapbox Author: <norman.barker at mapbox.com> Permission to use, copy, modify, distribute, and sell this software and its documentation for any purpose is hereby granted without fee
+	Copyright (c) 2019 Thomas Bernard <miniupnp@free.fr> Permission to use, copy, modify, distribute, and sell this software and its documentation for any purpose is hereby granted without fee, provided 
+	Copyright (c) 2019, 2022 Even Rouault <even.rouault at spatialys.com> Permission to use, copy, modify, distribute, and sell this software and its documentation for any purpose is hereby granted without fee
+	Copyright (c) 2022 Even Rouault Permission to use, copy, modify, distribute, and sell this software and its documentation for any purpose is hereby granted without fee, provided that (i) the above cop
+	Copyright (c) 2022 Su Laus @Su_Laus Permission to use, copy, modify, distribute, and sell this software and its documentation for any purpose is hereby granted without fee, provided that (i) the abov
+	Copyright (c) 2023 LibTIFF Contributors Permission to use, copy, modify, distribute, and sell this software and its documentation for any purpose is hereby granted without fee, provided that (i) the 
+	Copyright (c) AWare Systems <http://www.awaresystems.be/> The licence agreement for this file is the same as the rest of the LibTiff library.
+	Copyright (c) Joris Van Damme <info@awaresystems.be>
+	Copyright ----------------- Silicon Graphics has seen fit to allow us to give this work away. It is free. There is no support or guarantee of any sort as to its operations, correctness, or whatever. I
+	Copyright 1990-1991 by Digital Equipment Corporation, Maynard, Massachusetts. All Rights Reserved
+	copyright = '1988-2022 LibTIFF contributors author = 'LibTIFF contributors' The full version, including alpha/beta/rc tags release = 'UNDEFINED' version = 'UNDEFINED'
+	copyright information (UTF-8) define TIFFTAG_FORWARDMATRIX1 50964 &matrix for mapping white balanced camera colors to XYZ D50 define TIFFTAG_FORWARDMATRIX2 50965 &matrix for mapping white balanced cam
+	copyright string Tags 33445-33452 are used for Molecular Dynamics GEL fileformat, see http://research.stowers-institute.org/mcm/efg/ScientificSoftware/Utility/TiffTags/GEL-FileFormat.pdf (2023: the ab
+	Copyright String" {120, "Caption"}, {121, "Local Caption"}, {122, "Caption Writer"}, {200, "Custom Field 1"}, {201, "Custom Field 2"}, {202, "Custom Field 3"}, {203, "Custom Field 4"}, {204, "Custom F
+	Copyright © 1988-1997 Sam Leffler
+	Copyright © 1991-1997 Silicon Graphics, Inc. Permission to use, copy, modify, distribute, and sell this software and its documentation for any purpose is hereby granted without fee, provided that (i) 
+	Copyright © 2015 Open Microscopy Environment / University of Dundee
+	Copyright © 2015 Open Microscopy Environment / University of Dundee Written by Roger Leigh <rleigh@codelibre.net> Permission to use, copy, modify, distribute, and sell this software and its documentat
+	Copyright © 2015 Open Microscopy Environment: - Massachusetts Institute of Technology - National Institutes of Health - University of Dundee - Board of Regents of the University of Wisconsin-Madison -
+	Copyright © 2021 Antonio Valentino <antonio.valentino@tiscali.it> Written by Antonio Valentino <antonio.valentino@tiscali.it> Permission to use, copy, modify, distribute, and sell this software and it
+	Copyright © 2021 Roger Leigh <rleigh@codelibre.net> Written by Roger Leigh <rleigh@codelibre.net> Permission to use, copy, modify, distribute, and sell this software and its documentation for any purp
+libwebp v0.7.3 null: https://developers.google.com/speed/webp/
+	No Copyrights found
+libzip 1.3.0 alpine:libzip/1.3.0-r1/x86: http://www.nih.at/libzip/
+	No Copyrights found
+minizip 1.1 ubuntu:minizip/1.1-7: http://www.winimage.com/zLibDll/minizip.html
+	Copyright (c) 1990-2000 Info-ZIP. All rights reserved
+	Copyright (C) 1998-2005 Gilles Vollant This code is a modified version of crypting code in Infozip distribution
+	Copyright (C) 1998-2010 Gilles Vollant (minizip) ( http://www.winimage.com/zLibDll/minizip.html ) Modifications for Zip64 support
+	Copyright (C) 1998-2010 Gilles Vollant (minizip) ( http://www.winimage.com/zLibDll/minizip.html ) Modifications of Unzip for Zip64
+	Copyright (C) 1998-2010 Gilles Vollant, Even Rouault, Mathias Svensson
+	Copyright (C) 2007-2008 Even Rouault
+	Copyright (C) 2007-2008 Even Rouault Modifications for Zip64 support on both zip and unzip
+	Copyright (C) 2009-2010 Mathias Svensson ( http://result42.com )
+	Copyright (C) 2009-2010 Mathias Svensson ( http://result42.com ) For more info read MiniZip_info.txt
+	Copyright (C) 2009-2010 Mathias Svensson <mathias@result42.com>
+	Copyright (C) 2010 Daniel Borca
+	Copyright (C) Dirk Eddelbuettel <edd@debian.org>.
+	Copyright 1998-2004 Gilles Vollant - http://www.winimage.com/zLibDll";
+	Copyright 1998-2004 Gilles Vollant - http://www.winimage.com/zLibDll"; unz_file_info_interntal contain internal info about a file in zipfile typedef struct unz_file_info64_internal_s
+	copyright-format/1.0 Upstream-Name: minizip Source: http://www.winimage.com/zLibDll/minizip.html Files:
+	Copyright: Copyright (C) 1998-2010 Gilles Vollant <info@winimage.com>
+	Copyright: Copyright (C) 2014 Michael Gilbert <mgilbert@debian.org>
+	Copyright: Copyright (C) Mark Brown <broonie@sirena.org.uk>
+nanopb 0.4.9.2 null: https://github.com/nanopb/nanopb
+	No Copyrights found
+OpenSSL 3.6.2 github:openssl/openssl:openssl-3.6.2: https://www.openssl.org
+	(C) The PN is below the watermark.
 	Copyright (C) 1989 Free Software Foundation, Inc.
-	Copyright 2015-2022 The OpenSSL Project Authors. All Rights Reserved
-	Copyright 2016 The OpenSSL Project Authors. All Rights Reserved
-	Copyright 2010-2016 The OpenSSL Project Authors. All Rights Reserved
-	Copyright IBM Corp. 2019# Author: Patrick Steuer <patrick.steuer@de.ibm.com>
-	Copyright 2003-2021 The OpenSSL Project Authors. All Rights Reserved
-	Copyright 2017-2023 The OpenSSL Project Authors. All Rights Reserved
-	Copyright 2020-2023 The OpenSSL Project Authors. All Rights Reserved
-	Copyright 2005-2022 The OpenSSL Project Authors. All Rights Reserved
-	Copyright 2007-2016 The OpenSSL Project Authors. All Rights Reserved
-	Copyright 2019-2024 The OpenSSL Project Authors. All Rights Reserved
-	copyright::latest((print <<"EOF";# WARNING: do not edit!# Generated by fuzz/mkfuzzoids.pl
-	Copyright 2008-2021 The OpenSSL Project Authors. All Rights Reserved
-	Copyright 2011-2021 The OpenSSL Project Authors. All Rights Reserved
-	Copyright (c) 2023, Christoph M# All rights reserved
-	Copyright (C) 19xx name of author
-	Copyright 2005 Nokia. All rights reserved
-	Copyright 2002-2020 The OpenSSL Project Authors. All Rights Reserved
-	Copyright 2007-2023 The OpenSSL Project Authors. All Rights Reserved
-	Copyright 1999-2022 The OpenSSL Project Authors. All Rights Reserved
-	Copyright Siemens AG 2019-2022
-	copyright::year_of(
-	Copyright 2014-2018 The OpenSSL Project Authors. All Rights Reserved
-	Copyright 2009-2021 The OpenSSL Project Authors. All Rights Reserved
-	Copyright 2012-2023 The OpenSSL Project Authors. All Rights Reserved
-	(C) is the terminal state * * We can query the logical set data structure for PNs which have been received * but which have not been provably ACKed when we want to generate ACK frames. * Since ACK
-	Copyright 2013-2018 The OpenSSL Project Authors. All Rights Reserved
-	Copyright 2023-2024 The OpenSSL Project Authors. All Rights Reserved
-	Copyright 2006-2023 The OpenSSL Project Authors. All Rights Reserved
-	Copyright 2019 The OpenSSL Project Authors. All Rights Reserved
-	Copyright Nokia 2007-2019
-	Copyright 2001-2020 The OpenSSL Project Authors. All Rights Reserved
-	Copyright 1998-2020 The OpenSSL Project Authors. All Rights Reserved
-	Copyright 2009-2023 The OpenSSL Project Authors. All Rights Reserved
-	Copyright 2015-2021 The OpenSSL Project Authors. All Rights Reserved
-	Copyright (c) 2018-2019, Oracle and/or its affiliates.  All rights reserved
-	Copyright 2006-2021 The OpenSSL Project Authors. All Rights Reserved
-	Copyright 2017 The OpenSSL Project Authors. All Rights Reserved
-	Copyright 1999-2020 The OpenSSL Project Authors. All Rights Reserved
-	Copyright 2002-2022 The OpenSSL Project Authors. All Rights Reserved
-	Copyright 2013-2023 The OpenSSL Project Authors. All Rights Reserved
-	(C)  C#elif defined(__arch64__)typedef unsigned long u64;
-	COPYRIGHT into LICENSE   o removed obsolete TODO file   o renamed MICROSOFT to INSTALL.W32
-	Copyright (c) 2015 CloudFlare, Inc.
-	Copyright 2016-2024 The OpenSSL Project Authors. All Rights Reserved
-	Copyright (c) 2004, 2018, Richard Levitte <richard@levitte.org> * All rights reserved
-	Copyright (c) 2013-2014 Timo Ter
-	Copyright 2006-2016 The OpenSSL Project Authors. All Rights Reserved
-	Copyright 2016-2023 The OpenSSL Project Authors. All Rights Reserved
-	Copyright 2017-2018 The OpenSSL Project Authors. All Rights Reserved
-	(C) if it is below the watermark; otherwise it is in state (B) * if it is in the logical set of PNs, and in state (A) otherwise. * * Note that PNs are only removed from the PN set (when they become
-	Copyright (c) 2002, Oracle and/or its affiliates. All rights reserved
-	Copyright 2018-2020 The OpenSSL Project Authors. All Rights Reserved
-	Copyright (c) 2014, Intel Corporation. All Rights Reserved
-	Copyright 2005-2020 The OpenSSL Project Authors. All Rights Reserved
-	Copyright 2021- IBM Inc. All rights reserved
-	Copyright 2016-2022 The OpenSSL Project Authors. All Rights Reserved
-	Copyright 2003-2023 The OpenSSL Project Authors. All Rights Reserved
-	Copyright 2011 Google Inc.
-	Copyright (c) 2008 Andy Polyakov <appro@openssl.org>
-	Copyright (c) 2012-2014 Daniel J. Bernstein
-	Copyright IBM Corp. 2018-2019# Author: Patrick Steuer <patrick.steuer@de.ibm.com>
-	Copyright 2019 Red Hat, Inc.
-	Copyright 2012-2021 The OpenSSL Project Authors. All Rights Reserved
-	Copyright 2000-2018 The OpenSSL Project Authors. All Rights Reserved
-	Copyright 2006-2022 The OpenSSL Project Authors. All Rights Reserved
-	Copyright 1995-2020 The OpenSSL Project Authors. All Rights Reserved
-	copyright::year_of(print <<"EOF";/* * WARNING: do not edit! * Generated by crypto/conf/keysets.pl
-	Copyright 2013-2017 The OpenSSL Project Authors. All Rights Reserved
-	Copyright 2019-2022 The OpenSSL Project Authors. All Rights Reserved
-	Copyright (c) 2018-2020, Oracle and/or its affiliates.  All rights reserved
-	Copyright 2015-2020 The OpenSSL Project Authors. All Rights Reserved
-	Copyright 2017-2019 The OpenSSL Project Authors. All Rights Reserved
-	Copyright 2002-2021 The OpenSSL Project Authors. All Rights Reserved
-	Copyright 2004-2014, Akamai Technologies. All Rights Reserved
-	Copyright Nokia 2007-2018
-	Copyright Patrick Powell 1995 * This code is based on code written by Patrick Powell <papowell@astart.com> * It may be used for any purpose as long as this notice remains intact * on all source cod
-	(C) The PN is below the watermark. * *         We do not know whether a packet with the given PN was received or *         not. To be safe, if we receive such a packet, it is not processed.
-	Copyright (c) 2019-2020, Oracle and/or its affiliates.  All rights reserved
-	Copyright 2012-2024 The OpenSSL Project Authors. All Rights Reserved
-	Copyright 1999-2021 The OpenSSL Project Authors. All Rights Reserved
-	Copyright 2009-2020 The OpenSSL Project Authors. All Rights Reserved
-	Copyright 2018 The OpenSSL Project Authors. All Rights Reserved
-	Copyright 2002-2018 The OpenSSL Project Authors. All Rights Reserved
-	Copyright 2014-2020 The OpenSSL Project Authors. All Rights Reserved
-	Copyright (c) 2012, Intel Corporation. All Rights Reserved
-	Copyright 2006-2024 The OpenSSL Project Authors. All Rights Reserved
-	Copyright (c) 2016 Viktor Dukhovni <openssl-users@dukhovni.org>.
-	Copyright 2001-2018 The OpenSSL Project Authors. All Rights Reserved
-	Copyright 2000-2023 The OpenSSL Project Authors. All Rights Reserved
-	Copyright 1999-2016 The OpenSSL Project Authors. All Rights Reserved
-	Copyright (c) 2012-2016 Jean-Philippe Aumasson
-	Copyright 2013-2020 The OpenSSL Project Authors. All Rights Reserved
-	Copyright (c) 2017, Oracle and/or its affiliates.  All rights reserved
-	Copyright Siemens AG 2015-2019
-	Copyright 2019-2021 The OpenSSL Project Authors. All Rights Reserved
-	(C)     C#elif defined(__arch64__)
-	Copyright 2008-2024 The OpenSSL Project Authors. All Rights Reserved
-	Copyright Siemens AG 2018-2020
-	Copyright (C) 19yy  <name of author>
-	Copyright 2008-2020 The OpenSSL Project Authors. All Rights Reserved
-	Copyright Nokia 2007-2020
-	Copyright 2012-2020 The OpenSSL Project Authors. All Rights Reserved
-	Copyright 2017-2020 The OpenSSL Project Authors. All Rights Reserved
-	Copyright 2022-2023  The OpenSSL Project Authors. All Rights Reserved
-	(C)     C#endif
-	Copyright 2011-2020 The OpenSSL Project Authors. All Rights Reserved
 	Copyright (c) 1995-1998 Eric A. Young, Tim J. Hudson
-	Copyright 2004-2023 The OpenSSL Project Authors. All Rights Reserved
-	Copyright 1995-2019 The OpenSSL Project Authors. All Rights Reserved
-	Copyright 2006-2020 The OpenSSL Project Authors. All Rights Reserved
-	(C) C# elif defined(__arch64__)
-	Copyright 1995-2021 The OpenSSL Project Authors. All Rights Reserved
-	Copyright 2018-2021 The OpenSSL Project Authors. All Rights Reserved
-	Copyright 2016-2021 The OpenSSL Project Authors. All Rights Reserved
-	copyright or copyrights for    the package.   - "You" is you, if you're thinking about copying or distributing this Package.  - "Reasonable copying fee" is whatever you can justify on the basis of 
-	Copyright 2020-2024 The OpenSSL Project Authors. All Rights Reserved
-	Copyright 2016-2019 The OpenSSL Project Authors. All Rights Reserved
-	Copyright Siemens AG 2020
-	Copyright 2004-2020 The OpenSSL Project Authors. All Rights Reserved
-	Copyright 2016-2020 The OpenSSL Project Authors. All Rights Reserved
-	Copyright 2019-2020 The OpenSSL Project Authors. All Rights Reserved
-	Copyright 2021 UnionTech. All Rights Reserved
-	(C)        vpsllq          \
-	Copyright Siemens AG 2022
-	(C) corresponds to both "we have processed this PN and it has * been provably ACKed" logical state and a subset of the PNs in the "we have * never processed this PN before" logical state (namely all
-	Copyright 2017 Ribose Inc. All Rights Reserved
-	Copyright 2002-2023 The OpenSSL Project Authors. All Rights Reserved
-	Copyright 1998-2021 The OpenSSL Project Authors. All Rights Reserved
-	Copyright 2016 Cryptography Research, Inc.
-	Copyright 2010-2023 The OpenSSL Project Authors. All Rights Reserved
-	Copyright 2016 VMS Software, Inc. All Rights Reserved
-	Copyright 2023 The OpenSSL Project Authors. All Rights Reserved
-	Copyright 2022-2024 The OpenSSL Project Authors. All Rights Reserved
-	Copyright 2006-2018 The OpenSSL Project Authors. All Rights Reserved
-	(C)  C#elsetypedef unsigned long long u64;
+	Copyright (c) 1998-2026 The OpenSSL Project Authors
+	Copyright (C) 19xx name of author
+	Copyright (C) 19yy <name of author>
+	Copyright (c) 2002, 2017-2020 Oracle and/or its affiliates. All rights reserved
+	Copyright (c) 2004 EdelKey Project. All Rights Reserved
+	Copyright (c) 2004 Kungliga Tekniska H
+	Copyright (c) 2004, 2018 Richard Levitte <richard@levitte.org>
+	Copyright (C) 2006 Network Resonance, Inc. Copyright (C) 2011, RTFM, Inc.
+	Copyright (c) 2007 KISA(Korea Information Security Agency). All rights reserved
+	Copyright (c) 2008 Andy Polyakov <https://github.com/dot-asm>
+	Copyright (c) 2012, 2014, 2020-2021, 2024, 2025 Intel Corporation. All Rights Reserved
+	Copyright (c) 2012-2014 Daniel J. Bernstein
+	Copyright (c) 2012-2016 Jean-Philippe Aumasson
+	copyright (c) 2013 by Mark Jason Dominus <mjd@cpan.org>
+	copyright (c) 2013 by Mark Jason Dominus <mjd@cpan.org>.
+	Copyright (c) 2013-2014 Timo Ter
+	Copyright (c) 2015 CloudFlare, Inc.
+	Copyright (c) 2016 Viktor Dukhovni <openssl-users@dukhovni.org>.
+	Copyright (C) 2017 National Security Research Institute. All Rights Reserved
+	Copyright (c) 2022 Hongren (Zenithal) Zheng <i@zenithal.me>
+	Copyright (c) 2023 Christoph M
+	Copyright (C) 2023 Intel Corporation
+	Copyright (c) 2023 Jerry Shih <jerry.shih@sifive.com>
+	Copyright (c) 2023 Phoebe Chen <phoebe.chen@sifive.com>
+	Copyright (c) 2025 Julian Zhu <julian.oerv@isrc.iscas.ac.cn>
+	Copyright (c) 2025 Julian Zhu <jz531210@gmail.com>
+	Copyright (C) Cavium networks Ltd. 2016.
+	Copyright 1995-2026 The OpenSSL Project Authors. All Rights Reserved
+	Copyright 2004-2014 Akamai Technologies. All Rights Reserved
+	Copyright 2005 Nokia. All rights reserved
+	Copyright 2006 NTT (Nippon Telegraph and Telephone Corporation) . ALL RIGHTS RESERVED
+	Copyright 2011 Google Inc.
+	Copyright 2012 Samuel Neves <sneves@dei.uc.pt>
 	Copyright 2013 M. J. Dominus.
-	Copyright 2022 The OpenSSL Project Authors. All Rights Reserved
-	Copyright 2008-2018 The OpenSSL Project Authors. All Rights Reserved
-	Copyright 2012, Samuel Neves <sneves@dei.uc.pt> * More information about the BLAKE2 hash function and its implementations * can be found at https://blake2.net. */
-	Copyright 2015-2016 The OpenSSL Project Authors. All Rights Reserved
-	Copyright 2001-2022 The OpenSSL Project Authors. All Rights Reserved
-	Copyright 2014-2016 The OpenSSL Project Authors. All Rights Reserved
-	Copyright 2020 The OpenSSL Project Authors. All Rights Reserved
-	Copyright 2018-2024 The OpenSSL Project Authors. All Rights Reserved
-	copyright:stringz	"Montgomery multiplication for IA-64, CRYPTOGAMS by <appro\@openssl.org>"___
-	Copyright 2013-2021 The OpenSSL Project Authors. All Rights Reserved
-	copyrightof this Package, but belong to whomever generated them, and may be soldcommercially, and may be aggregated with this Package.
-	Copyright 2008-2016 The OpenSSL Project Authors. All Rights Reserved
-	Copyright 2000-2022 The OpenSSL Project Authors. All Rights Reserved
-	Copyright 1999-2024 The OpenSSL Project Authors. All Rights Reserved
-	Copyright 1998-2017 The OpenSSL Project Authors. All Rights Reserved
-	Copyright 2018-2022 The OpenSSL Project Authors. All Rights Reserved
-	Copyright (c) 2017 National Security Research Institute.  All rights reserved
-	Copyright (c) 2020-2021, Intel Corporation. All Rights Reserved
-	Copyright IBM Corp. 2018# Author: Patrick Steuer <patrick.steuer@de.ibm.com>
-	Copyright 1995-2016 The OpenSSL Project Authors. All Rights Reserved
-	Copyright 2005-2023 The OpenSSL Project Authors. All Rights Reserved
-	Copyright 2014-2023 The OpenSSL Project Authors. All Rights Reserved
 	Copyright 2014-2016 Cryptography Research, Inc.
-	Copyright text was shrunk to a boilerplate that points to the license  * "shared" builds are now the default when possible  * Added support for "pipelining"  * Added the AFALG engine  * New thread
-	Copyright 2017-2022 The OpenSSL Project Authors. All Rights Reserved
-	Copyright 1998-2022 The OpenSSL Project Authors. All Rights Reserved
-	Copyright 2015 Cryptography Research, Inc.
-	Copyright 2001-2024 The OpenSSL Project Authors. All Rights Reserved
-	Copyright 2014-2021 The OpenSSL Project Authors. All Rights Reserved
-	copyright::latest((
-	Copyright 2005-2018 The OpenSSL Project Authors. All Rights Reserved
-	Copyright 2017-2021 The OpenSSL Project Authors. All Rights Reserved
-	Copyright 2021-2024 The OpenSSL Project Authors. All Rights Reserved
-	(C) C#elsetypedef long long i64;typedef unsigned long long u64;
-	Copyright 2014 Cryptography Research, Inc.
-	Copyright (c) 2013 by Mark Jason Dominus <mjd@cpan.org>.
-	Copyright 2004-2022 The OpenSSL Project Authors. All Rights Reserved
-	Copyright 2010-2021 The OpenSSL Project Authors. All Rights Reserved
-	Copyright 2015-2024 The OpenSSL Project Authors. All Rights Reserved
-	(C) C#elif defined(__arch64__)typedef long i64;typedef unsigned long u64;
-	Copyright 1995-2018 The OpenSSL Project Authors. All Rights Reserved
-	Copyright Siemens AG 2015-2020
-	Copyright 2004-2021 The OpenSSL Project Authors. All Rights Reserved
-	Copyright 2021-2023 The OpenSSL Project Authors. All Rights Reserved
-	Copyright 2011-2016 The OpenSSL Project Authors. All Rights Reserved
-	Copyright 2007-2020 The OpenSSL Project Authors. All Rights Reserved
-	Copyright 2010-2020 The OpenSSL Project Authors. All Rights Reserved
-	Copyright 2011-2023 The OpenSSL Project Authors. All Rights Reserved
-	Copyright 199            //VALUE "LegalTrademarks", "\\0"            //VALUE "PrivateBuild", "\\0"            //VALUE "SpecialBuild", "\\0"        END    END    BLOCK "VarFileInfo"    BEGIN   
-	Copyright 1995-2017 The OpenSSL Project Authors. All Rights Reserved
-	Copyright 2001-2016 The OpenSSL Project Authors. All Rights Reserved
-	Copyright 2005-2024 The OpenSSL Project Authors. All Rights Reserved
-	Copyright 2007-2021 The OpenSSL Project Authors. All Rights Reserved
-	Copyright (c) 2018, Oracle and/or its affiliates.  All rights reserved
-	Copyright 2000-2020 The OpenSSL Project Authors. All Rights Reserved
-	Copyright 1998-2016 The OpenSSL Project Authors. All Rights Reserved
-	Copyright 1995-2024 The OpenSSL Project Authors. All Rights Reserved
-	Copyright 2008-2023 The OpenSSL Project Authors. All Rights Reserved
-	Copyright 2014-2022 The OpenSSL Project Authors. All Rights Reserved
-	Copyright 2020-2021 The OpenSSL Project Authors. All Rights Reserved
-	Copyright 2001-2023 The OpenSSL Project Authors. All Rights Reserved
-	Copyright 2015-2018 The OpenSSL Project Authors. All Rights Reserved
+	Copyright 2016 VMS Software, Inc. All Rights Reserved
 	Copyright 2017 BaishanCloud. All rights reserved
-	Copyright (c) 2004 Kungliga Tekniska H * (Royal Institute of Technology, Stockholm, Sweden). * All rights reserved
-	Copyright 1998-2023 The OpenSSL Project Authors. All Rights Reserved
-SwiftOCR 1.0 cocoapods:SwiftOCR:1.0
-	Copyright (c) 2012, Brad Larson, Ben Cochran, Hugues Lismonde, Keitaroh Kobayashi, Alaric Cole, Matthew Clark, Jacob Gundersen, Chris Williams.All rights reserved
-	Copyright (c) 2013 Sunset Lake Software LLC. All rights reserved
+	Copyright 2017 Ribose Inc. All Rights Reserved
+	Copyright 2021 UnionTech. All Rights Reserved
+	Copyright 2023, 2025 IBM Corp.
+	Copyright 2025 IBM Corp. All rights reserved
+	Copyright 20xx-20yy The OpenSSL Project Authors. All Rights Reserved
+	Copyright IBM Corp. 2018-2019
+	Copyright Nokia 2007-2020
+	Copyright Patrick Powell 1995
+	Copyright Siemens AG 2015-2020, 2022
+OpenSSL 3.6.5 github:openssl/openssl:openssl-3.6.5: https://www.openssl.org
+	No Copyrights found
+Protobuf 3.17.0 null: https://github.com/protocolbuffers/protobuf
+	No Copyrights found
+Reachability 3.7.7 null: https://github.com/tonymillion/Reachability
+	No Copyrights found
+SwiftOCR 1.0 cocoapods:SwiftOCR:1.0: https://github.com/garnele007/SwiftOCR
 	Copyright (C) 2011 Ashima Arts. All rights reserved
-	Copyright © 2016 Nicolas Camenisch. All rights reserved
-	Copyright {yyyy
-	Copyright (c) Morgan McGuire and Williams College, 2006 All rights reserved
+	Copyright (c) 2012 Brad Larson, Ben Cochran, Hugues Lismonde, Keitaroh Kobayashi, Alaric Cole, Matthew Clark, Jacob Gundersen, Chris Williams. All rights reserved
+	Copyright (c) 2013-2014 Sunset Lake Software LLC. All rights reserved
 	Copyright (c) 2014 Brad Larson. All rights reserved
-	Copyright (c) 2014 Sunset Lake Software LLC. All rights reserved
 	Copyright (c) 2014 Sunset Lake Software. All rights reserved
 	Copyright (c) 2015 Red Queen Coder, LLC. All rights reserved
-curl 8.7.1 github:curl/curl:curl-8_7_1
-	Copyright (C) Jacob Hoffman-Andrews, * <github@hoffman-andrews.com>
-	Copyright (C) EdelWeb for EdelKey and OpenEvidence
-	copyright year checks against the year        # the file was last committed (and thus edited to some degree).        my $commityear = undef;
-	Copyright (C) Daniel Stenberg, <daniel@haxx.se>, et al.
-	Copyright (C) Nick Zitzmann, <nickzman@gmail.com>.
-	copyright ; \	cd
-	Copyright (C) Daniel Stenberg <daniel@haxx.se>
-	COPYRIGHT LIBCURL_COPYRIGHT#define CURL_VERSION LIBCURL_VERSION#define CURL_VERSION_MAJOR LIBCURL_VERSION_MAJOR#define CURL_VERSION_MINOR LIBCURL_VERSION_MINOR#define CURL_VERSION_PATCH LIBCURL_VE
-	Copyright (C) Marc Hoersken, <info@marc-hoersken.de>, et al.
-	Copyright (C) Steve Holme, <steve_holme@hotmail.com>.
-	copyright is * claimed, and the software is hereby placed in the public domain.  In case * this attempt to disclaim copyright and place the software in the public
-	Copyright (c) 2001-2004 Damien Miller <djm@openbsd.org> * * Permission to use, copy, modify, and distribute this software for any * purpose with or without fee is hereby granted, provided that the 
-	Copyright (C) " CURL_COPYRIGHT "\0"
-	copyright year checking on all        # files would cause hundreds of errors. Instead we only look at files        # which are tracked in the Git repo and edited in the workdir, or        # committ
-	Copyright year out of date, should be                      "is $copyright[0]{year}", 1);        }
-	copyright year in   the source file
-	Copyright (C) Daniel Stenberg, <daniel@haxx.se>
-	copyright range\n";            return 2;        }        # this means the file couldn't open - it might not exist, consider        # that fine        return 1;
-	COPYRIGHT'        => 'file missing a copyright statement    'CPPCOMMENTS'      => '// comment detected',    'DOBRACE'          => 'A single space between do and open brace',    'EMPTYLINEBRACE'   =
-	Copyright (C) Daniel Stenberg, <daniel\@haxx.se>, et al.
-	Copyright (c) 2001 Alexander Peslyak and it is hereby released to the * general public under the following terms: * * Redistribution and use in source and binary forms, with or without
-	copyright line)    Example:
-	Copyright (C) Mark Gaiser, <markg85@gmail.com>
-	Copyright (C) Markus Moeller, <markus_moeller@compuserve.com>
-	copyright year incorrect    'STRERROR',        => 'strerror() detected',    'STDERR',          => 'stderr detected',    );
-	Copyright (C) Simon Josefsson, <simon@josefsson.org>, et al.
-	copyright year\n" if (    print STDERR "$skiplisted files are skipped\n" if ($skiplisted);
-	Copyright (C) Daniel Stenberg et al. OS/400 version by P. Monnerat")make_module     OS400           os400.c         BUILDING_LIBCURLLINK=                           # No need to rebuild service progr
-	copyright is still owned by the original creator(s) or
-	Copyright (c) 1998, 1999  Kungliga Tekniska Högskolan. This notice is included here to comply with the
-	copyright)) {        checkwarn("COPYRIGHT", 1, 0,    }
-	Copyright (C) Bj
-	Copyright (C) James Fuller, <jim@webcomposite.com>, et al.
-	Copyright (C) Daniel Fandrich, et al.
-	Copyright (C) Mandy Wu, <mandy.wu@intel.com>
-	COPYRIGHT all                print O "/* !checksrc! disable FOPENMODE all */\n";                printf O "#line %d \"$f\"\n", $iline+1;            }
-	Copyright (c) 1996 - 2024, Daniel Stenberg, <daniel@haxx.se>, and manycontributors, see the THANKS file.
-	Copyright (c) Internet Software Consortium. * * Permission to use, copy, modify, and distribute this software for any * purpose with or without fee is hereby granted, provided that the above * cop
-	copyrightAC_COPYRIGHT(
-	Copyright (C) Red Hat, Inc. * * Authors: Nikos Mavrogiannopoulos, Tomas Mraz, Stanislav Zidek, *          Robert Kolcun, Andreas Schneider
-	copyright information
-	Copyright (c) 1983, Regents of the University of California. * All rights reserved
-	Copyright (C) 2008 - 2022, Daniel Stenberg, <daniel@haxx.se>, et al.
-	Copyright (C) John Malmberg
-	Copyright (C) Michael Forney, <mforney@mforney.org>
-	copyright = sort
-	copyright=();    my    checksrc_clear(); # for file based ignores    accept_violations();
-	Copyright (c) 2001 * Alexander Peslyak and it is hereby released to the general public under the * following terms: * * Redistribution and use in source and binary forms, with or without
-	Copyright (C) Bill Nagel <wnagel@tycoint.com>, Exacq Technologies
-	Copyright (C) Mark Salisbury, <mark.salisbury@hp.com>
-	Copyright (C) Jeroen Ooms <jeroenooms@gmail.com>
-	Copyright (c) 1998, 1999 KungligaTekniska Högskolan. This notice is included here to comply with thedistribution terms.
-	Copyright (C) Howard Chu, <hyc@openldap.org>
-	Copyright (C) kpcyrd, <kpcyrd@archlinux.org>
-	copyright) &&           $copyright            checkwarn("COPYRIGHTYEAR", $copyright[0]{line}, $copyright[0]{col},                      $file, $copyright[0]{code},
-	Copyright (C) " LIBCURL_COPYRIGHT "\0"
-	Copyright (C), Daniel Stenberg <daniel@haxx.se>
-	copyright is * claimed, and the software is hereby placed in the public domain. * In case this attempt to disclaim copyright and place the software in the * public domain is deemed null and void, t
-	Copyright (C) David Shaw <dshaw@jabberwocky.com>
-	Copyright (C) 1996-2022  Internet Software Consortium. * * Permission to use, copy, modify, and distribute this software for any * purpose with or without fee is hereby granted, provided that the a
-	Copyright (C) 1998 - 2022, Daniel Stenberg, <daniel@haxx.se>, et al.
-	copyright by the original author(s).
-	COPYRIGHT`: the file is missing a copyright statement
-	Copyright (C) Daniel Stenberg, <daniel@haxx.se>, et al. -->
-	Copyright (C) Evgeny Grin (Karlson2k), <k2k@narod.ru>.
-	Copyright (C) Hoi-Ho Chan, <hoiho.chan@gmail.com>
-	copyright of the
-	Copyright (C) Steve Holme, <steve_holme@hotmail.com>.
-	Copyright (C) Max Dymond, <max.dymond@microsoft.com>
-	Copyright (C) Nicolas Sterchele, <nicolas@sterchelen.net>
-	Copyright (C) Howard Chu, <hyc@highlandsun.com>
-	Copyright (C) John Malmberg$!$! Permission to use, copy, modify, and/or distribute this software for any$! purpose with or without fee is hereby granted, provided that the above$! copyright notice
-	Copyright (C) 2006-2022 wolfSSL Inc. * * This file is part of wolfSSL. (formerly known as CyaSSL)
-	Copyright (C) Vijay Panghal, <vpanghal@maginatics.com>, et al.
-	Copyright (C) Jay Satiro, <raysatiro@yahoo.com>.
-	copyright\n" if(
-	Copyright (C) Daniel Stenberg, <daniel@haxx.se>, et al.
-	Copyright (c) 1995, 1996, 1997, 1998, 1999 Kungliga Tekniska H * (Royal Institute of Technology, Stockholm, Sweden).
-	Copyright (C) John Malmberg * * Permission to use, copy, modify, and/or distribute this software for any * purpose with or without fee is hereby granted, provided that the above * copyright notice
-	Copyright (C) Linus Nielsen Feltzing <linus@haxx.se>
-	Copyright (C) Linus Nielsen Feltzing, <linus@haxx.se>
-	copyright years are
-	Copyright (C) Daniel Stenberg
-	Copyright (C) Jacob Hoffman-Andrews,
-	Copyright (C) Marc Hoersken, <info@marc-hoersken.de>
-	Copyright (C) Florin Petriuc, <petriuc.florin@gmail.com>
-libTIFF 4.5.1 gitlab:libtiff/libtiff:v4.5.1
-	Copyright (c) 2017, Planet Labs * Author: <even.rouault at spatialys.com> * * Permission to use, copy, modify, distribute, and sell this software and * its documentation for any purpose is hereby 
-	copyright = '1988-2022, LibTIFF contributorsauthor = 'LibTIFF contributors'
-	Copyright (c) 1991-1996 Sam Leffler
-	Copyright (c) 2008 Steven G. Johnson <stevenj@alum.mit.edu>
-	Copyright © 1991-1997 Silicon Graphics, Inc.
-	Copyright (c) 1991-1997 Silicon Graphics, Inc.
-	Copyright (c) 1999, Frank Warmerdam
-	Copyright © 2021 Roger Leigh <rleigh@codelibre.net># Written by Roger Leigh <rleigh@codelibre.net>
-	COPYRIGHT 50942            /
-	Copyright (c) 1985, 1986 The Regents of the University of California. * All rights reserved
-	Copyright (c) 1996 Mike Johnson
-	Copyright (c) 2019, Thomas Bernard  <miniupnp@free.fr> * * Permission to use, copy, modify, distribute, and sell this software and * its documentation for any purpose is hereby granted without fee,
-	Copyright (c) 1994-1997 Sam Leffler
-	Copyright © 2015 Open Microscopy Environment:#   - Massachusetts Institute of Technology#   - National Institutes of Health#   - University of Dundee#   - Board of Regents of the University of Wis
-	Copyright (c) 2003, Andrey Kiselev <dron@ak4719.spb.edu> * * Permission to use, copy, modify, distribute, and sell this software and * its documentation for any purpose is hereby granted without fe
-	Copyright (c) 2007-2010 Richard "                       "Nolde\n");                exit(EXIT_SUCCESS);                break;            case 'w': /* tile width */                outtiled = TRUE;
-	copyright information (UTF-8)#define TIFFTAG_FORWARDMATRIX1 50964              /* &matrix for mapping white balanced camera colors to XYZ D50 */#define TIFFTAG_FORWARDMATRIX2 50965              /* &
-	Copyright (c) 1991-1996 Silicon Graphics, Inc. * * Permission to use, copy, modify, distribute, and sell this software and * its documentation for any purpose is hereby granted without fee, provide
-	Copyright (c) 1992-1997 Silicon Graphics, Inc. * * Permission to use, copy, modify, distribute, and sell this software and * its documentation for any purpose is hereby granted without fee, provide
-	Copyright (c) 1994-1997 Silicon Graphics, Inc. * * Permission to use, copy, modify, distribute, and sell this software and * its documentation for any purpose is hereby granted without fee, provide
-	Copyright (c) 2009 Braden McDaniel <braden@endoframe.com>
-	Copyright (c) 1991-1997 Silicon Graphics, Inc. * *  Revised:  2/18/01 BAR -- added syntax for extracting single images from *                          multi-image TIFF files.
-	Copyright (c) 1997 Greg Ward Larson
-	Copyright © 2021 Antonio Valentino <antonio.valentino@tiscali.it># Written by Antonio Valentino <antonio.valentino@tiscali.it>
-	Copyright © 2015 Open Microscopy Environment / University of Dundee
-	Copyright (c) AWare Systems <http://www.awaresystems.be/>
-	Copyright (c) 1997 Silicon Graphics, Inc. * * Permission to use, copy, modify, distribute, and sell this software and * its documentation for any purpose is hereby granted without fee, provided * 
-	Copyright (c) 2023, LibTIFF Contributors * * Permission to use, copy, modify, distribute, and sell this software and * its documentation for any purpose is hereby granted without fee, provided * t
-	Copyright (c) 1995-1997 Sam Leffler
-	Copyright (c) 2000, Frank Warmerdam
-	Copyright © 1988-1997 Sam Leffler
-	Copyright (c) 1991-1996 Silicon Graphics, Inc.
-	Copyright (c) 2004, Andrey Kiselev"                  {TIFFTAG_FAXSUBADDRESS, "Fax subaddress"},                  /* DGN tags */                  {TIFFTAG_UNIQUECAMERAMODEL, "No camera"},          
-	Copyright (c) 2019, Even Rouault <even.rouault at spatialys.com> * * Permission to use, copy, modify, distribute, and sell this software and * its documentation for any purpose is hereby granted wi
-	Copyright (c) 1987, 1993, 1994 *	The Regents of the University of California.  All rights reserved
-	Copyright (c) 2022, Even Rouault <even.rouault at spatialys.com> * * Permission to use, copy, modify, distribute, and sell this software and * its documentation for any purpose is hereby granted wi
-	Copyright-----------------Silicon Graphics has seen fit to allow us to give this work away.  Itis free.  There is no support or guarantee of any sort as to itsoperations, correctness, or whatever.
-	Copyright (c) 1990 by Sun Microsystems, Inc. * * Author: Patrick J. Naughton * naughton@wind.sun.com
-	Copyright (c) 2010, Andrey Kiselev <dron@ak4719.spb.edu> * * Permission to use, copy, modify, distribute, and sell this software and * its documentation for any purpose is hereby granted without fe
-	Copyright (c) 2022, Su Laus  @Su_Laus * * Permission to use, copy, modify, distribute, and sell this software and * its documentation for any purpose is hereby granted without fee, provided * that
-	COPYRIGHT 33432 /
-	Copyright (c( 1996 USAF Phillips Laboratory * * Permission to use, copy, modify, distribute, and sell this software and * its documentation for any purpose is hereby granted without fee, provided 
-	Copyright (c) 1991-1997 Sam Leffler
-	Copyright 1990 by Digital Equipment Corporation, Maynard, Massachusetts. * *                        All Rights Reserved
-	Copyright String"                          {120, "Caption"},                          {121, "Local Caption"},                          {122, "Caption Writer"},                          {200, "Cust
-	Copyright (c) 1991-1997 Silicon Graphics, "                       "Inc\n");
-	Copyright (c) 1995-1997 Silicon Graphics, Inc. * * Permission to use, copy, modify, distribute, and sell this software and * its documentation for any purpose is hereby granted without fee, provide
-	Copyright (c) 2002, Andrey Kiselev <dron@ak4719.spb.edu> * * Permission to use, copy, modify, distribute, and sell this software and * its documentation for any purpose is hereby granted without fe
-	Copyright (c) 1996-1997 Sam Leffler
-	Copyright (c) 2004, Andrey Kiselev <dron@ak4719.spb.edu> * * Permission to use, copy, modify, distribute, and sell this software and * its documentation for any purpose is hereby granted without fe
-	Copyright (c) 1996 BancTec AB
-	copyright string/* Tags 33445-33452 are used for Molecular Dynamics GEL fileformat, * see http://research.stowers-institute.org/mcm/efg/ScientificSoftware/Utility/TiffTags/GEL-FileFormat.pdf * (202
-	Copyright (C) 1990, 1995  Frank D. Cringle. */#include "libport.h"#include "tif_config.h"
-	Copyright (c) 2004, Andrey Kiselev  <dron@ak4719.spb.edu> * * Permission to use, copy, modify, distribute, and sell this software and * its documentation for any purpose is hereby granted without f
-	Copyright (c) 1996 Pixar * * Permission to use, copy, modify, distribute, and sell this software and * its documentation for any purpose is hereby granted without fee, provided * that (i) the abov
-	Copyright (c) 2018, Mapbox * Author: <norman.barker at mapbox.com> * * Permission to use, copy, modify, distribute, and sell this software and * its documentation for any purpose is hereby granted
-	Copyright (C) 1990, 1995  Frank D. Cringle. */#include "tif_fax3.h"#define G3CODES#include "t4.h"#include <stdio.h>
-	Copyright (c) 1990-1997 Sam Leffler
-	Copyright (c) 2003 Ross Finlayson * * Permission to use, copy, modify, distribute, and sell this software and * its documentation for any purpose is hereby granted without fee, provided * that (i)
-	Copyright (c) 1991-1997 Silicon Graphics, Inc. * * Permission to use, copy, modify, distribute, and sell this software and * its documentation for any purpose is hereby granted without fee, provide
-	Copyright (c) 2008, Andrey Kiselev  <dron@ak4719.spb.edu> * * Permission to use, copy, modify, distribute, and sell this software and * its documentation for any purpose is hereby granted without f
-	Copyright (c) Joris Van Damme <info@awaresystems.be>
-	Copyright (c) 2012, Frank Warmerdam <warmerdam@pobox.com> * * Permission to use, copy, modify, distribute, and sell this software and * its documentation for any purpose is hereby granted without f
-	(c) Richard Nolde 2006-2010 * * Permission to use, copy, modify, distribute, and sell this software and * its documentation for any purpose is hereby granted without fee, provided * that (i) the a
-	Copyright (c) 1988-1997 Sam Leffler\n");
-	Copyright © 1988-1997 Sam Leffler\
-	Copyright (C) 2004, Andrey Kiselev <dron@ak4719.spb.edu>
-	Copyright (c) 1991-1997 Silicon Graphics, Inc.
-	Copyright © 2015 Open Microscopy Environment / University of Dundee# Written by Roger Leigh <rleigh@codelibre.net>
-	Copyright 1991 by Digital Equipment Corporation, Maynard, Massachusetts. * *                      All Rights Reserved
-	Copyright (c) 2008-2009, Even Rouault <even dot rouault at spatialys.com>
-	Copyright (c) 1992-1997 Sam Leffler
-	Copyright (c) 1988-1996 Sam Leffler\nCopyright (c) 1991-1996 Silicon Graphics, Inc."/* * This define can be used in code that requires * compilation-related definitions specific to a * version or 
-	Copyright (C) 1990, 1995  Frank D. Cringle. */#include "tiff.h"
-	Copyright (c) 2009 Frank Warmerdam * * Permission to use, copy, modify, distribute, and sell this software and * its documentation for any purpose is hereby granted without fee, provided * that (i
-	Copyright (c) 2018, Even Rouault * Author: <even.rouault at spatialys.com> * * Permission to use, copy, modify, distribute, and sell this software and * its documentation for any purpose is hereby
-	Copyright (c) 1988-1997 Sam Leffler
-	Copyright (c) 2022 Even Rouault * * Permission to use, copy, modify, distribute, and sell this software and * its documentation for any purpose is hereby granted without fee, provided * that (i) t
-	Copyright (C) 2004, Andrey Kiselev <dron@ak4719.spb.edu>dnldnl Permission to use, copy, modify, distribute, and sell this software and dnl its documentation for any purpose is hereby granted withou
-	Copyright (c) 2007, Frank Warmerdam <warmerdam@pobox.com> * * Permission to use, copy, modify, distribute, and sell this software and * its documentation for any purpose is hereby granted without f
-	Copyright (c) 1988-1996 Sam Leffler
-	Copyright (c) 2000, Frank Warmerdam * * Permission to use, copy, modify, distribute, and sell this software and * its documentation for any purpose is hereby granted without fee, provided * that (
-libjpeg-turbo 2.1.5 github:libjpeg-turbo/libjpeg-turbo:2.1.5
-	Copyright (C) 2009-2011, 2014-2016, 2019, 2021, D. R. Commander.
-	Copyright (C) 2019, Google LLC.
-	Copyright (C) 2020, D. R. Commander. * For conditions of distribution and use, see the accompanying README.ijg * file. */
-	Copyright (C) 1994-1998, Thomas G. Lane. * Modified 2003-2010 by Guido Vollbeding. * libjpeg-turbo Modifications:
-	Copyright (C) 2009-2011, 2014, 2016, 2018, 2022, D. R. Commander.
-	Copyright (C) 2009-2011, 2013-2014, 2016-2017, 2020, D. R. Commander.
-	Copyright 2015 Alex Turbov
-	Copyright (C) 2014-2015, 2018, 2020, D. R. Commander.  All Rights Reserved
-	Copyright (C) 1994-1998, Thomas G. Lane. * libjpeg-turbo Modifications:
-	Copyright (C) 2009-2011, 2018, D. R. Commander. * For conditions of distribution and use, see the accompanying README.ijg * file. * * This file contains optional default-setting code for the JPEG 
-	Copyright (C) 2015, Google, Inc. * For conditions of distribution and use, see the accompanying README.ijg * file. * * This file contains input control logic for the JPEG decompressor. * These ro
-	Copyright (C) 2014, 2018, 2020, D. R. Commander.  All Rights Reserved
-	Copyright (c) 2007 Ariel Flesler - aflesler
-	Copyright (C) 2011, 2016, D. R. Commander.;; Based on the x86 SIMD extension for IJG JPEG library
-	Copyright (C) 2015, 2020, Google, Inc. * For conditions of distribution and use, see the accompanying README.ijg * file. * * This file contains the coefficient buffer controller for decompression.
-	copyright is claimed. * This code is in the public domain; do with it what you wish. * * Equivalent code is available from RSA Data Security, Inc. * This code has been tested against that, and is 
-	Copyright (C) 2020, Arm Limited. * For conditions of distribution and use, see the accompanying README.ijg * file. * * This file contains Huffman entropy encoding routines.
-	Copyright (C) 2014, 2022, D. R. Commander. * For conditions of distribution and use, see the accompanying README.ijg * file. * * This file contains a very simple stand-alone application that inser
-	Copyright (C)2011-2023 D. R. Commander.  All Rights Reserved
-	Copyright (C) 2018, D. R. Commander.;; Based on the x86 SIMD extension for IJG JPEG library
-	Copyright 1990, David Koblas. * |   Permission to use, copy, modify, and distribute this software   | * |   and its documentation for any purpose and without fee is hereby | * |   granted, provided
-	Copyright (C) 2009, 2011, 2015, 2023, D. R. Commander. * For conditions of distribution and use, see the accompanying README.ijg * file. * * This file contains output colorspace conversion routine
-	Copyright (C) 2011, 2015, 2018, 2021-2022, D. R. Commander.
-	Copyright (C) 2010, 2020, D. R. Commander. * For conditions of distribution and use, see the accompanying README.ijg * file. * * JPEG compatibility macros * These declarations are considered inte
-	Copyright (C) 2011, 2014, 2016, 2019, 2022, D. R. Commander. * For conditions of distribution and use, see the accompanying README.ijg * file. * * This file contains compression data destination r
-	Copyright (C) 2009, 2012, 2016, D. R. Commander.
-	Copyright (C) 1989 by Jef Poskanzer. *    Permission to use, copy, modify, and distribute this software and its *    documentation for any purpose and without fee is hereby granted, provided *    t
-	Copyright (C) 2010, 2016, 2018, 2022, D. R. Commander.
-	Copyright (C) 1997-2020 by Dimitri van Heesch
-	Copyright (C) 2017, D. R. Commander. * For conditions of distribution and use, see the accompanying README.ijg * file. * * This file provides code to read International Color Consortium (ICC) devi
-	Copyright (C) 1994-1997, Thomas G. Lane. * libjpeg-turbo Modifications:
-	Copyright (C) 2016-2018, Loongson Technology Corporation Limited, BeiJing. * * Based on the x86 SIMD extension for IJG JPEG library,
-	Copyright (C) 2018, Matthias R;; Based on the x86 SIMD extension for IJG JPEG library - version 1.02
-	Copyright (C) 2011, 2015, 2020, 2023, D. R. Commander. * For conditions of distribution and use, see the accompanying README.ijg * file. * * This file contains code for merged upsampling/color con
-	Copyright (C) 2020, 2022, D. R. Commander. * For conditions of distribution and use, see the accompanying README.ijg * file. * * This file contains library routines for transcoding compression, *
-	Copyright (C) 1994-1996, Thomas G. Lane. * For conditions of distribution and use, see the accompanying README.ijg * file. */
-	Copyright (C) 2022, Matthieu Darbois.  All Rights Reserved
-	Copyright (C)2009-2019, 2021-2023 D. R. Commander.  All Rights Reserved
-	copyright or license notices
-	Copyright (C) 1994-1997, Thomas G. Lane. * Modified 2009-2017 by Guido Vollbeding. * libjpeg-turbo Modifications:
-	Copyright (C) 2009, 2016, D. R. Commander.;; Based on the x86 SIMD extension for IJG JPEG library
-	Copyright (C) 2017, D. R. Commander. * For conditions of distribution and use, see the accompanying README.ijg * file. * * This file provides code to write International Color Consortium (ICC) dev
-	Copyright (c) 2018 Steven Benner (http://stevenbenner.com/).
-	Copyright (C) 1994-1996, Thomas G. Lane. * Modified 2009-2011 by Guido Vollbeding. * libjpeg-turbo Modifications:
-	Copyright (C) 2020, Google, Inc. * For conditions of distribution and use, see the accompanying README.ijg * file. */
-	Copyright (C) 2022, D. R. Commander.  All Rights Reserved
-	Copyright (C) 2014, D. R. Commander. * For conditions of distribution and use, see the accompanying README.ijg * file. * * This file contains a floating-point implementation of the * inverse DCT 
-	Copyright (C) 2015, Matthieu Darbois.
-	Copyright (C)2009-2023 D. R. Commander.  All Rights Reserved
-	copyright header in that file, then you can
-	Copyright (C) 2012, 2016, D. R. Commander.;; Based on the x86 SIMD extension for IJG JPEG library
-	Copyright (C)2013, 2016 D. R. Commander.  All Rights Reserved
-	Copyright (C) 2014-2015, D. R. Commander.  All Rights Reserved
-	Copyright (C) 1994-1996, Thomas G. Lane. * It was modified by The libjpeg-turbo Project to include only code relevant * to libjpeg-turbo. * For conditions of distribution and use, see the accompany
-	Copyright (C) 2010, 2016, 2018-2019, D. R. Commander.
-	Copyright (C) 1997-1998, Thomas G. Lane, Todd Newman.
-	Copyright (C) 2010, 2015-2020, 2022, D. R. Commander.
-	Copyright (C) 1991-1998, Thomas G. Lane. * Modification developed 2002-2018 by Guido Vollbeding. * libjpeg-turbo Modifications:
-	Copyright 2011 Eric NOULARD
-	Copyright (C) 2009, 2015, D. R. Commander. * For conditions of distribution and use, see the accompanying README.ijg * file. * * This file contains 1-pass color quantization (color mapping) routin
-	Copyright (C) 2021, Alex Richardson. * For conditions of distribution and use, see the accompanying README.ijg * file. * * This file provides common declarations for the various JPEG modules. * T
-	Copyright (C)2009-2011, 2013, 2016, 2020 D. R. Commander.#                                          All Rights Reserved
-	Copyright (C) 1992-1997, Thomas G. Lane. * It was modified by The libjpeg-turbo Project to include only code and * information relevant to libjpeg-turbo. * For conditions of distribution and use, s
-	Copyright (C) 1995-1997, Thomas G. Lane. * libjpeg-turbo Modifications:
-	Copyright (C) 2009, 2016, 2018, 2020, D. R. Commander.;; Based on the x86 SIMD extension for IJG JPEG library
-	Copyright (C) 2014-2015, 2018-2019, D. R. Commander.  All Rights Reserved
-	Copyright (C) 2020, 2022, D. R. Commander.  All Rights Reserved
-	Copyright (C)2016, 2018-2019, 2022 D. R. Commander.  All Rights Reserved
-	Copyright (C) 2010, 2016, D. R. Commander. * For conditions of distribution and use, see the accompanying README.ijg * file. * * This file contains the main buffer controller for decompression. *
-	Copyright (C) 2015, D. R. Commander. * For conditions of distribution and use, see the accompanying README.ijg * file. * * This include file contains common declarations for the forward and * inv
-	Copyright (C) 2013, Linaro Limited. * For conditions of distribution and use, see the accompanying README.ijg * file. * * This file contains output colorspace conversion routines.
-	Copyright (C)2011, 2013, 2018, 2023 D. R. Commander.  All Rights Reserved
-	Copyright (C) 2009-2011, 2014, 2022, D. R. Commander.
-	Copyright (C) 2016, 2018, Matthieu Darbois;; Based on the x86 SIMD extension for IJG JPEG library
-	Copyright (C) 1995-1998, Thomas G. Lane. * Modified 2000-2009 by Guido Vollbeding. * libjpeg-turbo Modifications:
-	Copyright (C)2011, 2018 D. R. Commander.  All Rights Reserved
-	Copyright (C) 2022, D. R. Commander. * For conditions of distribution and use, see the accompanying README.ijg * file. * * This file contains simple error-reporting and trace-message routines. * 
-	Copyright Vasil Dinkov, Vadikom Web Ltd. http://vadikom.com; Licensed MIT
-	Copyright (C) 2014, Linaro Limited.
-	Copyright (C)2011, 2013-2015, 2023 D. R. Commander.  All Rights Reserved
-	Copyright 2009 Pierre Ossman <ossman@cendio.se> for Cendio AB * * Based on the x86 SIMD extension for IJG JPEG library,
-	Copyright (C) 2020, D. R. Commander. * For conditions of distribution and use, see the accompanying README.ijg * file. * * This file contains library routines for transcoding decompression, * tha
-	Copyright (C)2011 D. R. Commander.  All Rights Reserved
-	Copyright (C) 1991-1997, Thomas G. Lane. * Modified 2013-2019 by Guido Vollbeding. * libjpeg-turbo Modifications:
-	Copyright 2013 Dimitri John Ledkov
-	Copyright (C) 2011, 2014, 2022, D. R. Commander.
-	Copyright (C) 2009, 2016, 2018, D. R. Commander.
-	Copyright (C) 2009, 2016, 2020, D. R. Commander.
-	Copyright (C) 2016-2018, Loongson Technology Corporation Limited, BeiJing.
-	Copyright (C) 2009, 2011, 2014-2015, 2018, 2020, D. R. Commander. * For conditions of distribution and use, see the accompanying README.ijg * file. * * This file contains additional configuration 
-	Copyright (C) 2013, Linaro Limited.
-	Copyright (C) 2015, Google, Inc.
-	Copyright (C) 2016-2017, Loongson Technology Corporation Limited, BeiJing. *                          All Rights Reserved
-	Copyright (C) 2015, 2018-2019, D. R. Commander.  All Rights Reserved
-	Copyright (C) 2022, D. R. Commander. * For conditions of distribution and use, see the accompanying README.ijg * file. * * This file contains declarations for Huffman entropy encoding routines * 
-	Copyright (C) 2009-2011, 2014-2016, 2018-2022, D. R. Commander.
-	Copyright (C)2011-2018, 2023 D. R. Commander.  All Rights Reserved
-	Copyright (C) 1991-1996, Thomas G. Lane. * For conditions of distribution and use, see the accompanying README.ijg * file. */
-	Copyright (C) 2011, 2014-2016, 2018, 2020, 2022, D. R. Commander.
-	Copyright (C) 2020-2021, Arm Limited. * For conditions of distribution and use, see the accompanying README.ijg * file. */
-	Copyright (C) 1991-1997, Thomas G. Lane. * Modified 1997-2009 by Guido Vollbeding. * libjpeg-turbo Modifications:
-	Copyright (C) 1995-2019, Thomas G. Lane, Guido Vollbeding. * libjpeg-turbo Modifications:
-	Copyright (C) 2017, 2019-2020, 2022, D. R. Commander. * For conditions of distribution and use, see the accompanying README.ijg * file. * * This file contains routines to write output images in PP
-	Copyright (C)2011, 2019 D. R. Commander.  All Rights Reserved
-	Copyright (C)2011, 2022 D. R. Commander.  All Rights Reserved
-	Copyright (C) 2018-2019, D. R. Commander.  All Rights Reserved
-	Copyright (C) 2016, 2020, D. R. Commander.;; Based on the x86 SIMD extension for IJG JPEG library
-	Copyright (C) 1994-1996, Thomas G. Lane. * This file is part of the Independent JPEG Group's software. * For conditions of distribution and use, see the accompanying README.ijg * file. * * This f
-	Copyright (C) 2015-2016, 2018-2022, D. R. Commander. * For conditions of distribution and use, see the accompanying README.ijg * file. * * This file contains Huffman entropy decoding routines for 
-	Copyright (C) 1991-1994, Thomas G. Lane. * libjpeg-turbo Modifications:
-	Copyright (C) 2009-2011, 2014-2017, 2019, D. R. Commander.
-	Copyright (C) 2010, D. R. Commander. * For conditions of distribution and use, see the accompanying README.ijg * file. * * This file contains routines to write JPEG datastream markers.
-	Copyright (C) 2021-2022, D. R. Commander. * For conditions of distribution and use, see the accompanying README.ijg * file. * * This file contains routines to read input images in GIF format.
-	Copyright (C) 2013, 2022, D. R. Commander. * For conditions of distribution and use, see the accompanying README.ijg * file. * * This file contains routines to set the default Huffman tables, if t
-	Copyright (C) 1991-1997, Thomas G. Lane. * libjpeg-turbo Modifications:
-	Copyright (C)2018 D. R. Commander.  All Rights Reserved
-	Copyright (C) 2016, Matthieu Darbois.;; Based on the x86 SIMD extension for IJG JPEG library
-	Copyright 2009, 2012 Pierre Ossman <ossman@cendio.se> for Cendio AB
-	Copyright (C) 2016, 2022, D. R. Commander. * For conditions of distribution and use, see the accompanying README.ijg * file. * * This file contains application interface code for the decompression
-	Copyright (C) 2022, D. R. Commander. * For conditions of distribution and use, see the accompanying README.ijg * file. * * This file contains a very simple stand-alone application that displays *
-	copyright ACM and IEEE,and it may not be used for commercial purposes.
-	Copyright (C) 2012, 2016, D. R. Commander.
-	Copyright 2018 Matthias R
-	Copyright (C) 1994-1996, Thomas G. Lane. * Modified 2009-2017 by Guido Vollbeding. * libjpeg-turbo Modifications:
-	Copyright (C) 2016, 2018, D. R. Commander.
-	Copyright (C) 1999-2006, MIYASAKA Masaru.
-	Copyright (C) 2014, MIPS Technologies, Inc., California. * For conditions of distribution and use, see the accompanying README.ijg * file. * * This file contains input colorspace conversion routin
-	Copyright (C) 1999-2006, MIYASAKA Masaru.; For conditions of distribution and use, see copyright notice in jsimdext.inc
-	Copyright (C) 2013, MIPS Technologies, Inc., California.
-	Copyright (C) 1991-1996, Thomas G. Lane. * Modified 2017 by Guido Vollbeding. * libjpeg-turbo Modifications:
-	Copyright 2011 Nikita Krupen
-	Copyright 2011, 2013-2015 Kitware, Inc.
-	Copyright (C)2011-2015, 2018, 2020, 2023 D. R. Commander. *                                          All Rights Reserved
-	Copyright (C) 1999-2006, MIYASAKA Masaru.;; This software is provided 'as-is', without any express or implied; warranty.  In no event will the authors be held liable for any damages; arising from 
-	Copyright (C) 2015, 2019, D. R. Commander.  All Rights Reserved
-	Copyright (C) 2014, MIPS Technologies, Inc., California.
-	Copyright 2016, 2019 D. R. Commander
-	Copyright (C) 2011, 2014, D. R. Commander.  All Rights Reserved
-	COPYRIGHT);        fprintf(stderr, "Emulating The Independent JPEG Group                JVERSION);        printed_version = TRUE;      }      cinfo->err->trace_level++;
-	Copyright (C) 1991-1997, Thomas G. Lane. * Modified 2003-2010 by Guido Vollbeding. * libjpeg-turbo Modifications:
-	Copyright (C) 2014-2015, 2017, 2019, 2022, D. R. Commander. * For conditions of distribution and use, see the accompanying README.ijg * file. * * This file contains routines to write output images
-	Copyright (C) 2015, Intel Corporation.;; Based on the x86 SIMD extension for IJG JPEG library
-	Copyright (C) 2013-2014, MIPS Technologies, Inc., California.
-	Copyright (C) 2016, D. R. Commander.;; Based on; x86 SIMD extension for IJG JPEG library
-	Copyright (C) 2010, 2015, 2022, D. R. Commander.
-	Copyright (C) 2010, 2016, 2018, D. R. Commander. * For conditions of distribution and use, see the accompanying README.ijg * file. * * This file contains master control logic for the JPEG compress
-	Copyright (C) 2015, 2017-2018, 2021-2022, D. R. Commander. * For conditions of distribution and use, see the accompanying README.ijg * file. * * This file contains routines to read input images in
-	Copyright (C) 2010, 2015-2016, 2019-2020, 2022, D. R. Commander.
-	Copyright (C) 1999-2006, MIYASAKA Masaru. * For conditions of distribution and use, see copyright notice in jsimdext.inc *
-	Copyright (C) 2020, Arm Limited. * * Based on the x86 SIMD extension for IJG JPEG library,
-	Copyright (C) 2020-2021, Arm Limited.  All Rights Reserved
-	Copyright (C) 2009, 2016, 2020, D. R. Commander.;; Based on the x86 SIMD extension for IJG JPEG library
-	Copyright (C) 2019-2020, Arm Limited. * For conditions of distribution and use, see the accompanying README.ijg * file. * * This file contains upsampling routines.
-	Copyright (C) 1994-1996, Thomas G. Lane. * Modified 2002-2010 by Guido Vollbeding. * libjpeg-turbo Modifications:
-	Copyright (C) 1994-1998, Thomas G. Lane. * Modified 2010 by Guido Vollbeding. * libjpeg-turbo Modifications:
-	Copyright (C)2021 D. R. Commander.  All Rights Reserved
-	Copyright (C) 1991-1997, Thomas G. Lane. * Modifications:
-	Copyright (C) 2009-2011, 2016, 2018-2019, D. R. Commander.
-	Copyright (C)2015 Viktor Szathm
-	Copyright (C) 2013, 2016, 2022, D. R. Commander. * For conditions of distribution and use, see the accompanying README.ijg * file. * * This file contains decompression data source routines for the
-	Copyright (C) 2018, Matthieu Darbois. * All Rights Reserved
-	Copyright (C) 1991-1998, Thomas G. Lane. * libjpeg-turbo Modifications:
-	Copyright (C) 2015, Google, Inc. * For conditions of distribution and use, see the accompanying README.ijg * file. * * This file contains application interface code for the decompression half * o
-	Copyright (C) 2009, 2018, 2021, D. R. Commander.
-	Copyright (C) 2014, 2018-2019, D. R. Commander.  All Rights Reserved
-	Copyright (C) 2017, 2019, 2021, D. R. Commander. * For conditions of distribution and use, see the accompanying README.ijg * file. * * This file contains common declarations for the sample applica
-	Copyright (C) 2017, 2019, 2022, D. R. Commander. * For conditions of distribution and use, see the accompanying README.ijg * file. * * This file contains routines to write output images in Targa f
-	Copyright (C) 2009-2011, 2013-2014, 2016, 2018, 2020, 2022, D. R. Commander.
-	Copyright (C)2011-2015, 2018, 2022-2023 D. R. Commander. *                                         All Rights Reserved
-	Copyright (C) 2014-2015, D. R. Commander. * For conditions of distribution and use, see the accompanying README.ijg * file. * * This file contains output colorspace conversion routines.
-	Copyright 2014 Daniele E. Domenichelli
-	Copyright (C) 2010, 2013-2014, 2017, 2019-2022, D. R. Commander. * For conditions of distribution and use, see the accompanying README.ijg * file. * * This file contains a command-line user interf
-	Copyright (C)2015 Viktor Szathm * * Redistribution and use in source and binary forms, with or without * modification, are permitted provided that the following conditions are met: * * - Redistri
-	Copyright (C) 2015, Google, Inc. * For conditions of distribution and use, see the accompanying README.ijg * file. * * This file defines the application interface for the JPEG library. * Most app
-	Copyright (C) 1991-1998, Thomas G. Lane. * Modified 2002-2009 by Guido Vollbeding. * libjpeg-turbo Modifications:
-	Copyright (C) 2010, 2015-2016, D. R. Commander.
-	Copyright (C) 2010-2011, 2015-2016, 2021, D. R. Commander.
-	Copyright (C) 1991-1997, Thomas G. Lane. * Modified 2019 by Guido Vollbeding. * libjpeg-turbo Modifications:
-	Copyright (C) 2015-2020, 2022, D. R. Commander. * For conditions of distribution and use, see the accompanying README.ijg * file. * * This file contains portable arithmetic entropy encoding routin
-	Copyright (C) 1999-2006, MIYASAKA Masaru. * * This software is provided 'as-is', without any express or implied * warranty.  In no event will the authors be held liable for any damages * arising f
-	Copyright (C) 2011, 2015, D. R. Commander.  All Rights Reserved
-	Copyright (C) 2015, 2020, D. R. Commander. * For conditions of distribution and use, see the accompanying README.ijg * file. * * This file contains a slower but more accurate integer implementatio
-	Copyright (C) 1988 by Jef Poskanzer.
-	Copyright (C) 2022, D. R. Commander. * For conditions of distribution and use, see the accompanying README.ijg * file. * * This file contains the compression preprocessing controller. * This cont
-	Copyright (C) 2015, 2018, 2021-2022, D. R. Commander. * For conditions of distribution and use, see the accompanying README.ijg * file. * * This file contains portable arithmetic entropy encoding 
-	Copyright (C) 1991-1995, Thomas G. Lane. * For conditions of distribution and use, see the accompanying README.ijg * file. * * This file contains the master control structure for the JPEG decompre
-	Copyright (C) 2009, 2011-2012, 2014-2015, D. R. Commander.
-	Copyright (C)2009-2015, 2017, 2020-2021, 2023 D. R. Commander. *                                               All Rights Reserved
-	Copyright (C) 2013, 2016, 2022, D. R. Commander. * For conditions of distribution and use, see the accompanying README.ijg * file. * * This file contains compression data destination routines for 
-	Copyright (C) 2011, 2016, 2019, D. R. Commander. * For conditions of distribution and use, see the accompanying README.ijg * file. * * This file contains decompression data source routines for the
-	Copyright (C) 2015, 2018, 2022, Matthieu Darbois.
-	Copyright (C) 2014, 2017, 2021-2022, D. R. Commander. * For conditions of distribution and use, see the accompanying README.ijg * file. * * This file defines the error and message codes for the JP
-	Copyright (C) 2014-2015, 2019, D. R. Commander.  All Rights Reserved
-	Copyright (C) 2014, 2020, D. R. Commander.  All Rights Reserved
-	Copyright (C) 2017-2018, D. R. Commander. * For conditions of distribution and use, see the accompanying README.ijg * file. * * This file provides a really simple implementation of the system- * 
-	Copyright (C) 2018, 2021-2022, D. R. Commander. * For conditions of distribution and use, see the accompanying README.ijg * file. * * This file contains routines to read input images in Targa form
-	Copyright (C) 2020, D. R. Commander.  All Rights Reserved
-	copyright or license text in that file.
-	Copyright (C) 1991-1997, Thomas G. Lane. * Modified 2002-2009 by Guido Vollbeding. * libjpeg-turbo Modifications:
-	Copyright (C) 2016, 2021-2022, D. R. Commander. * For conditions of distribution and use, see the accompanying README.ijg * file. * * This file contains the JPEG system-independent memory manageme
-	Copyright (C) 2011, Nokia Corporation and/or its subsidiary(-ies).
-	Copyright (C) 1994-1997, Thomas G. Lane. * Modified 1997-2009 by Guido Vollbeding. * libjpeg-turbo Modifications:
-	Copyright (C) 2015, 2017, 2022, D. R. Commander. * For conditions of distribution and use, see the accompanying README.ijg * file. * * This file contains routines to write output images in GIF for
-	Copyright (C) 2014, Jay Foad.  All Rights Reserved
-	Copyright (C) 2011, 2014-2015, D. R. Commander. * For conditions of distribution and use, see the accompanying README.ijg * file. * * This file contains the forward-DCT management logic. * This c
-	Copyright (C) 1999-2006, MIYASAKA Masaru. * For conditions of distribution and use, see copyright notice in jsimdext.inc * * This file contains the interface between the "normal" portions * of the
-	Copyright (C) 2009, 2011, 2014-2015, 2020, D. R. Commander.
-	Copyright 2016 Roger Leigh
-	Copyright (C) 1991-1998, Thomas G. Lane. * Modified 2003-2008 by Guido Vollbeding. * libjpeg-turbo Modifications:
-	Copyright (C) 2010, 2018, 2022, D. R. Commander. * For conditions of distribution and use, see the accompanying README.ijg * file. * * This file contains routines to process some of cjpeg's more c
-	Copyright (C)2022 D. R. Commander.  All Rights Reserved
-	Copyright (C) 2014-2015, 2020, D. R. Commander.  All Rights Reserved
-	Copyright (C) 2022, D. R. Commander. * For conditions of distribution and use, see the accompanying README.ijg * file. * * This file contains application interface code for the compression half *
-	Copyright (C) 2018, Matthias R * For conditions of distribution and use, see the accompanying README.ijg * file. * * This file contains declarations for Huffman entropy decoding routines * that a
-	Copyright (C) 2009-2011, 2013-2014, 2016, 2018, 2022, D. R. Commander.
-	Copyright (C) 2018, Matthias R;; Based on the x86 SIMD extension for IJG JPEG library
-	Copyright (C) 1991-1997, Thomas G. Lane. * Modified 2015-2019 by Guido Vollbeding. * libjpeg-turbo Modifications:
-	Copyright (C) 2021, D. R. Commander. * For conditions of distribution and use, see the accompanying README.ijg * file. * * This file defines the error and message codes for the cjpeg/djpeg * appl
-	Copyright (C)2021 Alex Richardson.  All Rights Reserved
-	Copyright (C)2011, 2013, 2023 D. R. Commander.  All Rights Reserved
-	Copyright (C) 1991-1998, Thomas G. Lane. * Modified 2003-2011 by Guido Vollbeding. * libjpeg-turbo Modifications:
-	Copyright (C) 2021, Alex Richardson. * For conditions of distribution and use, see the accompanying README.ijg * file. * * This file contains Huffman entropy encoding routines for progressive JPEG
-	Copyright (C) 2016, 2018, 2022, Matthieu Darbois.
-	Copyright (C) 2015-2017, 2020-2023, D. R. Commander. * For conditions of distribution and use, see the accompanying README.ijg * file. * * This file contains routines to read input images in PPM/P
-	Copyright (C)2011-2013, 2017-2018, 2020-2021, 2023 D. R. Commander. *                                                    All Rights Reserved
-	Copyright (C) 1991-1997, Thomas G. Lane. * Modified 2009 by Bill Allombert, Guido Vollbeding. * libjpeg-turbo Modifications:
-	Copyright (C) 1994-1997, Thomas G. Lane. * Modified 2019 by Guido Vollbeding. * libjpeg-turbo Modifications:
-	Copyright (C) 2020, Arm Limited.
-	Copyright (C) 2020, D. R. Commander. * For conditions of distribution and use, see the accompanying README.ijg * file. * * This file contains initialization logic for the JPEG compressor. * This 
-	Copyright (C) 1991-1997, Thomas G. Lane. * Modified 2011 by Guido Vollbeding. * libjpeg-turbo Modifications:
-	Copyright (C) 2015-2016, 2019, 2021, D. R. Commander.
-	Copyright (C) 2009-2011, 2014-2016, 2018, 2022, D. R. Commander.
-	Copyright (C) 2013, MIPS Technologies, Inc., California. * For conditions of distribution and use, see the accompanying README.ijg * file. * * This file contains the inverse-DCT management logic.
-	Copyright (C) 2009-2012, 2015, 2022, D. R. Commander. * For conditions of distribution and use, see the accompanying README.ijg * file. * * This file contains input colorspace conversion routines.
-	Copyright (C) 2010, 2017, 2021-2022, D. R. Commander. * For conditions of distribution and use, see the accompanying README.ijg * file. * * This file contains image transformation routines and oth
-	Copyright (C) 2019, 2022, D. R. Commander. * For conditions of distribution and use, see the accompanying README.ijg * file. * * This file contains common support routines used by the IJG applicat
-	Copyright (C) 1999-2006, MIYASAKA Masaru. * For conditions of distribution and use, see copyright notice in jsimdext.inc * * This file contains stubs for when there is no SIMD support available.
-	Copyright (C) 2009-2011, 2016, 2019, 2022, D. R. Commander.
-	Copyright 2009 Pierre Ossman <ossman@cendio.se> for Cendio AB
-	Copyright (C) 2014, D. R. Commander.  All Rights Reserved
-	Copyright (C) 2018, Matthias R
-	Copyright 2011
-	Copyright (C) 2015, Google, Inc. * For conditions of distribution and use, see the accompanying README.ijg * file. * * This file contains a command-line user interface for the JPEG decompressor. 
-	Copyright (C) 2022, D. R. Commander. * For conditions of distribution and use, see the accompanying README.ijg * file. * * This file exists to provide a single place to fix any problems with * in
-	Copyright (c) 1996,     * 1997 by Agner Fog.     */    temp3 = temp >> (CHAR_BIT * sizeof(int) - 1);    temp ^= temp3;    temp -= temp3;              /* temp is abs value of input */    /* For a
-	Copyright (C) 2009-2012, 2015, 2022, D. R. Commander.
-	Copyright (C) 2013, Linaro Limited. * For conditions of distribution and use, see the accompanying README.ijg * file. * * This file contains code for merged upsampling/color conversion.
-	Copyright (C) 2009, 2014-2015, 2020, D. R. Commander. * For conditions of distribution and use, see the accompanying README.ijg * file. * * This file contains 2-pass color quantization (color mapp
-	Copyright (C)2009-2014, 2017-2019, 2022-2023 D. R. Commander. *                                              All Rights Reserved
-	Copyright (C) 1991-1996, Thomas G. Lane. * libjpeg-turbo Modifications:
-	Copyright (C) 2009-2011, 2014, 2016, 2018, 2020, 2022, D. R. Commander.
-	Copyright (C) 2010, 2014, 2017, 2019-2022, D. R. Commander. * For conditions of distribution and use, see the accompanying README.ijg * file. * * This file contains a command-line user interface f
-	Copyright (C) 2012, 2015, 2022, D. R. Commander. * For conditions of distribution and use, see the accompanying README.ijg * file. * * This file contains routines to decode JPEG datastream markers
-	Copyright (C) 1992-1996, Thomas G. Lane. * libjpeg-turbo Modifications:
-	Copyright (C) 1994-1997, Thomas G. Lane. * Modified 2009 by Bill Allombert, Guido Vollbeding. * libjpeg-turbo Modifications:
-	Copyright (C)2017-2018 D. R. Commander.  All Rights Reserved
-	Copyright (C) 2009, 2016, D. R. Commander.
-	Copyright (C) 2016, D. R. Commander.;; Based on the x86 SIMD extension for IJG JPEG library
-	Copyright (C) 2016-2018, Loongson Technology Corporation Limited, BeiJing. *                          All Rights Reserved
-	Copyright (C) 2017-2018, D. R. Commander. * For conditions of distribution and use, see the accompanying README.ijg * file. * * This file contains convenience functions for performing quick & dirt
-	Copyright (C) 2015, Intel Corporation.
-	Copyright (C) 2016, Matthieu Darbois.
-	Copyright (C) 1991-1996, Thomas G. Lane. * Modified 2009 by Guido Vollbeding. * libjpeg-turbo Modifications:
-	Copyright (C)2011-2012, 2014-2015, 2017-2018, 2023 D. R. Commander. *                                                    All Rights Reserved
-	Copyright 2014 Rolf Eike Beer
-	Copyright (C)2014, 2017, 2023 D. R. Commander.  All Rights Reserved
-	Copyright (C) 2022, D. R. Commander. * For conditions of distribution and use, see the accompanying README.ijg * file. * * This file contains tables and miscellaneous utility routines needed * fo
-	Copyright 2016 Dmitry Marakasov
-	Copyright (C) 2018, Matthias R * For conditions of distribution and use, see the accompanying README.ijg * file. * * This file contains Huffman entropy decoding routines.
-	Copyright (C) 2011, 2016, D. R. Commander.
-	Copyright (C) 2017, 2021, D. R. Commander. * For conditions of distribution and use, see the accompanying README.ijg * file. * * This file contains declarations for image transformation routines a
-	Copyright (C)2015 Viktor Szathm
-	Copyright (C) 1999-2006, MIYASAKA Masaru.; For conditions of distribution and use, see copyright notice in jsimdext.inc;; This file should be assembled with NASM (Netwide Assembler),; can *not* be
-	Copyright (C) 2015, D. R. Commander.  All Rights Reserved
-	copyright (C) 1991-2020, Thomas G. Lane, Guido Vollbeding.All Rights Reserved
-	Copyright (C) 1994-1996, Thomas G. Lane. * Modified 2009-2012 by Guido Vollbeding. * libjpeg-turbo Modifications:
-	Copyright (C) 2015, 2018, D. R. Commander. * For conditions of distribution and use, see the accompanying README.ijg * file. * * This file contains probability estimation tables for common use in
-	Copyright (C) 2015-2016, 2018, 2022, Matthieu Darbois.
-	Copyright (C) 2019, D. R. Commander.  All Rights Reserved
-	Copyright (C) 2015, D. R. Commander. * For conditions of distribution and use, see the accompanying README.ijg * file. * * This file contains inverse-DCT routines that produce reduced-size output:
-	Copyright (C) 2015, D. R. Commander. * For conditions of distribution and use, see the accompanying README.ijg * file. * * This file contains a fast, not so accurate integer implementation of the
-	Copyright (C) 2015-2016, 2018, 2022, Matthieu Darbois. * * Based on the x86 SIMD extension for IJG JPEG library,
-	Copyright (C) 1994-1996, Thomas G. Lane. * libjpeg-turbo Modifications:
-	Copyright (C) 1994-1997, Thomas G. Lane. * It was modified by The libjpeg-turbo Project to include only code and * information relevant to libjpeg-turbo. * For conditions of distribution and use, s
-	Copyright (C) 2015, 2019, D. R. Commander. * For conditions of distribution and use, see the accompanying README.ijg * file. * * This file contains downsampling routines.
-	Copyright (C)2009-2014, 2016-2019, 2021, 2023 D. R. Commander. *                                               All Rights Reserved
-	Copyright (C) 2010-2011, 2013-2017, 2019-2020, 2022, D. R. Commander.
-	Copyright (C) 1991-1998, Thomas G. Lane. * Modified 2003-2010 by Guido Vollbeding. * libjpeg-turbo Modifications:
-	Copyright jQuery Foundation and other contributors; Licensed MIT
-	Copyright (C) 1994-1997, Thomas G. Lane. * It was modified by The libjpeg-turbo Project to include only code relevant * to libjpeg-turbo. * For conditions of distribution and use, see the accompany
-	Copyright (C)2011-2012, 2014-2015, 2017, 2019, 2021-2023 *           D. R. Commander.  All Rights Reserved
-	Copyright (C) 1997-2019, Thomas G. Lane, Guido Vollbeding. * libjpeg-turbo Modifications:
-	Copyright (C) 2014-2015, 2018, 2020, D. R. Commander. * For conditions of distribution and use, see the accompanying README.ijg * file. * * This file contains code for merged upsampling/color conv
-	Copyright (c) 1996, 1997 by   * Agner Fog.  This code assumes we are on a two's complement machine.   */  nbits = temp >> (CHAR_BIT * sizeof(int) - 1);  temp += nbits;  nbits ^= temp;
-	Copyright 2011 Alex Neundorf
-	Copyright (C) 2018, Matthieu Darbois.
-	Copyright (C) 2015, Google, Inc. * For conditions of distribution and use, see the accompanying README.ijg * file. * * This file contains master control logic for the JPEG decompressor. * These r
-	Copyright (C)2018, D. R. Commander.  All Rights Reserved
-	Copyright (C) 2020, Arm Limited.  All Rights Reserved
-	Copyright (C) 2009, 2016, 2018, 2020, D. R. Commander.
-libpng 1.6.37 sourceforge:libpng/v1.6.37
-	Copyright (c) 2018 Cosmin Truta
-	Copyright (c) 1998-2010, 2014-2015, 2017 Greg Roelofs.  All rights      reserved.
-	Copyright (c) 1995-1996 Guy Eric Schalnat, Group 42, Inc." \      PNG_STRING_NEWLINE;#endif}
-	Copyright (c) 1998-2007, 2017 Greg Roelofs.  All rights reserved
-	Copyright (c) 2016-2017 Glenn Randers-Pehrson * Written by Mike Klein and Matt Sarett, Google, Inc. * Derived from arm/arm_init.c * * This code is released under the libpng license. * For conditi
-	Copyright (C) 1999-2018 Free Software Foundation, Inc.
-	Copyright (C) 2004 Simon-Pierre Cadieux.
-	Copyright (C) 2018 Cosmin Truta
-	Copyright 2000, Willem van Schaik.
-	copyright;    char    char *url;    int filter;    /* command-line-filter flag, not PNG row filter! */    int pnmtype;    int sample_depth;    int interlaced;    int have_bg;    int have_time;
-	Copyright (c) 2000-2008 Adam M. Costello and Cosmin Truta.    This software may be modified only if its author and version    information is updated accurately, and may be redistributed    only if 
-	Copyright (c) 1996-1997 Andreas Dilger
-	Copyright (c) 2018-2019 Cosmin Truta
-	Copyright (c) 1998-2008 Greg Roelofs.  All rights reserved
-	Copyright (c) 1998-2002,2004,2006-2014,2016,2018 Glenn Randers-Pehrson
-	Copyright (c) 2018-2019 Cosmin Truta
-	&copy);         copy.opts = opts; /
-	copyright;            ++num_text;        }        if (mainprog_ptr->have_text & TEXT_EMAIL) {            text[num_text].compression = PNG_TEXT_COMPRESSION_NONE;            text[num_text].key = "E
-	Copyright (c) 1998-2018 Glenn Randers-Pehrson
-	Copyright (c) 2016 John Cunningham Bowler * * Last changed in libpng 1.6.24 [August 4, 2016]
-	Copyright 2000,2017 Willem van Schaik. * * This code is released under the libpng license. * For conditions of distribution and use, see the disclaimer * and license in png.h
-	Copyright (C) 2001-2018 Free Software Foundation, Inc.
-	Copyright (c) 2013 John Cunningham Bowler * * Last changed in libpng 1.6.0 [February 14, 2013]
-	Copyright (c) 1998-2002,2006-2016 Glenn Randers-PehrsonThis document is released under the libpng license.For conditions of distribution and use, see the disclaimer
-	Copyright (c) 2013-2017 John Cunningham Bowler * * This code is released under the libpng license. * For conditions of distribution and use, see the disclaimer * and license in png.h
-	&copy, 0/            if (!result)               break;
-	copyright Glenn Randers-Pehrsonand are released under the same licenses as the originals.  Several ofthe original files (libpng_read_fuzzer.options, png.dict, project.yaml)had no licensing informat
-	Copyright 2017-2018 Glenn Randers-Pehrson
-	copyright(NULL)); * * Also, the PNG logo (in PNG format, of course) is supplied in the * files "pngbar.png" and "pngbar.jpg (88x31) and "pngnow.png" (98x31).
-	copyright (C) 1999-2019 by Willem van Schaik <willem at schaik dot com>
-	Copyright (C) 2004-2005, 2007-2009, 2011-2015 Free Software#   Foundation, Inc.#   Written by Gary V. Vaughan, 2004
-	Copyright (c) 1998-2002,2004,2006-2013,2018 Glenn Randers-Pehrson
-	Copyright (c) 2015,2017 Glenn Randers-Pehrson * Written by John Cunningham Bowler * * This code is released under the libpng license. * For conditions of distribution and use, see the disclaimer 
-	Copyright (C) 2007,2009-2018 Glenn Randers-Pehrson# Written by Christian Ehrlicher, 2007# Revised by Roger Lowman, 2009-2010# Revised by Clifford Yapp, 2011-2012,2017# Revised by Roger Leigh, 2016
-	Copyright (c) 2013-2014 Glenn Randers-Pehrson * * This code is released under the libpng license. * For conditions of distribution and use, see the disclaimer * and license in png.h
-	Copyright (C) 1996-2001, 2003-2015 Free Software Foundation, Inc.#   Written by Gordon Matzigkeit, 1996
-	Copyright (c) 2000-2002, 2004, 2006-2018 Glenn Randers-Pehrson, are * derived from libpng-1.0.6, and are distributed according to the same * disclaimer and license as libpng-1.0.6 with the following
-	Copyright (c) 2017 Glenn Randers-Pehrson * Written by Vadim Barkov, 2017. * Last changed in libpng 1.6.29 [March 16, 2017] * * This code is released under the libpng license. * For conditions of 
-	Copyright (c) 1998-2007,2017 Greg Roelofs.  All rights reserved
-	Copyright (C) 2004 Cosmin Truta.
-	Copyright (c) 1998-2000 Glenn Randers-Pehrson, are derived from * libpng-0.96, and are distributed according to the same disclaimer and * license as libpng-0.96, with the following individuals added
-	Copyright (c) 1995-1996 Guy Eric Schalnat, Group 42, Inc. * * This code is released under the libpng license. * For conditions of distribution and use, see the disclaimer * and license in png.h
-	Copyright (c) 1995-1996 Guy Eric Schalnat, Group 42, Inc. * * This code is released under the libpng license. (See LICENSE, below.)
-	COPYRIGHT: Written by John Cunningham Bowler, 2011. * To the extent possible under law, the author has waived all copyright and * related or neighboring rights to this work.  This work is published 
-	Copyright (c) 1996-1997 Andreas Dilger, are derived from libpng-0.88, * and are distributed according to the same disclaimer and license as * libpng-0.88, with the following individuals added to the
-	Copyright (c) 1995-1996 Guy Eric Schalnat, Group 42, Inc. * * For the purposes of this copyright and license, "Contributing Authors" * is defined as the following set of individuals: *
-	Copyright (c) 2018-2019 Cosmin Truta" PNG_STRING_NEWLINE \
-	copyright (C) 1999-2019 by Willem van Schaik <willem at schaik dot com> * *  This software is released under the MIT license. For conditions of *  distribution and use, see the LICENSE file part of
-	Copyright (C) 2003-2018 Free Software Foundation, Inc.
-	copyright(NULL));   /* Show the version of libpng used in building the library */   fprintf(STDERR, " library (%lu):%s",       (unsigned long)png_access_version_number(),       png_get_header_vers
-	Copyright (c) 1998-2002,2004,2006-2018 Glenn Randers-Pehrson" \      PNG_STRING_NEWLINE \
-	Copyright (c) 2013-2014 Glenn Randers-Pehrson
-	Copyright (C) 2009-2018 Free Software Foundation, Inc.
-	copyright of the authors, see the COPYRIGHT define above.  The * code is licensed as above, using the libpng license.  The code generates * images which are solely the product of the code; the optio
-	Copyright (c) 1995, 1996 Frank J. T. Wojcik December 18, 1995 & January 20, 1996
-	Copyright (c) 1998-2014 Glenn Randers-Pehrson
-	Copyright (c) 2014-2017 John Cunningham Bowler * * This code is released under the libpng license. * For conditions of distribution and use, see the disclaimer * and license in png.h
-	Copyright (c) 2014,2017 Glenn Randers-Pehrson * Written by Mans Rullgard, 2011. * * This code is released under the libpng license. * For conditions of distribution and use, see the disclaimer * 
-	copyright or license from the originalauthors.
-	Copyright (c) 2016-2017 Glenn Randers-Pehrson * Written by Mike Klein and Matt Sarett * Derived from arm/filter_neon_intrinsics.c * * This code is released under the libpng license. * For conditi
-	Copyright (c) Willem van Schaik, 1999, 2011, 2012Two images (ftbbn0g01.png and ftbbn0g02.png) are by Glenn Randers-Pehrson, 2012
-	COPYRIGHT   return PNG_STRING_COPYRIGHT#else   return PNG_STRING_NEWLINE \      "libpng version 1.6.37" PNG_STRING_NEWLINE \
-	Copyright (C) 2004-2005, 2007-2008, 2011-2015 Free Software# Foundation, Inc.# Written by Gary V. Vaughan, 2004
-	Copyright (c) 2013 John Cunningham Bowler * * Last changed in libpng 1.6.1 [March 28, 2013]
-	copyright' * symbol 0xA9U (\251) in ISO-Latin-1 encoding and 0xC20xA9 (\302\251) in UTF-8. */#define IMAGE_LICENSING "Dedicated to the public domain per Creative Commons "\    "license \"CC0 1.0\"
-	Copyright (C) 2002-2018 Free Software Foundation, Inc.
-	Copyright (c) 1995, 1996 Guy Eric Schalnat, Group 42, Inc.
-	Copyright (c) 1998-2015 Greg Roelofs.  All rights reserved
-	Copyright (c) 2014 Glenn Randers-Pehrson * Written by John Bowler, 2014. * Last changed in libpng 1.6.10 [March 6, 2014] * * This code is released under the libpng license. * For conditions of di
-	Copyright (C) 2004-2005, 2007, 2009, 2011-2015 Free Software#   Foundation, Inc.#   Written by Scott James Remnant, 2004.
-	Copyright (c) 1998-2002,2004,2006-2013 Glenn Randers-Pehrson
-	Copyright (c) 1996-1997 Andreas Dilger.
-	COPYRIGHT: Written by John Cunningham Bowler, 2015. * Revised by Glenn Randers-Pehrson, 2017, to add buffer-size check. * To the extent possible under law, the authors have waived all copyright and
-	Copyright (c) 1998-2007 Greg Roelofs.  All rights reserved
-	Copyright (c) 2009, 2010-2013 Glenn Randers-Pehrson * * This code is released under the libpng license. * For conditions of distribution and use, see the disclaimer * and license in png.h
-	copyright(png_const_structrp png_ptr){   PNG_UNUSED(png_ptr)  /* Silence compiler warning about unused png_ptr */
-	COPYRIGHT: Written by John Cunningham Bowler, 2014. * To the extent possible under law, the author has waived all copyright and * related or neighboring rights to this work.  This work is published 
-	Copyright 2015 The Chromium Authors. All rights reserved
-	Copyright (c) 2018-2019 Cosmin Truta.
-	Copyright (C) 2004, 2011-2015 Free Software Foundation, Inc.#   Written by Scott James Remnant, 2004
-	Copyright (c) 1995-2019 The PNG Reference Library Authors.
-	Copyright (c) 2014, 2017 Glenn Randers-Pehrson * Written by John Bowler, 2014, 2017. * * This code is released under the libpng license. * For conditions of distribution and use, see the disclaime
-	Copyright (c) 2017-2018 Arm Holdings. All rights reserved
-	Copyright (c) 2014,2016 Glenn Randers-Pehrson * Written by James Yu <james.yu at linaro.org>, October 2013. * Based on filter_neon.S, written by Mans Rullgard, 2011. * * This code is released unde
-	Copyright 2016 Google Inc.
-	Copyright (c) 2014 Glenn Randers-Pehrson * Written by Mans Rullgard, 2011. * Last changed in libpng 1.6.10 [March 6, 2014] * * This code is released under the libpng license. * For conditions of 
-	Copyright 1998-2007, Glenn Randers-Pehrson */
-	Copyright (c) 2014,2016 Glenn Randers-Pehrson * Written by Mans Rullgard, 2011. * * This code is released under the libpng license. * For conditions of distribution and use, see the disclaimer * 
-	Copyright (c) 2013,2016 John Cunningham Bowler * * Last changed in libpng 1.6.22 [May 26, 2016]
-	COPYRIGHT: Written by John Cunningham Bowler, 2013. * To the extent possible under law, the author has waived all copyright and * related or neighboring rights to this work.  This work is published 
-	Copyright (c) 2011-2013 John Cunningham Bowler * * Last changed in libpng 1.6.0 [February 14, 2013]
-	Copyright        Copyright notice
-	Copyright (c) 2011-2014 Glenn Randers-Pehrson * * This code is released under the libpng license. * For conditions of distribution and use, see the disclaimer * and license in png.h
-	Copyright (C) 2004-2018 Free Software Foundation, Inc.
-	&copy, format, background);         if (!result)            break;
-	Copyright (c) 1996-1997 Andreas Dilger" PNG_STRING_NEWLINE \
-	Copyright (c) 1998-2018 Glenn Randers-Pehrson
-	copyright = p;                wpng_info.have_text |= TEXT_COPY;                if ((result = wpng_isvalid_latin1((uch *)p, len)) >= 0) {                    fprintf(stderr, "    " PROGNAME " warning
-	Copyright (C) 1989, 1991 Free Software Foundation, Inc.     59 Temple Place, Suite 330, Boston, MA  02111-1307  USA Everyone is permitted to copy and distribute verbatim copies of this license docu
-	Copyright (c) 2016 Glenn Randers-Pehrson * Written by Mandar Sahastrabuddhe, 2016. * * This code is released under the libpng license. * For conditions of distribution and use, see the disclaimer
-	Copyright (c) 2006-11-28 Charles Poynton, in section 9:
-	Copyright (C) 2004 Simon-Pierre Cadieux.
-	&copy, 0/         if (!result)            break;
-	Copyright (C) 1996-2015 Free Software Foundation, Inc.# This is free software; see the source for copying conditions.  There is NO# warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR
-	Copyright (c) 2017 Glenn Randers-Pehrson
-	Copyright (c) 1998-2002,2004,2006-2014,2016 Glenn Randers-Pehrson
-	Copyright (c) 2015 John Cunningham Bowler
-	Copyright (C) 2010-2015 Free Software Foundation, Inc.# This is free software; see the source for copying conditions.  There is NO# warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR
-	Copyright (c) 1996-1997 Andreas Dilger, are derived from libpng-0.88,and are distributed according to the same disclaimer and license aslibpng-0.88, with the following individuals added to the list 
-	COPYRIGHT: Written by John Cunningham Bowler, 2011, 2017. * To the extent possible under law, the author has waived all copyright and * related or neighboring rights to this work.  This work is publ
-	Copyright (c) 2016 Glenn Randers-Pehrson * Written by Mandar Sahastrabuddhe, 2016. * Last changed in libpng 1.6.25beta03 [August 29, 2016] * * This code is released under the libpng license. * Fo
-	Copyright (C) 2014 Free Software Foundation, Inc.# This is free software; see the source for copying conditions.  There is NO# warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURP
-	Copyright (c) 1998-2002,2004,2006-2018 Glenn Randers-Pehrson
-	Copyright (c) 1998-2008, 2017 Greg Roelofs.  All rights reserved
-	Copyright (C) 2006-2018 Free Software Foundation, Inc.
-	Copyright (c) 2010,2013,2015 Glenn Randers-Pehrson
-	Copyright (C) 2011 Free Software Foundation, Inc.This config.lt script is free software; the Free Software Foundationgives unlimited permision to copy, distribute and modify it."
-	Copyright (C) 1997-2018 Free Software Foundation, Inc.
-	Copyright (c) 2000-2002, 2004, 2006-2018 Glenn Randers-Pehrson.
-	COPYRIGHT: Written by John Cunningham Bowler, 2013.# To the extent possible under law, the author has waived all copyright and# related or neighboring rights to this work.  This work is published fr
-	Copyright (c) 2007, 2010-2013 Glenn Randers-Pehrson * * This code is released under the libpng license. * For conditions of distribution and use, see the disclaimer * and license in png.h
-	Copyright (c) 2004-2016 Glenn Randers-Pehrson
-	Copyright (c) 1998-2002,2004,2006-2016,2018 Glenn Randers-Pehrson
-	Copyright (C) year  name of author    Gnomovision comes with ABSOLUTELY NO WARRANTY; for details type `show w'.    This is free software, and you are welcome to redistribute it    under certain con
-	Copyright (c) 1996, 1997 Andreas Dilger
-	COPYRIGHT: Written by John Cunningham Bowler, 2015. * To the extent possible under law, the author has waived all copyright and * related or neighboring rights to this work.  This work is published 
-	Copyright (c) 2000-2002, 2004, 2006-2018 Glenn Randers-Pehrson, arederived from libpng-1.0.6, and are distributed according to the samedisclaimer and license as libpng-1.0.6 with the following indiv
-	Copyright (c) 2013 John Cunningham Bowler
-	Copyright (c) 2015,2016 John Cunningham Bowler * * Last changed in libpng 1.6.24 [August 4, 2016]
-	Copyright (c) 1995-1996 Guy Eric Schalnat, Group 42, Inc. * * The software is supplied "as is", without warranty of any kind, * express or implied, including, without limitation, the warranties * 
-	Copyright (c) 2017 Glenn Randers-Pehrson * Written by Vadim Barkov, 2017. * * This code is released under the libpng license. * For conditions of distribution and use, see the disclaimer * and li
-	&copy, 1/               if (!result)                  break;
-	Copyright (c) 1998-2002,2004,2006-2017 Glenn Randers-Pehrson
-	Copyright (C) 1994 X Consortium
-	Copyright (c) 1995-1996 Guy Eric Schalnat, Group 42, Inc.
-	Copyright (c) 1998-2000 Glenn Randers-Pehrson, are derived fromlibpng-0.96, and are distributed according to the same disclaimer andlicense as libpng-0.96, with the following individuals added to th
-	copyright Willem van Schaik, 1999-2019)
-	Copyright 2015 Glenn Randers-Pehrson * Last changed in libpng 1.6.18 [July 23, 2015] * * This code is released under the libpng license. * For conditions of distribution and use, see the disclaime
-	Copyright (C) 1996-2018 Free Software Foundation, Inc.
-	Copyright (C) 2004-2015 Free Software Foundation, Inc.# This is free software; see the source for copying conditions.  There is NO# warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR
-	Copyright (c) 2016 Glenn Randers-Pehrson * Written by Mandar Sahastrabuddhe, August 2016. * * This code is released under the libpng license. * For conditions of distribution and use, see the disc
-libpng v1.6.38 github:glennrp/libpng:v1.6.38
-	Copyright (c) 2018 Cosmin Truta
-	Copyright (c) 2013-2017 John Cunningham Bowler
-	Copyright (c) 1998-2010, 2014-2015, 2017 Greg Roelofs.  All rights      reserved.
-	Copyright (c) 2013-2014 Glenn Randers-Pehrson
-	Copyright (c) 1995-1996 Guy Eric Schalnat, Group 42, Inc." \      PNG_STRING_NEWLINE;#endif}
-	Copyright (c) 1998-2007, 2017 Greg Roelofs.  All rights reserved
-	Copyright (c) 2013,2016 John Cunningham Bowler
-	Copyright (c) 1998-2000 Glenn Randers-Pehrson, are derived from
-	Copyright (c) 2004-2016 Glenn Randers-Pehrson
-	copyright;    char    char *url;    int filter;    /* command-line-filter flag, not PNG row filter! */    int pnmtype;    int sample_depth;    int interlaced;    int have_bg;    int have_time;
-	Copyright (c) 1995-1996 Guy Eric Schalnat, Group 42, Inc.
-	Copyright (c) 2000-2008 Adam M. Costello and Cosmin Truta.    This software may be modified only if its author and version    information is updated accurately, and may be redistributed    only if 
-	Copyright (c) 1996-1997 Andreas Dilger
-	Copyright (c) 1998-2014 Glenn Randers-Pehrson
-	Copyright (c) 2018-2019 Cosmin Truta
-	Copyright (c) 1998-2008 Greg Roelofs.  All rights reserved
-	Copyright 2016 Google Inc.
-	Copyright (c) 1998-2002,2004,2006-2014,2016,2018 Glenn Randers-Pehrson
-	copyright;            ++num_text;        }        if (mainprog_ptr->have_text & TEXT_EMAIL) {            text[num_text].compression = PNG_TEXT_COMPRESSION_NONE;            text[num_text].key = "E
-	Copyright (C) 2004-2019, 2021 Bootstrap Authors
-	Copyright (c) 2016 John Cunningham Bowler * * Last changed in libpng 1.6.24 [August 4, 2016]
-	Copyright (c) 2022 Cosmin Truta
-	Copyright (c) 2013 John Cunningham Bowler * * Last changed in libpng 1.6.0 [February 14, 2013]
-	Copyright (c) 1995-2022 The PNG Reference Library Authors.
-	Copyright (C) year  name of author
-	Copyright 2017-2018 Glenn Randers-Pehrson
-	copyright(NULL)); * * Also, the PNG logo (in PNG format, of course) is supplied in the * files "pngbar.png" and "pngbar.jpg (88x31) and "pngnow.png" (98x31).
-	Copyright (c) 1998-2002,2004,2006-2013,2018 Glenn Randers-Pehrson
-	Copyright (c) 2014-2017 John Cunningham Bowler
-	Copyright (c) 2016 Glenn Randers-Pehrson
-	Copyright (C) 2004-2021 Free Software Foundation, Inc.
-	Copyright (c) 1998-2007,2017 Greg Roelofs.  All rights reserved
-	(C)     AC_LINK_IFELSE(     AC_LANG_POP])  if test yes != "$lt_cv_cc_needs_belf"; then    # this is probably gcc 2.8.0, egcs 1.0 or newer; no need for -belf    CFLAGS=$SAVE_CFLAGS  fi  ;;*-*so
-	Copyright (c) 1996-1997 Andreas Dilger, are derived from libpng-0.88,
-	Copyright (c) 2018-2022 Cosmin Truta.
-	COPYRIGHT: Written by John Cunningham Bowler, 2011. * To the extent possible under law, the author has waived all copyright and * related or neighboring rights to this work.  This work is published 
-	Copyright (C) 1994 X Consortium
-	Copyright (C) 1996-2001, 2003-2019, 2021-2022 Free Software#   Foundation, Inc.#   Written by Gordon Matzigkeit, 1996
-	copyright of the authors, see the COPYRIGHT define above.  The
-	copyright(NULL));   /* Show the version of libpng used in building the library */   fprintf(STDERR, " library (%lu):%s",       (unsigned long)png_access_version_number(),       png_get_header_vers
-	Copyright (C) 2014 Free Software Foundation, Inc.
-	Copyright (c) 1998-2002,2004,2006-2018 Glenn Randers-Pehrson" \      PNG_STRING_NEWLINE \
-	Copyright (C) 1997-2021 Free Software Foundation, Inc.
-	Copyright (C) 2006-2021 Free Software Foundation, Inc.
-	Copyright 2015 Glenn Randers-Pehrson
-	Copyright (c) 2011-2013 John Cunningham Bowler
-	Copyright /#   4. Immediately followed by any lines between the previous matches,#      except lines preceding the intervening completely blank line.# For example, see the header comments of this f
-	Copyright (c) 2017 Glenn Randers-Pehrson
-	Copyright 2000, Willem van Schaik.
-	Copyright (c) Willem van Schaik, 1999, 2011, 2012Two images (ftbbn0g01.png and ftbbn0g02.png) are by Glenn Randers-Pehrson, 2012
-	Copyright (c) 2018-2022 Cosmin Truta" PNG_STRING_NEWLINE \
-	Copyright (c) 2015,2016 John Cunningham Bowler
-	Copyright (C) 2004, 2011-2019, 2021-2022 Free Software Foundation,#   Inc.#   Written by Scott James Remnant, 2004
-	Copyright (C) 2004-2005, 2007-2008, 2011-2019, 2021-2022 Free Software# Foundation, Inc.# Written by Gary V. Vaughan, 2004
-	Copyright (c) 1998-2015 Greg Roelofs.  All rights reserved
-	Copyright (C) 1996-2021 Free Software Foundation, Inc.
-	Copyright (c) 2014, 2017 Glenn Randers-Pehrson
-	Copyright (C) 2010-2019, 2021 Bootstrap Authors
-	Copyright (c) 1998-2002,2004,2006-2013 Glenn Randers-Pehrson
-	Copyright (c) 1996-1997 Andreas Dilger.
-	COPYRIGHT: Written by John Cunningham Bowler, 2015. * Revised by Glenn Randers-Pehrson, 2017, to add buffer-size check. * To the extent possible under law, the authors have waived all copyright and
-	Copyright (c) 1998-2007 Greg Roelofs.  All rights reserved
-	copyright(png_const_structrp png_ptr){   PNG_UNUSED(png_ptr)  /* Silence compiler warning about unused png_ptr */
-	copyright (C) 1999-2019 by Willem van Schaik <willem at schaik dot com>
-	COPYRIGHT: Written by John Cunningham Bowler, 2014. * To the extent possible under law, the author has waived all copyright and * related or neighboring rights to this work.  This work is published 
-	Copyright 2015 The Chromium Authors. All rights reserved
-	COPYRIGHT   return PNG_STRING_COPYRIGHT#else   return PNG_STRING_NEWLINE \      "libpng version 1.6.38" PNG_STRING_NEWLINE \
-	Copyright (c) 1998-2002,2006-2016 Glenn Randers-Pehrson
-	Copyright (c) 2017-2018 Arm Holdings. All rights reserved
-	Copyright 1998-2007, Glenn Randers-Pehrson */
-	COPYRIGHT: Written by John Cunningham Bowler, 2013. * To the extent possible under law, the author has waived all copyright and * related or neighboring rights to this work.  This work is published 
-	Copyright (c) 2015,2017 Glenn Randers-Pehrson
-	Copyright (c) 2011-2014 Glenn Randers-Pehrson
-	Copyright (c) 1996-1997 Andreas Dilger" PNG_STRING_NEWLINE \
-	Copyright (c) 2007, 2010-2013 Glenn Randers-Pehrson
-	Copyright (c) 1998-2018 Glenn Randers-Pehrson
-	copyright = p;                wpng_info.have_text |= TEXT_COPY;                if ((result = wpng_isvalid_latin1((uch *)p, len)) >= 0) {                    fprintf(stderr, "    " PROGNAME " warning
-	Copyright (c) 2014,2016 Glenn Randers-Pehrson
-	Copyright (c) 2018-2022 Cosmin Truta
-	Copyright (C) 2001-2021 Free Software Foundation, Inc.
-	Copyright (c) 1998-2002,2004,2006-2014,2016 Glenn Randers-Pehrson
-	Copyright (c) 2015 John Cunningham Bowler
-	Copyright (C) 1996-2019, 2021-2022 Free Software Foundation, Inc.
-	COPYRIGHT: Written by John Cunningham Bowler, 2011, 2017. * To the extent possible under law, the author has waived all copyright and * related or neighboring rights to this work.  This work is publ
-	Copyright (c) 2019-2022 Cosmin Truta.
-	Copyright 2000,2017 Willem van Schaik.
-	Copyright (C) 2004-2005, 2007, 2009, 2011-2019, 2021-2022 Free#   Software Foundation, Inc.#   Written by Scott James Remnant, 2004.
-	Copyright (c) 1998-2002,2004,2006-2018 Glenn Randers-Pehrson
-	Copyright (C) 1989, 1991 Free Software Foundation, Inc.
-	Copyright (c) 1998-2008, 2017 Greg Roelofs.  All rights reserved
-	Copyright (C) 2002-2021 Free Software Foundation, Inc.
-	Copyright (C) 2009-2021 Free Software Foundation, Inc.
-	Copyright (C) 2011 Free Software Foundation, Inc.This config.lt script is free software; the Free Software Foundationgives unlimited permision to copy, distribute and modify it."
-	Copyright (c) 2000-2002, 2004, 2006-2018 Glenn Randers-Pehrson.
-	COPYRIGHT: Written by John Cunningham Bowler, 2013.# To the extent possible under law, the author has waived all copyright and# related or neighboring rights to this work.  This work is published fr
-	copyright' * symbol 0xA9U (\251) in ISO-Latin-1 encoding and 0xC20xA9 (\302\251) in UTF-8.
-	Copyright (c) 2016-2017 Glenn Randers-Pehrson
-	Copyright (c) 1998-2002,2004,2006-2016,2018 Glenn Randers-Pehrson
-	COPYRIGHT: Written by John Cunningham Bowler, 2015. * To the extent possible under law, the author has waived all copyright and * related or neighboring rights to this work.  This work is published 
-	Copyright (C) 2003-2021 Free Software Foundation, Inc.
-	Copyright (c) 2009, 2010-2013 Glenn Randers-Pehrson
-	Copyright (c) 2020 Cosmin Truta
-	Copyright (C) 1999-2021 Free Software Foundation, Inc.
-	Copyright (c) 1995-1996 Guy Eric Schalnat, Group 42, Inc. * * The software is supplied "as is", without warranty of any kind, * express or implied, including, without limitation, the warranties * 
-	Copyright (c) 1998-2002,2004,2006-2017 Glenn Randers-Pehrson
-	Copyright (c) 2013 John Cunningham Bowler
-	Copyright (c) 1995-1996 Guy Eric Schalnat, Group 42, Inc.
-	Copyright (C) 2004-2005, 2007-2009, 2011-2019, 2021-2022 Free#   Software Foundation, Inc.#   Written by Gary V. Vaughan, 2004
-	Copyright (c) 2014 Glenn Randers-Pehrson
-	Copyright (c) 2000-2002, 2004, 2006-2018 Glenn Randers-Pehrson, are
-	Copyright (c) 2021 Cosmin Truta
-
+	Copyright (c) Morgan McGuire and Williams College, 2006 All rights reserved
+	Copyright {yyyy
+	Copyright © 2016 Nicolas Camenisch. All rights reserved
+zlib 1.3.1 github:madler/zlib:v1.3.1: http://www.zlib.net/
+	(C) 1995-2024 Jean-loup Gailly
+	(C) 1995-2024 Jean-loup Gailly and Mark Adler
+	(c) 2004 by Henrik Ravn
+	Copyright (c) 1990-2000 Info-ZIP. All rights reserved
+	Copyright (C) 1995-2003 by Jean-loup Gailly.
+	Copyright (C) 1995-2003 Jean-loup Gailly and Mark Adler.
+	Copyright (C) 1995-2003 Jean-loup Gailly.
+	Copyright (C) 1995-2017 Jean-Loup Gailly, Mark Adler. OS/400 version by P. Monnerat.
+	Copyright (C) 1995-2024 Jean-loup Gailly
+	Copyright (C) 1995-2024 Jean-loup Gailly and Mark Adler
+	Copyright (C) 1995-2024 Jean-loup Gailly, Mark Adler
+	Copyright (C) 1995-2024 Mark Adler
+	Copyright (c) 199799 Borland Corp.
+	Copyright (c) 199799 Borland Corporation
+	Copyright (C) 1998 by Bob Dellaca.
+	Copyright (C) 1998-2000 by Jacques Nomssi Nzali.
+	Copyright (C) 1998-2005 Gilles Vollant
+	Copyright (C) 1998-2010 Gilles Vollant (minizip)
+	Copyright (C) 1998-2010 Gilles Vollant (minizip) ( http://www.winimage.com/zLibDll/minizip.html )
+	Copyright (C) 1998-2010 Gilles Vollant, Even Rouault, Mathias Svensson
+	Copyright (C) 2002-2004 Dmitriy Anisimkov
+	Copyright (C) 2002-2013, 2016, 2019 Mark Adler, all rights reserved
+	Copyright (C) 2003 by Cosmin Truta.
+	Copyright (C) 2003 Cosmin Truta.
+	Copyright (C) 2007-2008 Even Rouault
+	Copyright (C) 2009-2010 Mathias Svensson ( http://result42.com )
+	Copyright (c) Henrik Ravn 2004
+	Copyright 1995-2024 Jean-loup Gailly and Mark Adler
+	Copyright 1995-2024 Mark Adler
+	Copyright 1998-2004 Gilles Vollant
+	Copyright Henrik Ravn 2004
+	© Copyright Henrik Ravn 2004
+zstd 1.5.5 redhat:zstd/1.5.5-1.el9/s390x: https://facebook.github.io/zstd/
+	Copyright (C) 1989, 1991 Free Software Foundation, Inc.,
+	Copyright (c) Meta Platforms, Inc. and affiliates. All rights reserved
 
 Licenses: 
 
 Apache License 2.0
-(firebase-ios-sdk 10.0.0, FlatBuffers 2.0.4, google/google-toolbox-for-mac 2.3.2, GoogleDataTransport 9.4.1, GoogleUtilities 7.13.0, gtm-session-fetcher 3.3.2, Open Computer Vision Library (OpenCV) 4.5.5, OpenSSL 3.2.1, PromisesObjC 2.4.0, SwiftOCR 1.0)
+(firebase 10.11.0, firebase-ios-sdk 13.0.0, FlatBuffers v22.11.22, google/google-toolbox-for-mac v2.3.1, google/promises 2.4.1, GoogleDataTransport 10.1.1, GoogleUtilities 8.1.4, gtm-session-fetcher 5.3.1, libwebp v0.7.3, OpenSSL 3.6.2, OpenSSL 3.6.5, SwiftOCR 1.0)
 
 Apache License
 Version 2.0, January 2004
@@ -1219,7 +694,7 @@ third-party archives.
 ---
 
 BSD 2-clause "Simplified" License
-(leptonica 1.83.0)
+(Reachability 3.7.7)
 
 BSD Two Clause License
 ======================
@@ -1247,8 +722,73 @@ DAMAGE.
 
 ---
 
+BSD 2-clause "Simplified" License
+(leptonica v1.74.3)
+
+/*====================================================================*
+ -  Copyright (C) 2001-2016 Leptonica.  All rights reserved.
+ -
+ - 
+
+Redistribution and use in source and binary forms, with or without
+ -  modification, are permitted provided that the following conditions
+ -  are met:
+ -  1. Redistributions of source code must retain the above copyright
+ -     notice, this list of conditions and the following disclaimer.
+ -  2. Redistributions in binary form must reproduce the above
+ -     copyright notice, this list of conditions and the following
+ -     disclaimer in the documentation and/or other materials
+ -     provided with the distribution.
+ -
+ -  THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+ -  ``AS IS'' AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+ -  LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
+ -  A PARTICULAR PURPOSE ARE DISCLAIMED.  IN NO EVENT SHALL ANY
+ -  CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL,
+ -  EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO,
+ -  PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR
+ -  PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY
+ -  OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING
+ -  NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
+ -  SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE
+
+---
+
 BSD 3-clause "New" or "Revised" License
-(google-re2 1.1.20240501, libjpeg-turbo 2.1.5, libwebp 1.3.2, libzip 1.9.0, Protobuf 3.26.0, zstd 1.5.4)
+(Protobuf 3.17.0)
+
+Copyright 2008 Google Inc.  All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are
+met:
+
+    * Redistributions of source code must retain the above copyright
+notice, this list of conditions and the following disclaimer.
+    * Redistributions in binary form must reproduce the above
+copyright notice, this list of conditions and the following disclaimer
+in the documentation and/or other materials provided with the
+distribution.
+    * Neither the name of Google Inc. nor the names of its
+contributors may be used to endorse or promote products derived from
+this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+"AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
+A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
+OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
+LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE
+
+---
+
+BSD 3-clause "New" or "Revised" License
+(google-re2 20251105, libjpeg-turbo 2.1.5, zstd 1.5.5)
 
 Copyright (c) <YEAR>, <OWNER>
 All rights reserved.
@@ -1278,6 +818,36 @@ OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
 THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING
 NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN
 IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+---
+
+BSD 3-clause "New" or "Revised" License
+(libzip 1.3.0)
+
+Redistribution and use in source and binary forms, with or without
+    modification, are permitted provided that the following conditions
+    are met:
+    1. Redistributions of source code must retain the above copyright
+       notice, this list of conditions and the following disclaimer.
+    2. Redistributions in binary form must reproduce the above copyright
+       notice, this list of conditions and the following disclaimer in
+       the documentation and/or other materials provided with the
+       distribution.
+    3. The names of the authors may not be used to endorse or promote
+       products derived from this software without specific prior
+       written permission.
+
+    THIS SOFTWARE IS PROVIDED BY THE AUTHORS ``AS IS'' AND ANY EXPRESS
+    OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED
+    WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE
+    ARE DISCLAIMED.  IN NO EVENT SHALL THE AUTHORS BE LIABLE FOR ANY
+    DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
+    DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE
+    GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS
+    INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER
+    IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR
+    OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN
+    IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE
 
 ---
 
@@ -1320,8 +890,8 @@ DAMAGE.
 
 ---
 
-GNU General Public License v2.0 or later
-(zstd 1.5.4)
+GNU General Public License v2.0 only
+(zstd 1.5.5)
 
 The GNU General Public License (GPL)
 ====================================
@@ -1331,7 +901,9 @@ Version 2, June 1991
 --------------------
 
 Copyright (C) 1989, 1991 Free Software Foundation, Inc.
-59 Temple Place, Suite 330, Boston, MA 02111-1307 USAEveryone is permitted to copy and distribute verbatim copies
+59 Temple Place, Suite 330, Boston, MA 02111-1307 USA
+
+Everyone is permitted to copy and distribute verbatim copies
 of this license document, but changing it is not allowed.
 
 Preamble
@@ -1383,278 +955,211 @@ follow.
 
 TERMS AND CONDITIONS FOR COPYING, DISTRIBUTION AND MODIFICATION
 
-  1.  This License applies to any program or other work which contains a notice
-    placed by the copyright holder saying it may be distributed under the terms
-    of this General Public License. The "Program", below, refers to any such
-    program or work, and a "work based on the Program" means either the Program
-    or any derivative work under copyright law: that is to say, a work containing
-    the Program or a portion of it, either verbatim or with modifications and/or
-    translated into another language. (Hereinafter, translation is included
-    without limitation in the term "modification".) Each licensee is addressed as
-    "you".
+0. This License applies to any program or other work which contains a notice
+placed by the copyright holder saying it may be distributed under the terms of
+this General Public License. The "Program", below, refers to any such program or
+work, and a "work based on the Program" means either the Program or any
+derivative work under copyright law: that is to say, a work containing the
+Program or a portion of it, either verbatim or with modifications and/or
+translated into another language. (Hereinafter, translation is included without
+limitation in the term "modification".) Each licensee is addressed as "you".
 
-    Activities other than copying, distribution and modification are not covered
-    by this License; they are outside its scope. The act of running the Program
-    is not restricted, and the output from the Program is covered only if its
-    contents constitute a work based on the Program (independent of having been
-    made by running the Program). Whether that is true depends on what the
-    Program does.
+Activities other than copying, distribution and modification are not covered by
+this License; they are outside its scope. The act of running the Program is not
+restricted, and the output from the Program is covered only if its contents
+constitute a work based on the Program (independent of having been made by
+running the Program). Whether that is true depends on what the Program does.
 
-  2. You may copy and distribute verbatim copies of the Program's source code as
-    you receive it, in any medium, provided that you conspicuously and
-    appropriately publish on each copy an appropriate copyright notice and
-    disclaimer of warranty; keep intact all the notices that refer to this
-    License and to the absence of any warranty; and give any other recipients of
-    the Program a copy of this License along with the Program.
+1. You may copy and distribute verbatim copies of the Program's source code as
+you receive it, in any medium, provided that you conspicuously and appropriately
+publish on each copy an appropriate copyright notice and disclaimer of warranty;
+keep intact all the notices that refer to this License and to the absence of any
+warranty; and give any other recipients of the Program a copy of this License
+along with the Program.
 
-    You may charge a fee for the physical act of transferring a copy, and you may
-    at your option offer warranty protection in exchange for a fee.
+You may charge a fee for the physical act of transferring a copy, and you may at
+your option offer warranty protection in exchange for a fee.
 
-  3. You may modify your copy or copies of the Program or any portion of it, thus
-    forming a work based on the Program, and copy and distribute such
-    modifications or work under the terms of Section 1 above, provided that you
-    also meet all of these conditions:
+2. You may modify your copy or copies of the Program or any portion of it, thus
+forming a work based on the Program, and copy and distribute such modifications
+or work under the terms of Section 1 above, provided that you also meet all of
+these conditions:
 
-      a. You must cause the modified files to carry prominent notices stating
-        that you changed the files and the date of any change.
+      a) You must cause the modified files to carry prominent notices stating
+      that you changed the files and the date of any change.
 
-      b. You must cause any work that you distribute or publish, that in whole or
-        in part contains or is derived from the Program or any part thereof, to
-        be licensed as a whole at no charge to all third parties under the terms
-        of this License.
+      b) You must cause any work that you distribute or publish, that in whole or
+      in part contains or is derived from the Program or any part thereof, to be
+      licensed as a whole at no charge to all third parties under the terms of
+      this License.
 
-      c. If the modified program normally reads commands interactively when run,
-        you must cause it, when started running for such interactive use in the
-        most ordinary way, to print or display an announcement including an
-        appropriate copyright notice and a notice that there is no warranty (or
-        else, saying that you provide a warranty) and that users may redistribute
-        the program under these conditions, and telling the user how to view a
-        copy of this License. (Exception: if the Program itself is interactive
-        but does not normally print such an announcement, your work based on the
-        Program is not required to print an announcement.)
+      c) If the modified program normally reads commands interactively when run,
+      you must cause it, when started running for such interactive use in the
+      most ordinary way, to print or display an announcement including an
+      appropriate copyright notice and a notice that there is no warranty (or
+      else, saying that you provide a warranty) and that users may redistribute
+      the program under these conditions, and telling the user how to view a copy
+      of this License. (Exception: if the Program itself is interactive but does
+      not normally print such an announcement, your work based on the Program is
+      not required to print an announcement.)
 
-    These requirements apply to the modified work as a whole. If identifiable
-    sections of that work are not derived from the Program, and can be reasonably
-    considered independent and separate works in themselves, then this License,
-    and its terms, do not apply to those sections when you distribute them as
-    separate works. But when you distribute the same sections as part of a whole
-    which is a work based on the Program, the distribution of the whole must be
-    on the terms of this License, whose permissions for other licensees extend to
-    the entire whole, and thus to each and every part regardless of who wrote it.
+These requirements apply to the modified work as a whole. If identifiable
+sections of that work are not derived from the Program, and can be reasonably
+considered independent and separate works in themselves, then this License, and
+its terms, do not apply to those sections when you distribute them as separate
+works. But when you distribute the same sections as part of a whole which is a
+work based on the Program, the distribution of the whole must be on the terms of
+this License, whose permissions for other licensees extend to the entire whole,
+and thus to each and every part regardless of who wrote it.
 
-    Thus, it is not the intent of this section to claim rights or contest your
-    rights to work written entirely by you; rather, the intent is to exercise the
-    right to control the distribution of derivative or collective works based on
-    the Program.
+Thus, it is not the intent of this section to claim rights or contest your rights
+to work written entirely by you; rather, the intent is to exercise the right to
+control the distribution of derivative or collective works based on the Program.
 
-    In addition, mere aggregation of another work not based on the Program with
-    the Program (or with a work based on the Program) on a volume of a storage or
-    distribution medium does not bring the other work under the scope of this
-    License.
+In addition, mere aggregation of another work not based on the Program with the
+Program (or with a work based on the Program) on a volume of a storage or
+distribution medium does not bring the other work under the scope of this
+License.
 
-  4. You may copy and distribute the Program (or a work based on it, under
-    Section 2) in object code or executable form under the terms of Sections 1
-    and 2 above provided that you also do one of the following:
+3. You may copy and distribute the Program (or a work based on it, under Section
+2) in object code or executable form under the terms of Sections 1 and 2 above
+provided that you also do one of the following:
 
-      a. Accompany it with the complete corresponding machine-readable source
-        code, which must be distributed under the terms of Sections 1 and 2 above
-        on a medium customarily used for software interchange; or,
+      a) Accompany it with the complete corresponding machine-readable source
+      code, which must be distributed under the terms of Sections 1 and 2 above
+      on a medium customarily used for software interchange; or,
 
-      b. Accompany it with a written offer, valid for at least three years, to
-        give any third party, for a charge no more than your cost of physically
-        performing source distribution, a complete machine-readable copy of the
-        corresponding source code, to be distributed under the terms of Sections
-        1 and 2 above on a medium customarily used for software interchange; or,
+      b) Accompany it with a written offer, valid for at least three years, to
+      give any third party, for a charge no more than your cost of physically
+      performing source distribution, a complete machine-readable copy of the
+      corresponding source code, to be distributed under the terms of Sections 1
+      and 2 above on a medium customarily used for software interchange; or,
 
-      c. Accompany it with the information you received as to the offer to
-        distribute corresponding source code. (This alternative is allowed only
-        for noncommercial distribution and only if you received the program in
-        object code or executable form with such an offer, in accord with
-        Subsection b above.)
+      c) Accompany it with the information you received as to the offer to
+      distribute corresponding source code. (This alternative is allowed only for
+      noncommercial distribution
 
-    The source code for a work means the preferred form of the work for making
-    modifications to it. For an executable work, complete source code means all
-    the source code for all modules it contains, plus any associated interface
-    definition files, plus the scripts used to control compilation and
-    installation of the executable. However, as a special exception, the source
-    code distributed need not include anything that is normally distributed (in
-    either source or binary form) with the major components (compiler, kernel,
-    and so on) of the operating system on which the executable runs, unless that
-    component itself accompanies the executable.
+and only if you received the program in object code or executable form with such
+an offer, in accord with Subsection b above.)
 
-    If distribution of executable or object code is made by offering access to
-    copy from a designated place, then offering equivalent access to copy the
-    source code from the same place counts as distribution of the source code,
-    even though third parties are not compelled to copy the source along with the
-    object code.
+The source code for a work means the preferred form of the work for making
+modifications to it. For an executable work, complete source code means all the
+source code for all modules it contains, plus any associated interface definition
+files, plus the scripts used to control compilation and installation of the
+executable. However, as a special exception, the source code distributed need not
+include anything that is normally distributed (in either source or binary form)
+with the major components (compiler, kernel, and so on) of the operating system
+on which the executable runs, unless that component itself accompanies the
+executable.
 
-  5. You may not copy, modify, sublicense, or distribute the Program except as
-    expressly provided under this License. Any attempt otherwise to copy, modify,
-    sublicense or distribute the Program is void, and will automatically
-    terminate your rights under this License. However, parties who have received
-    copies, or rights, from you under this License will not have their licenses
-    terminated so long as such parties remain in full compliance.
+If distribution of executable or object code is made by offering access to copy
+from a designated place, then offering equivalent access to copy the source code
+from the same place counts as distribution of the source code, even though third
+parties are not compelled to copy the source along with the object code.
 
-  6. You are not required to accept this License, since you have not signed it.
-    However, nothing else grants you permission to modify or distribute the
-    Program or its derivative works. These actions are prohibited by law if you
-    do not accept this License. Therefore, by modifying or distributing the
-    Program (or any work based on the Program), you indicate your acceptance of
-    this License to do so, and all its terms and conditions for copying,
-    distributing or modifying the Program or works based on it.
+4. You may not copy, modify, sublicense, or distribute the Program except as
+expressly provided under this License. Any attempt otherwise to copy, modify,
+sublicense or distribute the Program is void, and will automatically terminate
+your rights under this License. However, parties who have received copies, or
+rights, from you under this License will not have their licenses terminated so
+long as such parties remain in full compliance.
 
-  7. Each time you redistribute the Program (or any work based on the Program),
-    the recipient automatically receives a license from the original licensor to
-    copy, distribute or modify the Program subject to these terms and conditions.
-    You may not impose any further restrictions on the recipients' exercise of
-    the rights granted herein. You are not responsible for enforcing compliance
-    by third parties to this License.
+5. You are not required to accept this License, since you have not signed it.
+However, nothing else grants you permission to modify or distribute the Program
+or its derivative works. These actions are prohibited by law if you do not accept
+this License. Therefore, by modifying or distributing the Program (or any work
+based on the Program), you indicate your acceptance of this License to do so, and
+all its terms and conditions for copying, distributing or modifying the Program
+or works based on it.
 
-  8. If, as a consequence of a court judgment or allegation of patent
-    infringement or for any other reason (not limited to patent issues),
-    conditions are imposed on you (whether by court order, agreement or
-    otherwise) that contradict the conditions of this License, they do not excuse
-    you from the conditions of this License. If you cannot distribute so as to
-    satisfy simultaneously your obligations under this License and any other
-    pertinent obligations, then as a consequence you may not distribute the
-    Program at all. For example, if a patent license would not permit
-    royalty-free redistribution of the Program by all those who receive copies
-    directly or indirectly through you, then the only way you could satisfy both
-    it and this License would be to refrain entirely from distribution of the
-    Program.
+6. Each time you redistribute the Program (or any work based on the Program), the
+recipient automatically receives a license from the original licensor to copy,
+distribute or modify the Program subject to these terms and conditions. You may
+not impose any further restrictions on the recipients' exercise of the rights
+granted herein. You are not responsible for enforcing compliance by third parties
+to this License.
 
-    If any portion of this section is held invalid or unenforceable under any
-    particular circumstance, the balance of the section is intended to apply and
-    the section as a whole is intended to apply in other circumstances.
+7. If, as a consequence of a court judgment or allegation of patent infringement
+or for any other reason (not limited to patent issues), conditions are imposed on
+you (whether by court order, agreement or otherwise) that contradict the
+conditions of this License, they do not excuse you from the conditions of this
+License. If you cannot distribute so as to satisfy simultaneously your
+obligations under this License and any other pertinent obligations, then as a
+consequence you may not distribute the Program at all. For example, if a patent
+license would not permit royalty-free redistribution of the Program by all those
+who receive copies directly or indirectly through you, then the only way you
+could satisfy both it and this License would be to refrain entirely from
+distribution of the Program.
 
-    It is not the purpose of this section to induce you to infringe any patents
-    or other property right claims or to contest validity of any such claims;
-    this section has the sole purpose of protecting the integrity of the free
-    software distribution system, which is implemented by public license
-    practices. Many people have made generous contributions to the wide range of
-    software distributed through that system in reliance on consistent
-    application of that system; it is up to the author/donor to decide if he or
-    she is willing to distribute software through any other system and a licensee
-    cannot impose that choice.
+If any portion of this section is held invalid or unenforceable under any
+particular circumstance, the balance of the section is intended to apply and the
+section as a whole is intended to apply in other circumstances.
 
-    This section is intended to make thoroughly clear what is believed to be a
-    consequence of the rest of this License.
+It is not the purpose of this section to induce you to infringe any patents or
+other property right claims or to contest validity of any such claims; this
+section has the sole purpose of protecting the integrity of the free software
+distribution system, which is implemented by public license practices. Many
+people have made generous contributions to the wide range of software distributed
+through that system in reliance on consistent application of that system; it is
+up to the author/donor to decide if he or she is willing to distribute software
+through any other system and a licensee cannot impose that choice.
 
-  9. If the distribution and/or use of the Program is restricted in certain
-    countries either by patents or by copyrighted interfaces, the original
-    copyright holder who places the Program under this License may add an
-    explicit geographical distribution limitation excluding those countries, so
-    that distribution is permitted only in or among countries not thus excluded.
-    In such case, this License incorporates the limitation as if written in the
-    body of this License.
+This section is intended to make thoroughly clear what is believed to be a
+consequence of the rest of this License.
 
-  10. The Free Software Foundation may publish revised and/or new versions of the
-    General Public License from time to time. Such new versions will be similar
-    in spirit to the present version, but may differ in detail to address new
-    problems or concerns.
+8. If the distribution and/or use of the Program is restricted in certain
+countries either by patents or by copyrighted interfaces, the original copyright
+holder who places the Program under this License may add an explicit geographical
+distribution limitation excluding those countries, so that distribution is
+permitted only in or among countries not thus excluded. In such case, this
+License incorporates the limitation as if written in the body of this License.
 
-    Each version is given a distinguishing version number. If the Program
-    specifies a version number of this License which applies to it and "any later
-    version", you have the option of following the terms and conditions either of
-    that version or of any later version published by the Free Software
-    Foundation. If the Program does not specify a version number of this License,
-    you may choose any version ever published by the Free Software Foundation.
+9. The Free Software Foundation may publish revised and/or new versions of the
+General Public License from time to time. Such new versions will be similar in
+spirit to the present version, but may differ in detail to address new problems
+or concerns.
 
-  11. If you wish to incorporate parts of the Program into other free programs
-    whose distribution conditions are different, write to the author to ask for
-    permission. For software which is copyrighted by the Free Software
-    Foundation, write to the Free Software Foundation; we sometimes make
-    exceptions for this. Our decision will be guided by the two goals of
-    preserving the free status of all derivatives of our free software and of
-    promoting the sharing and reuse of software generally.
+Each version is given a distinguishing version number. If the Program specifies a
+version number of this License which applies to it and "any later version", you
+have the option of following the terms and conditions either of that version or
+of any later version published by the Free Software Foundation. If the Program
+does not specify a version number of this License, you may choose any version
+ever published by the Free Software Foundation.
 
-    NO WARRANTY
+10. If you wish to incorporate parts of the Program into other free programs
+whose distribution conditions are different, write to the author to ask for
+permission. For software which is copyrighted by the Free Software Foundation,
+write to the Free Software Foundation; we sometimes make exceptions for this. Our
+decision will be guided by the two goals of preserving the free status of all
+derivatives of our free software and of promoting the sharing and reuse of
+software generally.
 
-  12. BECAUSE THE PROGRAM IS LICENSED FREE OF CHARGE, THERE IS NO WARRANTY FOR
-    THE PROGRAM, TO THE EXTENT PERMITTED BY APPLICABLE LAW. EXCEPT WHEN OTHERWISE
-    STATED IN WRITING THE COPYRIGHT HOLDERS AND/OR OTHER PARTIES PROVIDE THE
-    PROGRAM "AS IS" WITHOUT WARRANTY OF ANY KIND, EITHER EXPRESSED OR IMPLIED,
-    INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND
-    FITNESS FOR A PARTICULAR PURPOSE. THE ENTIRE RISK AS TO THE QUALITY AND
-    PERFORMANCE OF THE PROGRAM IS WITH YOU. SHOULD THE PROGRAM PROVE DEFECTIVE,
-    YOU ASSUME THE COST OF ALL NECESSARY SERVICING, REPAIR OR CORRECTION.
+NO WARRANTY
 
-  13. IN NO EVENT UNLESS REQUIRED BY APPLICABLE LAW OR AGREED TO IN WRITING WILL
-    ANY COPYRIGHT HOLDER, OR ANY OTHER PARTY WHO MAY MODIFY AND/OR REDISTRIBUTE
-    THE PROGRAM AS PERMITTED ABOVE, BE LIABLE TO YOU FOR DAMAGES, INCLUDING ANY
-    GENERAL, SPECIAL, INCIDENTAL OR CONSEQUENTIAL DAMAGES ARISING OUT OF THE USE
-    OR INABILITY TO USE THE PROGRAM (INCLUDING BUT NOT LIMITED TO LOSS OF DATA OR
-    DATA BEING RENDERED INACCURATE OR LOSSES SUSTAINED BY YOU OR THIRD PARTIES OR
-    A FAILURE OF THE PROGRAM TO OPERATE WITH ANY OTHER PROGRAMS), EVEN IF SUCH
-    HOLDER OR OTHER PARTY HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
+11. BECAUSE THE PROGRAM IS LICENSED FREE OF CHARGE, THERE IS NO WARRANTY FOR THE
+PROGRAM, TO THE EXTENT PERMITTED BY APPLICABLE LAW. EXCEPT WHEN OTHERWISE STATED
+IN WRITING THE COPYRIGHT HOLDERS AND/OR OTHER PARTIES PROVIDE THE PROGRAM "AS IS"
+WITHOUT WARRANTY OF ANY KIND, EITHER EXPRESSED OR IMPLIED, INCLUDING, BUT NOT
+LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A
+PARTICULAR PURPOSE. THE ENTIRE RISK AS TO THE QUALITY AND PERFORMANCE OF THE
+PROGRAM IS WITH YOU. SHOULD THE PROGRAM PROVE DEFECTIVE, YOU ASSUME THE COST OF
+ALL NECESSARY SERVICING, REPAIR OR CORRECTION.
 
-    END OF TERMS AND CONDITIONS
+12. IN NO EVENT UNLESS REQUIRED BY APPLICABLE LAW OR AGREED TO IN WRITING WILL
+ANY COPYRIGHT HOLDER, OR ANY OTHER PARTY WHO MAY MODIFY AND/OR REDISTRIBUTE THE
+PROGRAM AS PERMITTED ABOVE, BE LIABLE TO YOU FOR DAMAGES, INCLUDING ANY GENERAL,
+SPECIAL, INCIDENTAL OR CONSEQUENTIAL DAMAGES ARISING OUT OF THE USE OR INABILITY
+TO USE THE PROGRAM (INCLUDING BUT NOT LIMITED TO LOSS OF DATA OR DATA BEING
+RENDERED INACCURATE OR LOSSES SUSTAINED BY YOU OR THIRD PARTIES OR A FAILURE OF
+THE PROGRAM TO OPERATE WITH ANY OTHER PROGRAMS), EVEN IF SUCH HOLDER OR OTHER
+PARTY HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
 
-How to Apply These Terms to Your New Programs
-
-If you develop a new program, and you want it to be of the greatest possible use
-to the public, the best way to achieve this is to make it free software which
-everyone can redistribute and change under these terms.
-
-To do so, attach the following notices to the program. It is safest to attach
-them to the start of each source file to most effectively convey the exclusion of
-warranty; and each file should have at least the "copyright" line and a pointer
-to where the full notice is found.
-
-one line to give the program's name and a brief idea of what it does.Copyright (C)
-
-This program is free software; you can redistribute it and/or
-modify it under the terms of the GNU General Public License
-as published by the Free Software Foundation; either version 2
-of the License, or (at your option) any later version.
-
-This program is distributed in the hope that it will be useful,
-but WITHOUT ANY WARRANTY; without even the implied warranty of
-MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
-GNU General Public License for more details.
-
-You should have received a copy of the GNU General Public License
-along with this program; if not, write to the Free Software
-Foundation, Inc., 59 Temple Place, Suite 330, Boston, MA 02111-1307 USA
-
-Also add information on how to contact you by electronic and paper mail.
-
-If the program is interactive, make it output a short notice like this when it
-starts in an interactive mode:
-
-Gnomovision version 69, Copyright (C) year name of author
-Gnomovision comes with ABSOLUTELY NO WARRANTY; for details
-type `show w'. This is free software, and you are welcome
-to redistribute it under certain conditions; type `show c'
-for details.
-
-The hypothetical commands `show w' and `show c' should show the appropriate parts
-of the General Public License. Of course, the commands you use may be called
-something other than `show w' and `show c'; they could even be mouse-clicks or
-menu items--whatever suits your program.
-
-You should also get your employer (if you work as a programmer) or your school,
-if any, to sign a "copyright disclaimer" for the program, if necessary. Here is a
-sample; alter the names:
-
-Yoyodyne, Inc., hereby disclaims all copyright
-interest in the program `Gnomovision'
-(which makes passes at compilers) written
-by James Hacker.
-
-signature of Ty Coon, 1 April 1989
-Ty Coon, President of Vice
-
-This General Public License does not permit incorporating your program into
-proprietary programs. If your program is a subroutine library, you may consider
-it more useful to permit linking proprietary applications with the library. If
-this is what you want to do, use the GNU Library General Public License instead
-of this License.
+END OF TERMS AND CONDITIONS
 
 ---
 
 ICU License
-(ICU for C/C++ (ICU4C) 73.2)
+(ICU for C/C++ (ICU4C) 78.3)
 
 ICU License - ICU 1.8.1 and later
 =================================
@@ -1804,7 +1309,7 @@ We are required to state that
 ---
 
 MIT License
-(curl 8.7.1, giflib  A library for processing GIFs 5.2.2)
+(CameraManager 5.1.3, giflib  A library for processing GIFs 6.1.3, Keychain 0.3.1)
 
 The MIT License
 ===============
@@ -1890,7 +1395,7 @@ This product includes cryptographic software written by Eric Young
 ---
 
 PNG Reference Library version 2
-(libpng 1.6.37, libpng v1.6.38)
+(libpng v1.6.38)
 
 PNG Reference Library License version 2
 
@@ -1991,8 +1496,36 @@ Public Licence.
 
 ---
 
+curl License
+(curl rc-8_23_0-2)
+
+Curl License
+============
+
+Copyright (c) 1996 - 2015, Daniel Stenberg, <daniel@haxx.se>.
+
+All rights reserved.
+
+Permission to use, copy, modify, and distribute this software for any purpose
+with or without fee is hereby granted, provided that the above copyright notice
+and this permission notice appear in all copies.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS
+FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT OF THIRD PARTY RIGHTS. IN NO EVENT
+SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT
+OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+Except as contained in this notice, the name of a copyright holder shall not be
+used in advertising or otherwise to promote the sale, use or other dealings in
+this Software without prior written authorization of the copyright holder.
+
+---
+
 libtiff License
-(libTIFF 4.5.1)
+(libTIFF 4.6.0)
 
 Tiff License
 ============
@@ -2021,7 +1554,7 @@ CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 ---
 
 zlib License
-(libjpeg-turbo 2.1.5, nanopb 2.30910.0, zlib 2.8.9)
+(libjpeg-turbo 2.1.5, minizip 1.1, nanopb 0.4.9.2, zlib 1.3.1)
 
 The zlib/libpng License
 =======================
@@ -2045,4 +1578,6 @@ the following restrictions:
       misrepresented as being the original software.
 
       3. This notice may not be removed or altered from any source distribution.
+
+---
 

@@ -51,7 +51,8 @@
 * @brief Add a DecodeResult object to the array
 *
 * @param result
-*   The DecodeResult onject to add to the array
+*   A retained DecodeResult. This method consumes the caller's ownership;
+*   do not release that ownership again after adding the result.
 */
 -(void)addObject:(HSMDecodeResult*)result;
 

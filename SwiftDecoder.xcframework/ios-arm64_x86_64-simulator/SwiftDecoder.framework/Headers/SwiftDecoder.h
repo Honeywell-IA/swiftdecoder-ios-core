@@ -64,6 +64,7 @@ FOUNDATION_EXPORT const unsigned char HSMDecoderBAPIVersionString[];
 #import <SwiftDecoder/FreezeFrameListener.h>
 #import <SwiftDecoder/DependencyCallbackManager.h>
 #import <SwiftDecoder/DependencyCallback.h>
+#import <SwiftDecoder/ARTrackingController.h>
 
 #import <SwiftDecoder/ARBasePlugin.h>
 #import <SwiftDecoder/AROverlayView.h>
@@ -85,3 +86,9 @@ FOUNDATION_EXPORT const unsigned char HSMDecoderBAPIVersionString[];
 #import <SwiftDecoder/MasterListScanView.h>
 #import <SwiftDecoder/FlashMode.h>
 #import <SwiftDecoder/PinchZoomListener.h>
+
+#import <SwiftDecoder/PreviewAndSelectTouchListener.h>
+#import <SwiftDecoder/BatchScanView.h>
+#import <SwiftDecoder/SearchLayoutFindView.h>
+#import <SwiftDecoder/PreviewSelectView.h>
+#import <SwiftDecoder/FindLayoutView.h>

@@ -28,6 +28,14 @@ typedef enum
     FAILED_BLANK_ID = 1002,
     /** @brief Proxy  URL is blank */
     FAILED_BLANK_PROXY_URL = 1005,
+    /** @brief Application is not signed */
+    FAILED_HOST_UNSIGNED = 6001,
+    /** @brief Debug or untrusted signing certificate detected */
+    FAILED_HOST_UNTRUSTED = 6002,
+    /** @brief Signing certificate has expired */
+    FAILED_CERT_EXPIRED = 6003,
+    /** @brief Software identifier generation failed */
+    FAILED_SOFTWARE_ID_ERROR = 6005,
 	/** @brief Activation failed, License Manager not created. Create License Manager Object */
 	FAILED_NOT_CREATED = 2000,
 	/** @brief Activation failed, LM has insufficient memory */

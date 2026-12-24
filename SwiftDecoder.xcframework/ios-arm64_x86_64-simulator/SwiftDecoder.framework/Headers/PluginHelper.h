@@ -36,4 +36,10 @@ typedef NS_ENUM(NSInteger, VibrateStyle) {
                 viewHeight:(int)viewHeight
                   imgWidth:(int)imgWidth
                  imgHeight:(int)imgHeight;
++ (CGPoint)convertImgCoord:(FixedPoint)imgCoord
+   toViewCoordForViewWidth:(int)viewWidth
+                viewHeight:(int)viewHeight
+                  imgWidth:(int)imgWidth
+                 imgHeight:(int)imgHeight
+               orientation:(UIInterfaceOrientation)orientation;
 @end

@@ -15,6 +15,7 @@ NS_ASSUME_NONNULL_BEGIN
 
 @property(nonatomic,weak) id<FindLayoutDataSource> datasource;
 @property(nonatomic,assign) BOOL isPresent;
+@property(nonatomic,copy,nullable) NSString *appliedIconName;
 
 
 -(id)initWithDataSource:(id<FindLayoutDataSource>) dataSource withDelegate:(id<SearchFindListener>) searchListener;

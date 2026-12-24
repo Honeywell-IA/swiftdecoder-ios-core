@@ -81,6 +81,12 @@ typedef enum {
    *
    */
 -(void)resetSearchFind;
+
+/**
+ * @brief Clears the current find and all overlays (including tracked ones) when the user starts a text search.
+ */
+-(void)prepareForTextSearch;
+
 /**
  * @brief This method is used to load the CSV file containing the list of barcodes to be used in multiple find mode. The application can call this API to load the CSV file containing the list of barcodes to find.
  *

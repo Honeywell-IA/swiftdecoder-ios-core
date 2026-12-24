@@ -15,7 +15,6 @@ typedef  enum {
     SINGLE_SELECT
 } PreviewSelectMode;
 
-
 #import "DecodeBasePlugin.h"
 #import "BarcodeARBasePlugin.h"
 
@@ -37,6 +36,16 @@ typedef  enum {
 
 @property (nonatomic, strong) UIColor *frameColor;
 @property (nonatomic, strong) UIColor *touchColor;
+
+/**
+ * @brief Optional Single Auto Return diagnostics, disabled when nil.
+ * Called synchronously on the decode thread for each accepted onDecode callback while SAR
+ * is enabled. Keep the handler short; do not throw or call SDK APIs from it.
+ * Records contain monotonic uptime seconds, candidate elapsed milliseconds, matching and
+ * required counts, result count and criteria_satisfied. No barcode data is included.
+ * A satisfied record precedes queued result delivery; it does not prove application delivery.
+ */
+@property (atomic, copy) void (^singleAutoReturnMetricsHandler)(NSDictionary<NSString *, id> *metrics);
 
 /**
  @brief This method initializes the PreviewSelectPlugin with the given selection mode
@@ -142,5 +151,40 @@ typedef  enum {
  * @brief This method helps to get the current preview select mode (applicable only for AR plugin)
  */
 - (PreviewSelectMode)getPreviewSelectMode;
+
+/**
+ * @brief This method helps to set the preview select mode single auto return configuration
+ * @param maxResultCnt Minimum matching single-barcode decode callbacks required (>= 2).
+ * Zero selects the default of 3. Empty frames preserve confirmation; multiple results,
+ * an undecoded-only result, or a different barcode reset it.
+ * @param timeIntervalMilliseconds Minimum observation time after the first matching result,
+ * in milliseconds. Zero selects the default of 600 ms. Both count and elapsed time
+ * must be satisfied on a subsequent decode callback; this is not a return deadline.
+ * @param overlayColor Retained for configuration compatibility; overlays use their normal
+ * frame/accent color. Single Auto Return adds no color-transition delay.
+ * @return 0 on success; -1 for invalid values, leaving the previous configuration unchanged.
+ */
+
+- (NSInteger)setSingleAutoReturnConfig:(int)maxResultCnt timeIntervalMilliseconds:(NSInteger)timeIntervalMilliseconds overlayColor:(int)overlayColor;
+/** @brief Compatibility API; interval is in seconds. Prefer the millisecond API above. */
+- (NSInteger)setSingleAutoReturnConfig:(int)maxResultCnt timeinterval:(int)timeinterval overlayColor:(int)overlayColor __attribute__((deprecated("Use timeIntervalMilliseconds:")));
+
+/**
+    * @brief This method helps to get the current single auto return configuration
+    * @return NSArray with maxResultCnt at index 0, interval in milliseconds at index 1, and overlayColor at index 2
+*/
+- (NSArray *)getSingleAutoReturnConfig;
+
+/**
+ * @brief This method helps to enable or disable the single auto return feature
+ * @param enable Set to true to enable single auto return feature, false to disable
+*/
+- (void)singleAutoReturnEnable:(BOOL)enable;
+
+/**
+ * @brief This method helps to know whether single auto return feature is enabled or not
+*/
+- (BOOL) isSingleAutoReturnEnabled;
+
 
 @end

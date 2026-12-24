@@ -25,6 +25,7 @@ NS_ASSUME_NONNULL_BEGIN
 @property (nonatomic, assign) DecodeResultType resultType;
 
 @property (nonatomic, assign) BOOL markedForRemoval;
+@property (nonatomic, assign) int64_t trackingConfirmationNanoseconds;
 
 @property (nonatomic, assign) CGRect oldFrame;
 @property (nonatomic, retain) NSString *barcodeData;

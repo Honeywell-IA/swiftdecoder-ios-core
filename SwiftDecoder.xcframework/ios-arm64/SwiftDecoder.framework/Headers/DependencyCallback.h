@@ -17,6 +17,8 @@
 
 NS_ASSUME_NONNULL_BEGIN
 
+@class ARTrackingFrame;
+
 typedef enum
 {
     TEMPLATEOCR = 0,
@@ -32,6 +34,7 @@ typedef enum
 -(void)setCallbackType:(CALLBACK_TYPE)callbackType;
 -(CALLBACK_TYPE)getCallbackType;
 - (void)swiftCallback:(HSMDecodeResultArray*)results withImageData:(char *)imageData withImageWidth:(int)imageWidth withImageHeight:(int)imageHeight;
+- (void)swiftCallback:(HSMDecodeResultArray *)results withImageData:(char *)imageData withImageWidth:(int)imageWidth withImageHeight:(int)imageHeight trackingFrame:(nullable ARTrackingFrame *)trackingFrame;
 - (void)swiftCallback: (UIImage *)imageData withResults:(HSMDecodeResultArray*)results;
 - (void)swiftCallback:(unsigned char*)imgData withWidth:(int) width withHeight:(int) height;
 @end

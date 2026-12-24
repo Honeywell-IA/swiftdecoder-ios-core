@@ -563,7 +563,9 @@ extern "C" {
 #define DEC_B_AND_B_FIELDS			(1 << 0) 
 #define DEC_UNDECODABLE_POSTAL		(1 << 3)
 
-#define POSTAL_OPTIONS	31
+#ifndef POSTAL_OPTIONS
+#define POSTAL_OPTIONS    31
+#endif
 
 //These are the only combinations of postal codes allowed
 //The value passed to DEC_POSTAL_ENABLED is the value at the beginning of each line.

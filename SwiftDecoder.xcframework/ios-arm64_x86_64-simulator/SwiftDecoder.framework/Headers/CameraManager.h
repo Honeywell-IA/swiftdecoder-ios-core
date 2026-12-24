@@ -48,7 +48,7 @@ typedef NS_ENUM(int, Resolution)  {
     AVCaptureDeviceInput *videoIn;
     AVCaptureVideoDataOutput *videoOutPreview;
     int cameraFocusMode;
-    bool isAutoFocusing/*, isFlashEnabled*/,ARPluginRegistered;
+    bool isAutoFocusing/*, isFlashEnabled*/,ARPluginRegistered,batchPluginRegistered;
     unsigned char *lastDecodedPtr, *lastImgPtrCropped ,*lastProcessedImgPtr;
     int lastDecodedImgHeight;
     int lastDecodedImgWidth;
@@ -116,6 +116,8 @@ typedef NS_ENUM(int, Resolution)  {
 -(Resolution)getCameraResolutionForString:(NSString*)resolutionStr;
 -(Boolean) ARPluginRegistered;
 - (void) RegisterARPlugin:(Boolean)isRegister;
+-(Boolean) batchPluginRegistered;
+- (void) registerBatchPlugin:(Boolean)isRegister;
 - (void)handlePinch:(UIPinchGestureRecognizer *)gesture;
 -(void) enablePinchZoom:(BOOL)enable;
 -(void) registerPinchZoomCallBack:(id<PinchZoomListener>) listener;
@@ -123,4 +125,10 @@ typedef NS_ENUM(int, Resolution)  {
 - (void)enableAutoFlash:(BOOL)enable;
 - (void)turnOffTheTorch;
 -(void)enableFlashMode:(FlashMode)mode;
+- (void)enableDebugImage:(BOOL) enable;
+- (BOOL)isDebugImageEnabled;
+- (void)enableLowContrast:(BOOL) enable;
+- (BOOL)isLowContrastEnabled;
+-(Boolean) batchPluginRegistered;
+- (void) registerBatchPlugin:(Boolean)isRegister;
 @end

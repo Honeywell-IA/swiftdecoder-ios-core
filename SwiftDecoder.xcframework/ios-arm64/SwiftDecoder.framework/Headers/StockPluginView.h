@@ -11,6 +11,8 @@ NS_ASSUME_NONNULL_BEGIN
 
 @interface StockPluginView : AROverlayView
 
+@property (nonatomic, copy) NSString *appliedBarcodeKey;
+
 -(void)setStockData:(NSArray*)stockArray;
 -(void)setStockIcon:(UIImage*)image;
 @end

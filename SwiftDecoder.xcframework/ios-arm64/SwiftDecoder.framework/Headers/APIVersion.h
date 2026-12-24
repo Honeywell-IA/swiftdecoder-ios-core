@@ -5,6 +5,6 @@
 #ifndef APIVersion_h
 #define APIVersion_h
 
-#define API_VERSION_STRING "6.5.0"
+#define API_VERSION_STRING "6.9.2"
 
 #endif /* APIVersion_h */

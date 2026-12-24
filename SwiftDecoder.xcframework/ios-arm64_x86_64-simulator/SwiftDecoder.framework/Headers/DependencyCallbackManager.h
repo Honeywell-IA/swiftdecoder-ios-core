@@ -25,6 +25,7 @@ NS_ASSUME_NONNULL_BEGIN
 + (void) addCallback:(DependencyCallback*) callback;
 + (void) removeCallback:(DependencyCallback*) callback;
 + (void)swiftCallback:(HSMDecodeResultArray*)results withImageData:(char*)imageData withImageWidth:(int)imageWidth withImageHeight:(int)imageHeight;
++ (void)swiftCallback:(HSMDecodeResultArray *)results withImageData:(char *)imageData withImageWidth:(int)imageWidth withImageHeight:(int)imageHeight trackingFrame:(nullable ARTrackingFrame *)trackingFrame;
 +(void)enableDLScanFeature:(BOOL) dlScanenable withType: (int) type;
 +(BOOL) isDLScanFeatureEnabled;
 +(BOOL) isScanCompleted;

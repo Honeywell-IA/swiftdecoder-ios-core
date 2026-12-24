@@ -335,7 +335,6 @@
  */
 + (ActivationResult) consumeLicenseReponse:(NSString*)licenseKey WithActivationFile:(NSData*)file;
 
-
 /**
  @brief This function is same as consumeLicenseReponse just return result asynchronously.
 
@@ -401,4 +400,6 @@
 + (ActivationResult)refreshLicense;
 
 +(BOOL)isFeatureAvailable:(NSString*)featureName;
+
++(BOOL)getFeatureIDAvailable:(int)featureId;
 @end

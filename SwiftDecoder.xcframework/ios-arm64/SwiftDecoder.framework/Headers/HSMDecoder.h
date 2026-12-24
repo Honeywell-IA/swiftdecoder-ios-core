@@ -657,5 +657,29 @@
 
 -(FlashMode)getCurrentFlashMode;
 
+/**
+ * @brief When enabled, the SDK captures and updates the last processed and the last decoded image frame for diagnostics or UI display purposes. When disabled, image caching is completely deactivated to conserve memory.
+ *
+ * @param enable A boolean value indicating whether to cache the last processed/decoded image (YES) or not (NO).
+ *
+ */
+- (void)enableDebugImage:(BOOL) enable;
 
+/**
+* @brief return debug image is enabled
+* @return true when frames are retained for debug-image display
+*/
+- (BOOL)isDebugImageEnabled;
+
+/**
+* Enables Low Contrast(Glossy barcodes) decoding for enabled symbologies.
+* Disabled by default so normal and black-and-white postal scanning uses the normal path.
+*
+* @param enable true to use Low Contrast decoding; false to use normal decoding
+*/
+- (void)enableLowContrast:(BOOL) enable;
+/**
+* @return true when Low Contrast decoding is enabled
+*/
+- (BOOL)isLowContrastEnabled;
 @end

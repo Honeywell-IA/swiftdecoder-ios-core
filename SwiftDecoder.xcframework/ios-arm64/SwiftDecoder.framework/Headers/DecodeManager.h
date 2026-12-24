@@ -13,6 +13,8 @@
 //  Created by eltodesc on 11/13/13.
 //
 //
+#include <stdint.h>
+
 typedef  enum {
     PreviewSelectionModeSingle = 0,
     PreviewSelectionModeMultiple = 1
@@ -28,6 +30,15 @@ typedef  enum {
     @private
     HSMDecodeResultArray* decodeResults;
 }
+
+/**
+ * @brief Optional diagnostic callback around each native Decode invocation, including empty frames.
+ * Times are monotonic system uptime seconds. Called synchronously on the decode queue;
+ * keep the callback short and do not call SDK APIs from it. completed is NO if Decode throws.
+ * Set to nil to disable diagnostics (the default). Does not include tracking or result conversion.
+ */
+@property (atomic, copy) void (^nativeDecodeMetricsHandler)(NSTimeInterval start,
+        NSTimeInterval end, int width, int height, int resultCount, BOOL completed);
 
 //static singelton methods
 + (DecodeManager*) getInstance;
@@ -49,6 +60,8 @@ typedef  enum {
 - (void) setFreezeFrameMode:(Boolean)enable;
 - (Boolean) isFreezeFrameMode;
 - (HSMDecodeResultArray*) decode:(unsigned char *)image Width:(int)previewWidth Height:(int)previewHeight;
+/** @brief Decodes with a cooperative per-call time budget; does not change subsequent decode calls. */
+- (HSMDecodeResultArray*)decode:(unsigned char *)image Width:(int)previewWidth Height:(int)previewHeight maximumMilliseconds:(int)maximumMilliseconds;
 -(void)setBoundCorrection:(int)boundCorrection;
 -(BOOL)isBoundCorrectionEnabled;
 -(int)setCodabarLength:(NSArray*)array;
@@ -66,5 +79,21 @@ typedef  enum {
 -(HSMDecodeResultArray*)getResultsForMLROI;
 -(void)setPreviewSelectionMode:(PreviewSelectionMode)mode;
 -(PreviewSelectionMode)getPreviewSelectionMode;
-
+-(void)setEntitlementID:(NSString*)entitlementID;
+-(NSString*)getEntitlementID;
+- (void) setFreezeFrameModeForSingleSelect:(Boolean)enable;
+- (BOOL) allowFreezeModeForSingleSelect;
+/**
+ * @brief While a running PreviewSelectPlugin uses Single Auto Return, cap the
+ * result-stream idle timeout at 100 ms. Disabling restores the configured timeout.
+ * Result-bearing frames also stop at the next native progress callback once total
+ * frame decode time reaches 200 ms, even if repeated results reset the idle clock.
+ * Empty frames retain the normal 600 ms timeout. Full-frame geometry and result limits
+ * are unchanged. This may reduce discovery of difficult secondary barcodes; it is not
+ * a guarantee of complete scene coverage or a wall-clock return deadline.
+ */
+@property (atomic, assign) BOOL singleAutoReturnDecodeEnabled;
+/** @brief Effective result-stream idle timeout, in milliseconds. */
+- (NSInteger)effectiveDecodeResultIdleTimeoutMilliseconds;
+- (void)configureMaxDecodeResultCount:(NSInteger)resultCount;
 @end
